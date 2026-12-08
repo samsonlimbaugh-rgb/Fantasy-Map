@@ -1,0 +1,14 @@
+{
+  "name": "Kingdom of the Dawn",
+  "id": "kingdom_of_the_dawn",
+  "version": "0.1.0",
+  "game_id": "eu5",
+  "supported_game_version": "1.4.*",
+  "short_description": "Total conversion on a new hand-drawn world. Stage 1: the base map with placeholder peoples.",
+  "tags": [
+    "Map",
+    "Total Conversion"
+  ],
+  "relationships": [],
+  "game_custom_data": {}
+}

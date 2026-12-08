@@ -1,0 +1,6 @@
+﻿# Kingdom of the Dawn: vanilla's bookmark key, kept so nothing tied to it breaks.
+bookmark_1337 = {
+	start_date   = 1337.4.1
+	end_date     = 1836.12.31
+	setup_folder = "setup/1337"
+}

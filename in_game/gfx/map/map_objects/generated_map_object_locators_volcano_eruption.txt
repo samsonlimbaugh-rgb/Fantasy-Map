@@ -1,0 +1,11 @@
+﻿game_object_locator={
+	name="volcano_eruption"
+	clamp_to_water_level=no
+	render_under_water=no
+	generated_content=no
+	disable_transform_packing=no
+	disable_instance_clearing=no
+	layer="vfx_layer"
+	instances={
+	}
+}

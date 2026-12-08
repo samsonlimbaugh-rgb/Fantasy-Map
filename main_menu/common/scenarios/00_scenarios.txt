@@ -1,0 +1,24 @@
+﻿KGE_scenario = {
+	country = KGE
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+KSL_scenario = {
+	country = KSL
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+KFR_scenario = {
+	country = KFR
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+KIT_scenario = {
+	country = KIT
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}

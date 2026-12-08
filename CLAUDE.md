@@ -27,6 +27,18 @@ locations.json; ground.npz). 18,227 locations: 14,842 ownable land (kotd_00001-1
 impassable in that order), 81 lakes (kotd_15777-15857), 2,370 sea zones (from kotd_15858). `gen.py` is retired and refuses to write
 `base/`: never regenerate the whole map. Region passes edit `base/` and only touch their region (plus a 30-50 mile
 band); keep keys where locations survive, retire keys of removed ones, give new ones fresh numbers.
+Game files (first build 2026-12-08), run from the mod folder:
+1. `python tools/map/static_files.py`: metadata, blank overrides of vanilla files naming Earth's locations (holy
+   sites crash the game otherwise), empty vegetation, DLC wonders cut. Rerun only after a game update.
+2. `python tools/map/build_game.py`: base/ -> map_data, localization, the placeholder hierarchy (provinces ~6
+   locations, areas ~6 provinces, regions ~8 areas; `base/placeholder_hierarchy.json`), placeholder terrain and goods
+   (goods drawn from vanilla templates with the same terrain and climate), placeholder peoples by nearest map symbol
+   (iron cross swabian, eagle greater_polish, fleur-de-lis french, laurel tuscan, elsewhere hungarian), four test
+   realms (KGE, KSL, KFR, KIT, one area each) and all 26 setup files. Deterministic.
+3. `python tools/map/locators.py .` then `python tools/map/validate.py .` (both copied from Ages of Middle Earth).
+Not done yet: terrain (heightmap tiles and masks need building and an editor bake; until then Earth's relief shows
+under the map), rivers, vegetation, names.
+
 - Location budget: at most ~17,000 ownable land locations; when a region gains detail, coarsen elsewhere in it.
 - Sea zones ~3,200 sq mi near land, growing to ~20,000 in open ocean.
 - No east-west density gradient (user). Wasteland stays grey for now (user will decide later).
