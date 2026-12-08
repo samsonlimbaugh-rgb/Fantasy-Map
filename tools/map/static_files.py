@@ -102,3 +102,19 @@ for rel in open(os.path.join(HERE, "d009_blanked_list.txt"), encoding="utf-8").r
     if os.path.exists(os.path.join(GAME, "dlc", "D009_across_the_pillars", rel)):
         w(rel, "# Kingdom of the Dawn: DLC D009 file emptied on purpose (it names Earth's locations).\n", bom=False); nd += 1
 print("DLC D009 files emptied:", nd)
+
+# Vanilla's mountain, volcano and canal decal instances sit on Earth's ranges: the editor bakes them into the tiles
+# unless they are switched off (Ages of Middle Earth does the same). Our own stamps are in ingame_decals.json
+# (terrain_build.py).
+ni = 0
+for src in glob.glob(os.path.join(GAME, "in_game", "gfx", "terrain2", "decals", "*", "instances", "*.json")):
+    if os.path.basename(os.path.dirname(os.path.dirname(src))).startswith("heightmap_"):
+        continue
+    d = json.load(open(src, encoding="utf-8-sig"))
+    d["disabled"] = True
+    p = os.path.join(MOD, os.path.relpath(src, GAME))
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, "w", encoding="utf-8-sig", newline="\n") as f:
+        f.write(json.dumps(d, indent="\t"))
+    ni += 1
+print("vanilla decal instances switched off:", ni)

@@ -36,8 +36,25 @@ Game files (first build 2026-12-08), run from the mod folder:
    (iron cross swabian, eagle greater_polish, fleur-de-lis french, laurel tuscan, elsewhere hungarian), four test
    realms (KGE, KSL, KFR, KIT, one area each) and all 26 setup files. Deterministic.
 3. `python tools/map/locators.py .` then `python tools/map/validate.py .` (both copied from Ages of Middle Earth).
-Not done yet: terrain (heightmap tiles and masks need building and an editor bake; until then Earth's relief shows
-under the map), rivers, vegetation, names.
+Terrain (2026-12-08; the user agreed four changes from Ages of Middle Earth's way):
+4. `python tools/map/terrain_base.py --preview DIR` made **`base/terrain.npz`** once: the saved relief (game height
+   units at 1 px = 1 mile; sea level 5,466), from the coast and the ridges, never from location shapes; and
+   `base/terrain_topo.json` (each ownable location's topography from the relief, read by build_game.py). It refuses
+   to overwrite: region passes edit `h` in their region (hills, valleys, river beds).
+5. `python tools/map/terrain_build.py . --workers 3`: relief -> 16 tiles (height + 17 masks, as vanilla), the mountain
+   stamps (`terrain_cache/ingame_decals.json`, ~3,600 on the crests) and the legacy heightmap. It skips tiles whose
+   inputs are unchanged (`base/terrain_manifest.json`) and lists the tiles that need the editor bake. ~25 min for all
+   16 with 3 workers, but that ran out of memory (use `--workers 2`, ~30 min); a region pass touches only a few. Ground textures (biomes) follow the templates via materials.txt.
+6. `python tools/map/vegetation.py .`: trees, grass, reeds, rocks from the templates (no bake needed).
+7. `python tools/map/water.py .` (after the tiles): water colour by sea depth, surf on our coasts, neutral flow
+   (`in_game/gfx/map/water/`; vanilla's are painted from Earth). ~30 s, no bake needed.
+Editor bake (as Ages of Middle Earth): launch option `-map_editor` with only this mod; Decal Sets -> select every
+listed heightmap_N_16 -> "Reprocess decals to USER dir" (never "game dir"); close without saving; copy
+`*_height.bin/.info` and `*_materials.bin/.info` from `Documents/.../Europa Universalis V/gfx/terrain2/decals/<tile>/`
+into the mod; move `Documents/.../gfx/terrain2` out (the game loads it for every playset; close the game first, or the move is refused; backups go to
+`Desktop/Kingdom of the Dawn/bake_backup/`); remove the launch option. First full bake: 2026-12-08.
+Until a tile is baked the game shows vanilla's baked Earth heights there.
+Not done yet: rivers, names, real provinces.
 
 - Location budget: at most ~17,000 ownable land locations; when a region gains detail, coarsen elsewhere in it.
 - Sea zones ~3,200 sq mi near land, growing to ~20,000 in open ocean.

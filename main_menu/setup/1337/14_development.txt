@@ -19,5 +19,6 @@ development = {
 	flatland = 1
 	mountains = -3
 	hills = -2
+	plateau = -1
 	wetlands = -4
 }

@@ -348,12 +348,16 @@ def climate(i):
 _land = [i for i in range(1, N + 1) if KIND[i] == "land"]
 _r = np.argsort(np.argsort(forest_f[_land]))
 FQ = dict(zip(_land, _r / max(1, len(_land) - 1)))
+_rp = os.path.join(HERE, "base", "terrain_topo.json")
+RELIEF = json.load(open(_rp, encoding="utf-8")) if os.path.exists(_rp) else {}
 TOPO, VEG, CLIM = {}, {}, {}
 for i in range(1, N + 1):
     k = KIND[i]
     CLIM[i] = climate(i)
     if k == "land":
-        TOPO[i] = "hills" if hill_f[i] > 0.72 else "wetlands" if (wet_f[i] > 0.86 and not TAN[i]) else "flatland"
+        TOPO[i] = RELIEF.get(KEY[i], "flatland")      # from the saved relief (terrain_base.py), so rules and ground agree
+        if TOPO[i] == "flatland" and wet_f[i] > 0.86 and not TAN[i]:
+            TOPO[i] = "wetlands"
         q = FQ[i]                      # rank of the forest field among land locations, 0..1
         if TAN[i] or CLIM[i] == "arid":
             VEG[i] = "desert" if q < 0.35 else "sparse"
@@ -368,7 +372,7 @@ for i in range(1, N + 1):
         else:
             VEG[i] = "grasslands"
     elif k == "volcanic":
-        TOPO[i], VEG[i] = "hills", "sparse"
+        TOPO[i], VEG[i] = ("mountains" if RELIEF.get(KEY[i]) == "mountains" else "hills"), "sparse"
     elif k == "mountains":
         TOPO[i], VEG[i] = "mountains", "sparse" if forest_f[i] < 0.5 else "woods"
     elif k == "wasteland":
@@ -611,7 +615,7 @@ ws("03_markets.txt", "market_manager = {\n" + "".join(f"\tadd_market = {k}\n" fo
 ws("04_dynasties.txt", f"dynasty_manager = {{\n\tdefault_dynasty = {{ name = {{ name = default_dynasty }} home = {capkeys[0]} }}\n}}\n")
 ws("04_religious_orders.txt", "religious_order_manager = {\n}\n")
 ws("05_characters.txt", "character_db = {\n}\n")
-TF = {"flatland": 1.0, "hills": 0.7, "wetlands": 0.5, "mountains": 0.4}
+TF = {"flatland": 1.0, "hills": 0.7, "plateau": 0.8, "wetlands": 0.5, "mountains": 0.4}
 VF = {"farmland": 1.4, "grasslands": 1.0, "woods": 0.8, "forest": 0.6, "sparse": 0.5, "desert": 0.3}
 CF = {"subpolar": 0.5, "arid": 0.6, "continental": 1.0, "mediterranean": 1.0, "subtropical": 0.9}
 PP = ["locations = {\n"]
@@ -675,6 +679,7 @@ ws("14_development.txt", """development = {
 	flatland = 1
 	mountains = -3
 	hills = -2
+	plateau = -1
 	wetlands = -4
 }
 """)

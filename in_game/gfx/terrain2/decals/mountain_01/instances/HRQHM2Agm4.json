@@ -1,0 +1,18 @@
+﻿{
+	"layer_id": "1XaVf7fVmQl",
+	"tags": [],
+	"strength": 0.1899999976158142,
+	"ground_level": 0.20000000298023224,
+	"height_blend_mode": 0,
+	"materialblendmode": "min",
+	"curvatureblendmode": "addsub",
+	"rotation": -68.19143676757812,
+	"fade_margin": 0,
+	"position.x": 59981,
+	"position.y": 11264,
+	"scale.x": 0.1599999964237213,
+	"scale.y": 0.10000000149011612,
+	"depth_priority": 3051,
+	"locked": false,
+	"disabled": true
+}
