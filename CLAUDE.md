@@ -1,0 +1,43 @@
+# Kingdom of the Dawn
+
+A new Europa Universalis V mod: a fantasy world drawn by the user (`tools/map/source/image0.jpg`), with four placeholder
+peoples taken from the symbols on the map: fleur-de-lis = French/Spanish, iron cross = Germanic, laurel = Italian,
+eagle = Slavic. Started 2026-12-07. Local git repository only (no GitHub yet).
+
+## The map
+
+- Scale: **1 px = 1 mile**, like vanilla. The central landmass is 2,700 miles from the fleur-de-lis west coast to the
+  eagle east coast (the user's line on sheet 01: 3.695 miles per picture px). The world (5,860 x 3,665 mi) sits on the
+  default 16,384 x 8,192 map with its iron cross / eagle core at Berlin's height (vanilla y 1737); the dense south-east
+  then lies at Nubia's height (the user wanted it near Egypt, which the map's proportions don't allow).
+- Location keys will be permanent codes `kotd_00001` ... (user, 2026-12-07); display names go in localisation.
+- Location sizes follow Europe: dense ~380 sq mi, normal ~520, sparse ~1,000, very sparse ~2,500, as the user drew them
+  on sheet 03.
+- Mountains as in Ages of Middle Earth: an impassable ridge with passes, passable mountain locations on its sides.
+- Workflow agreed with the user: build the whole map roughly first, then fix it **region by region** (re-cut a region
+  plus a 30-50 mile band over its borders; keep location keys stable). Don't change the coastline or the scale once
+  regions are being refined.
+
+Pipeline (`tools/map/`): `parse.py` reads the picture and the drawn sheets (`source/`; the seed points of the drawn
+areas and the carved straits are in `loops.json`) -> `gen.py` built the ground and the locations -> `preview.py` draws
+the previews (the user wants them in `Desktop/Kingdom of the Dawn/preview/`) -> `scan.py` compares with vanilla Europe.
+
+**The base map is frozen (2026-12-08, user-approved): `tools/map/base/`** (labels.npz: label value = key number;
+locations.json; ground.npz). 18,227 locations: 14,842 ownable land (kotd_00001-15776 hold land, wasteland and
+impassable in that order), 81 lakes (kotd_15777-15857), 2,370 sea zones (from kotd_15858). `gen.py` is retired and refuses to write
+`base/`: never regenerate the whole map. Region passes edit `base/` and only touch their region (plus a 30-50 mile
+band); keep keys where locations survive, retire keys of removed ones, give new ones fresh numbers.
+- Location budget: at most ~17,000 ownable land locations; when a region gains detail, coarsen elsewhere in it.
+- Sea zones ~3,200 sq mi near land, growing to ~20,000 in open ocean.
+- No east-west density gradient (user). Wasteland stays grey for now (user will decide later).
+- Rivers, lakes, terrain, climate and re-cuts come region by region; a region's terrain pass and re-cut happen before
+  its countries are built (re-cuts are free only while nothing is attached to the locations).
+- First-build defaults: start 1337, vanilla systems kept, vanilla countries/characters/events removed, placeholder
+  peoples from the symbols, no east-west wrap, the unused canvas filled with impassable void.
+
+## Working with the user
+
+- The user is colour-blind: no red against green, no magenta/purple against blue. Drawing sheets use black, blue, red
+  and yellow only.
+- The user tests in game: read the logs rather than listing things to test.
+- Don't assume: ask about anything the drawings and answers don't settle, and show a preview before building.

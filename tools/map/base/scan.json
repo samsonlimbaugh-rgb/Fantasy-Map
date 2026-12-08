@@ -1,0 +1,46 @@
+{
+ "vanilla_europe": {
+  "land_n": 4517,
+  "land_med": 487.0,
+  "land_q": [
+   336.0,
+   708.0
+  ],
+  "nb_med": 6.0,
+  "land_nb_med": 5.0,
+  "coastal": 0.17179543945096304,
+  "compact": 1.8715035732841454,
+  "sea_n": 310,
+  "sea_med": 3274.5,
+  "sea_per_100_land": 6.8629621430152765,
+  "lakes_per_1000": 25.01660394066859,
+  "imp_share": 0.02700218220052527,
+  "waste_share": 0.0,
+  "isle_share": 0.05003320788133717,
+  "isles": 86,
+  "isle_locs_med": 1.0,
+  "isle_locs_max": 94
+ },
+ "kotd": {
+  "land_n": 14797,
+  "land_med": 428.0,
+  "land_q": [
+   346.0,
+   590.0
+  ],
+  "nb_med": 6.0,
+  "land_nb_med": 6.0,
+  "coastal": 0.1822666756775022,
+  "compact": 1.7675524213240328,
+  "sea_n": 2387,
+  "sea_med": 3755.0,
+  "sea_per_100_land": 16.131648307089275,
+  "lakes_per_1000": 4.730688653105359,
+  "imp_share": 0.06568861903160017,
+  "waste_share": 0.17969157369505756,
+  "isle_share": 0.10339933770358857,
+  "isles": 122,
+  "isle_locs_med": 2.0,
+  "isle_locs_max": 350
+ }
+}

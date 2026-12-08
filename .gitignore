@@ -1,0 +1,5 @@
+tools/map/world/
+tools/map/*.log
+__pycache__/
+*.pyc
+tools/map/source/vanilla_ref.json
