@@ -44,6 +44,18 @@ cx = np.array([0.0] + [l["cx"] + BX for l in LOCS])          # canvas coordinate
 cy = np.array([0.0] + [l["cy"] + BY for l in LOCS])
 area = np.array([0] + [l["area"] for l in LOCS])
 KEY = [""] + [l["key"] for l in LOCS]
+KEYID = {KEY[i]: i for i in range(1, N + 1)}
+
+# region passes: tools/map/regions/*_overrides.json (land, goods, population, names, hierarchy of their region)
+import glob
+OVR, OVR_HIER, OVR_CTRY, OVR_STRAITS = {}, [], {}, []
+for _f in sorted(glob.glob(os.path.join(HERE, "regions", "*_overrides.json"))):
+    _d = json.load(open(_f, encoding="utf-8"))
+    OVR.update(_d.get("locations", {}))
+    OVR_HIER += _d.get("hierarchy", [])
+    OVR_CTRY.update(_d.get("countries", {}))
+    OVR_STRAITS += _d.get("straits", [])
+FORCED = {KEYID[k] for h in OVR_HIER for r in h["regions"] for a in r["areas"] for k in a["keys"] if k in KEYID}
 
 
 def wtext(rel, text, bom=False):
@@ -145,7 +157,7 @@ def group_of(i):
 # provinces: connected groups of ~6 locations of the same group (ownable / wasteland / impassable / sea)
 PROV = []                      # list of member-id lists
 for grp, size in (("own", 6), ("waste", 5), ("imp", 4), ("sea", 4)):
-    ids = [i for i in range(1, N + 1) if group_of(i) == grp]
+    ids = [i for i in range(1, N + 1) if group_of(i) == grp and i not in FORCED]
     for comp in components(ids, lambda i: ADJ[i].keys()):
         k = int(round(len(comp) / size))
         for g in grow(comp, k, len(PROV) + 7, lambda i: ADJ[i].keys()):
@@ -156,13 +168,37 @@ for n, g in enumerate(PROV):
     for i in g:
         prov_of[i] = n
 for i in range(1, N + 1):
-    if KIND[i] == "lake":
+    if KIND[i] == "lake" and i not in FORCED:
         best = max((j for j in ADJ[i] if j in prov_of and group_of(j) != "sea"), key=lambda j: ADJ[i][j], default=None)
         if best is None:
             PROV.append([i])
             prov_of[i] = len(PROV) - 1
         else:
             PROV[prov_of[best]].append(i); prov_of[i] = prov_of[best]
+# region passes' own hierarchy: their areas are given; provinces are cut inside each area
+FORCED_TREE = []
+for h in OVR_HIER:
+    regs = []
+    for r in h["regions"]:
+        ars = []
+        for a in r["areas"]:
+            ids = [KEYID[k] for k in a["keys"] if k in KEYID]
+            pidx = []
+            for comp in components([i for i in ids if KIND[i] != "lake"], lambda i: ADJ[i].keys()):
+                k = max(1, int(round(len(comp) / a["province_size"])))
+                for g in grow(comp, k, len(PROV) + 7, lambda i: ADJ[i].keys()):
+                    PROV.append(g); pidx.append(len(PROV) - 1)
+                    for i in g:
+                        prov_of[i] = len(PROV) - 1
+            for i in (i for i in ids if KIND[i] == "lake"):
+                best = max((j for j in ADJ[i] if prov_of.get(j) in pidx), key=lambda j: ADJ[i][j], default=None)
+                if best is None:
+                    PROV.append([i]); pidx.append(len(PROV) - 1); prov_of[i] = len(PROV) - 1
+                else:
+                    PROV[prov_of[best]].append(i); prov_of[i] = prov_of[best]
+            ars.append((a["name"], pidx))
+        regs.append((r["name"], ars))
+    FORCED_TREE.append((h["sub_continent"], regs))
 assert len(prov_of) == N
 
 
@@ -198,10 +234,24 @@ def build_tree(prov_ids, per, seed):
     return tree
 
 
-land_provs = [n for n, g in enumerate(PROV) if group_of(g[0]) != "sea"]
+FORCED_PROVS = {p for _, regs in FORCED_TREE for _, ars in regs for _, pidx in ars for p in pidx}
+land_provs = [n for n, g in enumerate(PROV) if group_of(g[0]) != "sea" and n not in FORCED_PROVS]
 sea_provs = [n for n, g in enumerate(PROV) if group_of(g[0]) == "sea"]
 LAND_TREE = build_tree(land_provs, (6, 8, 4, 3), 11)
 SEA_TREE = build_tree(sea_provs, (4, 5, 6, 99), 31)
+NAMEOV = {}                     # id(node) -> name given by a region pass
+for sname, regs in FORCED_TREE:
+    snode = []
+    for rname, ars in regs:
+        rnode = []
+        for aname, pidx in ars:
+            anode = list(pidx); NAMEOV[id(anode)] = aname; rnode.append(anode)
+        NAMEOV[id(rnode)] = rname; snode.append(rnode)
+    NAMEOV[id(snode)] = sname
+    sids = [i for rn in snode for an in rn for p in an for i in PROV[p]]
+    cpos = centroid(sids)
+    best = min(LAND_TREE, key=lambda c: ((centroid([i for s_ in c for r_ in s_ for a_ in r_ for p in a_ for i in PROV[p]]) - cpos) ** 2).sum())
+    best.append(snode)
 
 
 def flatten(tree):
@@ -237,23 +287,24 @@ for tree, sea in ((LAND_TREE, False), (SEA_TREE, True)):
         for s in sorted(c, key=lambda s: order_key(ids_of(s, 3))):
             cnt["sub_continent"] += 1
             sk = f"kotd_{cnt['sub_continent']:02d}_sub_continent"
-            names[sk] = f"{'Waters' if sea else 'Lands'} {cnt['sub_continent']}"
+            names[sk] = NAMEOV.get(id(s), f"{'Waters' if sea else 'Lands'} {cnt['sub_continent']}")
             sd = {"key": sk, "regions": []}
             for r in sorted(s, key=lambda r: order_key(ids_of(r, 2))):
                 cnt["region"] += 1
                 rk = f"kotd_{cnt['region']:03d}_region"
-                names[rk] = f"{'Sea' if sea else 'Region'} {cnt['region']}"
+                names[rk] = NAMEOV.get(id(r), f"{'Sea' if sea else 'Region'} {cnt['region']}")
                 (region_keys_all if sea else region_keys_land).append(rk)
                 rd = {"key": rk, "areas": []}
                 for a in sorted(r, key=lambda a: order_key(ids_of(a, 1))):
                     cnt["area"] += 1
                     ak = f"kotd_{cnt['area']:04d}_area"
-                    names[ak] = f"{'Waters' if sea else 'Area'} {cnt['area']}"
+                    names[ak] = NAMEOV.get(id(a), f"{'Waters' if sea else 'Area'} {cnt['area']}")
                     ad = {"key": ak, "provinces": []}
                     for p in sorted(a, key=lambda p: order_key(PROV[p])):
                         cnt["province"] += 1
                         pk_ = f"kotd_{cnt['province']:04d}_province"
-                        names[pk_] = f"{'Waters' if sea else 'Province'} {cnt['province']}"
+                        _big = KEY[max(PROV[p], key=lambda i: area[i])]
+                        names[pk_] = OVR.get(_big, {}).get("name") or f"{'Waters' if sea else 'Province'} {cnt['province']}"
                         prov_key[p] = pk_
                         mem = sorted(PROV[p])
                         for i in mem:
@@ -310,8 +361,17 @@ Image.fromarray(pal[full]).save(os.path.join(md, "locations.png"), compress_leve
 sea_or_lake = np.array([False] + [KIND[i] in ("sea", "lake") for i in range(1, N + 1)] + [False] * len(void))
 riv = np.where(sea_or_lake[full], 254, 255).astype(np.uint8)
 del full
+# rivers from the region passes (regions/*_rivers.json: canvas x, y, value; 0 source, 1 junction, 3-15 width)
+import glob as _glob
+for _rf in sorted(_glob.glob(os.path.join(HERE, "regions", "*_rivers.json"))):
+    _rp = np.array(json.load(open(_rf, encoding="utf-8"))["pixels"], np.int64)
+    assert (riv[_rp[:, 1], _rp[:, 0]] == 255).all(), f"{_rf}: river pixels on water"
+    riv[_rp[:, 1], _rp[:, 0]] = _rp[:, 2]
+    print(os.path.basename(_rf), len(_rp), "river pixels")
 rpal = [0] * 768
-for i_, hx in {254: "ff0080", 255: "ffffff"}.items():
+for i_, hx in {0: "00ff00", 1: "ff0000", 2: "fffc00", 3: "00e1ff", 4: "00c8ff", 5: "0096ff", 6: "0064ff", 7: "0000ff",
+               8: "0000e1", 9: "0000c8", 10: "000096", 11: "000064", 12: "005500", 13: "007d00", 14: "009e00",
+               15: "18ce00", 254: "ff0080", 255: "ffffff"}.items():
     rpal[i_ * 3:i_ * 3 + 3] = [int(hx[k:k + 2], 16) for k in (0, 2, 4)]
 im = Image.frombytes("P", (CW, CH), riv.tobytes()); im.putpalette(rpal)
 im.save(os.path.join(md, "rivers.png"), optimize=True)
@@ -356,7 +416,7 @@ for i in range(1, N + 1):
     CLIM[i] = climate(i)
     if k == "land":
         TOPO[i] = RELIEF.get(KEY[i], "flatland")      # from the saved relief (terrain_base.py), so rules and ground agree
-        if TOPO[i] == "flatland" and wet_f[i] > 0.86 and not TAN[i]:
+        if TOPO[i] == "flatland" and wet_f[i] > 0.86 and not TAN[i] and KEY[i] not in OVR:
             TOPO[i] = "wetlands"
         q = FQ[i]                      # rank of the forest field among land locations, 0..1
         if TAN[i] or CLIM[i] == "arid":
@@ -409,6 +469,12 @@ for i in range(1, N + 1):
     else:
         RAW[i] = pool[int(rng_for(KEY[i]).integers(len(pool)))]
 
+for i in range(1, N + 1):              # region passes
+    o = OVR.get(KEY[i], {})
+    if KIND[i] in OWNABLE:
+        VEG[i] = o.get("vegetation", VEG[i]); RAW[i] = o.get("raw_material", RAW[i])
+        TOPO[i] = o.get("topography", TOPO[i])
+
 # ------------------------------------------------------------------ peoples (placeholder, from the map's symbols)
 def pic_to_canvas(px, py):
     X0 = 8400 - (930 + 0.5) * MI; Y0 = 1737 - (260 + 0.5) * MI
@@ -438,13 +504,14 @@ for i in range(1, N + 1):
 
 # test realms: the area holding the chosen symbol of each people
 REALMS = {   # tag: (name, adjective, culture, symbol (picture px), colour, town setup)
-    "KGE": ("Germanic Test Realm", "Germanic", "swabian", (827, 248), (90, 90, 96), "german_town"),
-    "KSL": ("Slavic Test Realm", "Slavic", "greater_polish", (1013, 318), (200, 200, 200), "polish_town"),
-    "KFR": ("Fleur-de-lis Test Realm", "Fleur-de-lis", "french", (527, 382), (60, 90, 170), "french_town"),
-    "KIT": ("Laurel Test Realm", "Laurel", "tuscan", (799, 519), (220, 180, 60), "french_town"),
+    # "KFR" (Fleur-de-lis Test Realm) retired 2026-12-09: the seven fleur-de-lis kingdoms (regions/fleur_kingdoms.py)
+    # "KGE", "KSL", "KIT" (Germanic, Slavic, Laurel Test Realms) retired 2026-12-17: Gautheim, the Slav Lands and the
+    # laurel city-states of regions/doc_kingdoms.py hold their land now
 }
 OWN, CAP = {}, {}
 for tag, (nm, adj, cul, sp, col, ts) in REALMS.items():
+    if sp is None:
+        continue
     x, y = pic_to_canvas(*sp)
     cand = [i for i in range(1, N + 1) if KIND[i] == "land"]
     cap = min(cand, key=lambda i: (cx[i] - x) ** 2 + (cy[i] - y) ** 2)
@@ -454,7 +521,20 @@ for tag, (nm, adj, cul, sp, col, ts) in REALMS.items():
         OWN[i] = tag
         CUL[i] = cul
     CAP[tag] = cap
-print("test realms:", {t: sum(1 for v in OWN.values() if v == t) for t in REALMS})
+# countries from the region passes (they own given keys; their people replace the placeholder people there)
+RANK, COA = {}, {}
+for tag, c in OVR_CTRY.items():
+    REALMS[tag] = (c["name"], c["adj"], c["culture"], None, tuple(c["color"]), c["town_setup"])
+    RELIGION[c["culture"]] = c["religion"]
+    RANK[tag] = c.get("rank", "rank_duchy")
+    if "coa" in c:
+        COA[tag] = c["coa"]
+    for k in c["keys"]:
+        if k in KEYID and KIND[KEYID[k]] in OWNABLE:
+            OWN[KEYID[k]] = tag
+            CUL[KEYID[k]] = c["culture"]
+    CAP[tag] = KEYID[c["capital"]]
+print("realms:", {t: sum(1 for v in OWN.values() if v == t) for t in REALMS})
 
 # ------------------------------------------------------------------ map text files
 key2col = {KEY[i]: COL[i] for i in range(1, N + 1)}
@@ -579,16 +659,25 @@ for dy, dx in ((0, 1), (0, -1), (1, 0), (-1, 0)):
         cand.setdefault(int(la), {}).setdefault(int(sb), []).append((int(x_), int(y_)))
 for i in sorted(cand):
     s = max(cand[i], key=lambda s: len(cand[i][s]))
+    tx_, ty_ = cx[i], cy[i]
+    if "port" in OVR.get(KEY[i], {}):                   # a region pass chose the shore (canvas [x, y]): the nearest
+        tx_, ty_ = OVR[KEY[i]]["port"]                  # shore pixel on any sea zone
+        s = min(cand[i], key=lambda s: min((x_ + BX - tx_) ** 2 + (y_ + BY - ty_) ** 2 for x_, y_ in cand[i][s]))
     pts = np.array(cand[i][s])
-    j = ((pts[:, 0] + BX - cx[i]) ** 2 + (pts[:, 1] + BY - cy[i]) ** 2).argmin()
+    j = ((pts[:, 0] + BX - tx_) ** 2 + (pts[:, 1] + BY - ty_) ** 2).argmin()
     x, y = pts[j][0] + BX, pts[j][1] + BY
     P.append(f"{KEY[i]};{KEY[s]};{x};{CH - y};x")
 wtext("in_game/map_data/ports.csv", "\n".join(P) + "\n")
-wtext("in_game/map_data/adjacencies.csv", "From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment\n")
+ADJ = ["From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment"]
+for f_, t_, thr, x0_, y0_, x1_, y1_ in OVR_STRAITS:         # straits from the region passes (box miles -> canvas, y up)
+    assert f_ in KEYID and t_ in KEYID and thr in KEYID, (f_, t_, thr)
+    ADJ.append(f"{f_};{t_};sea;{thr};{x0_ + BX};{CH - (y0_ + BY)};{x1_ + BX};{CH - (y1_ + BY)};strait")
+wtext("in_game/map_data/adjacencies.csv", "\n".join(ADJ) + "\n")
 print("ports:", len(P) - 1)
 
 # ------------------------------------------------------------------ localization
-LOC = ["l_english:"] + [f' {KEY[i]}: "{"Sea" if KIND[i] == "sea" else "Lake" if KIND[i] == "lake" else "Location"} {i:05d}"'
+LOC = ["l_english:"] + [f' {KEY[i]}: "' + (OVR.get(KEY[i], {}).get("name") or
+                        f'{"Sea" if KIND[i] == "sea" else "Lake" if KIND[i] == "lake" else "Location"} {int(KEY[i][5:]):05d}') + '"'
                         for i in range(1, N + 1)]
 LOC += [f' {v[0]}: "The Void"' for v in void]
 wtext("main_menu/localization/english/kotd_location_names_l_english.yml", "\n".join(LOC) + "\n", bom=True)
@@ -618,6 +707,21 @@ ws("05_characters.txt", "character_db = {\n}\n")
 TF = {"flatland": 1.0, "hills": 0.7, "plateau": 0.8, "wetlands": 0.5, "mountains": 0.4}
 VF = {"farmland": 1.4, "grasslands": 1.0, "woods": 0.8, "forest": 0.6, "sparse": 0.5, "desert": 0.3}
 CF = {"subpolar": 0.5, "arid": 0.6, "continental": 1.0, "mediterranean": 1.0, "subtropical": 0.9}
+# realms with a set population (a region pass's "population": total human thousands, culture, religion, towns'
+# burgher share): their placeholder pops are scaled to that total, of that culture; their nobles are left out (the
+# region pass gives its own upper class through "extra_pops", e.g. the Dawn's wraiths)
+POPSET = {t: c["population"] for t, c in OVR_CTRY.items() if "population" in c}
+ACCEPTED = {t: c.get("accepted", []) for t, c in OVR_CTRY.items()}
+def _raw_size(i):
+    sz = 6.0 * (480.0 / area[i]) ** 0.8
+    sz = float(np.clip(sz, 0.6, 15.0)) * TF[TOPO[i]] * VF[VEG[i]] * CF[CLIM[i]]
+    if KIND[i] == "volcanic":
+        sz *= 0.6
+    return sz * OVR.get(KEY[i], {}).get("pop", 1.0)
+_popscale = {}
+for t, ps in POPSET.items():
+    raw = sum(_raw_size(i) for i in OWN if OWN[i] == t)
+    _popscale[t] = ps["total"] / raw
 PP = ["locations = {\n"]
 total = 0.0
 for i in range(1, N + 1):
@@ -627,9 +731,27 @@ for i in range(1, N + 1):
     size = float(np.clip(size, 0.6, 15.0)) * TF[TOPO[i]] * VF[VEG[i]] * CF[CLIM[i]]
     if KIND[i] == "volcanic":
         size *= 0.6
+    size *= OVR.get(KEY[i], {}).get("pop", 1.0)
     c, rel = CUL[i], RELIGION[CUL[i]]
     tag = OWN.get(i)
     PP.append(f"{KEY[i]} = {{\n")
+    for (pt, psz, pc, prl) in OVR.get(KEY[i], {}).get("extra_pops", []):
+        PP.append(f"\tdefine_pop = {{ type = {pt} size = {psz:.3f} culture = {pc} religion = {prl} }}\n")
+    if tag in POPSET:
+        ps = POPSET[tag]
+        size = _raw_size(i) * _popscale[tag]
+        if size <= 0:                # a region pass emptied it of the living ("pop": 0): only its extra_pops are here
+            PP.append("}\n")
+            continue
+        c, rel = ps["culture"], ps["religion"]
+        town = CAP[tag] == i or "rank" in OVR.get(KEY[i], {})
+        bsh = ps.get("town_burghers", 0.25) if town else 0.0
+        if bsh:
+            PP.append(f"\tdefine_pop = {{ type = burghers size = {size * bsh:.3f} culture = {c} religion = {rel} }}\n")
+        PP.append(f"\tdefine_pop = {{ type = clergy size = {size * 0.005:.3f} culture = {c} religion = {rel} }}\n")
+        PP.append(f"\tdefine_pop = {{ type = peasants size = {size * (1 - bsh - 0.005):.3f} culture = {c} religion = {rel} }}\n}}\n")
+        total += size
+        continue
     if tag:
         cap = CAP[tag] == i
         PP.append(f"\tdefine_pop = {{ type = nobles size = {0.05 if cap else 0.02:.3f} culture = {c} religion = {rel} }}\n")
@@ -641,16 +763,21 @@ for i in range(1, N + 1):
     total += size
 PP.append("}\n")
 ws("06_pops.txt", "".join(PP))
+_caps = {KEY[CAP[t]] for t in REALMS}
 ws("07_cities_and_buildings.txt", "locations = {\n" + "".join(
-    f"\t{KEY[CAP[t]]} = {{ rank = town town_setup = {REALMS[t][5]} }}\n" for t in REALMS) + "}\n")
+    f"\t{KEY[CAP[t]]} = {{ rank = town town_setup = {REALMS[t][5]} }}\n" for t in REALMS) + "".join(
+    f"\t{k} = {{ rank = {o['rank']} town_setup = {o['town_setup']} }}\n"        # towns and cities the region passes set
+    for k, o in sorted(OVR.items()) if "rank" in o and k not in _caps) + "}\n")
 ws("08_institutions.txt", "locations = {\n" + "".join(
     f"{KEY[i]} = {{\n\tfeudalism = yes\n\tlegalism = yes\n\tmeritocracy = yes\n}}\n" for i in sorted(OWN)) + "}\n")
 ws("09_roads.txt", "road_network = {\n}\n")
 C = ["current_age = age_1_traditions\n\ncountries = {\n\tcountries = {\n"]
 for tag, (nm, adj, cul, sp, col, ts) in REALMS.items():
     owned = [KEY[i] for i in sorted(OWN) if OWN[i] == tag]
-    C.append(f"\n\t{tag} = {{ # {nm} (placeholder)\n\t\town_control_core = {{\n{wrap(owned, 8, chr(9) * 3)}\n\t\t}}\n")
-    C.append("\t\tcountry_rank = rank_duchy\n\t\tstarting_technology_level = 3\n")
+    C.append(f"\n\t{tag} = {{ # {nm}{'' if tag in OVR_CTRY else ' (placeholder)'}\n\t\town_control_core = {{\n{wrap(owned, 8, chr(9) * 3)}\n\t\t}}\n")
+    C.append(f"\t\tcountry_rank = {RANK.get(tag, 'rank_duchy')}\n\t\tstarting_technology_level = 3\n")
+    if ACCEPTED.get(tag):
+        C.append("\t\taccepted_cultures = { " + " ".join(ACCEPTED[tag]) + " }\n")
     C.append("\t\tgovernment = {\n\t\t\ttype = monarchy\n\t\t\their_selection = cognatic_primogeniture\n\t\t\truler = random\n\t\t}\n")
     C.append("\t\tdiscovered_regions = {\n" + wrap(region_keys_all, 10, chr(9) * 3) + "\n\t\t}\n")
     C.append(f"\t\tcapital = {KEY[CAP[tag]]}\n\t}}\n")
@@ -704,6 +831,12 @@ wtext("in_game/setup/countries/kotd_countries.txt", "".join(
     f"{t} = {{\n\tcolor = rgb {{ {c[0]} {c[1]} {c[2]} }}\n\tcolor2 = rgb {{ 20 20 20 }}\n\tculture_definition = {cul}\n"
     f"\treligion_definition = {RELIGION[cul]}\n\tdescription_category = administrative\n\tdifficulty = 2\n}}\n\n"
     for t, (nm, adj, cul, sp, c, ts) in REALMS.items()), bom=True)
+COAL = ["# Kingdom of the Dawn - flags of the region passes' countries (generated by tools/map/build_game.py)"]
+for t, c in COA.items():
+    COAL.append(f"{t} = {{\n\tpattern = \"{c['pattern']}\"\n\tcolor1 = \"{c['color1']}\"\n\tcolor2 = \"{c['color2']}\"\n"
+                f"\tcolored_emblem = {{\n\t\ttexture = \"{c['emblem']}\"\n\t\tcolor1 = color2\n\t\tcolor2 = color2\n"
+                f"\t\tinstance = {{ position = {{ 0.5 0.5 }} scale = {{ {c['scale']} {c['scale']} }} }}\n\t}}\n}}")
+wtext("main_menu/common/coat_of_arms/coat_of_arms/kotd_countries.txt", "\n".join(COAL) + "\n", bom=True)
 LC = ["l_english:", ' default_dynasty: "of the Dawn"']
 for t, (nm, adj, *_r) in REALMS.items():
     LC += [f' {t}: "{nm}"', f' {t}_ADJ: "{adj}"']

@@ -1,1 +1,13 @@
 From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
+kotd_00294;kotd_00296;sea;kotd_15917;9804;7225;9804;7232;strait
+kotd_00405;kotd_00406;sea;kotd_15984;9762;7190;9766;7186;strait
+kotd_00407;kotd_00295;sea;kotd_15985;9811;7179;9813;7186;strait
+kotd_00408;kotd_00409;sea;kotd_15985;9860;7141;9867;7141;strait
+kotd_00690;kotd_00559;sea;kotd_16025;9962;7079;9968;7089;strait
+kotd_00833;kotd_00986;sea;kotd_16104;9847;6941;9847;6934;strait
+kotd_01394;kotd_01395;sea;kotd_16230;9743;6800;9749;6802;strait
+kotd_01427;kotd_01429;sea;kotd_16234;10044;6791;10048;6796;strait
+kotd_01219;kotd_01218;sea;kotd_16236;10159;6831;10156;6827;strait
+kotd_01431;kotd_01696;sea;kotd_16285;10088;6759;10083;6755;strait
+kotd_01694;kotd_01693;sea;kotd_16284;10018;6705;10017;6697;strait
+kotd_00407;kotd_00408;sea;kotd_15985;9818;7165;9830;7160;strait

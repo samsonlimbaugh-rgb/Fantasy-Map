@@ -1,0 +1,35 @@
+﻿# Kingdom of the Dawn: wonders on the map (tools/map/regions/dawn_keep.py)
+
+# Each city_data file that defines "template unique_buildings" replaces the one read before it (the mod's emptied
+# DLC overrides included), so this file is named to be read last; it keeps the base game's two entries.
+template unique_buildings
+{
+	default_variables = {
+		large_clergy_meshes = large_clergy_meshes
+		fort_meshes = fort_meshes
+		bastion_meshes = bastion_meshes
+	}
+	code =
+	[[
+		load_template = sitges_church {replace_meshes = @large_clergy_meshes}
+		load_template = tre_kronor
+		{
+			replace_meshes_fort = fort_meshes
+			replace_meshes_bastion = bastion_meshes
+		}
+		kotd_dawn_tower = {
+			only_in_location = kotd_01041
+			order = -1
+			size = large
+			mesh_list = kotd_dawn_tower_meshes
+			contributors =
+			{
+				always_one = 1.0
+			}
+			filter_func = closest_to_position
+			weight_func = close_to_center_weights
+			filter_data = {10199.5 0.0 6872.5}
+			allow_demote = no
+		}
+	]]
+}

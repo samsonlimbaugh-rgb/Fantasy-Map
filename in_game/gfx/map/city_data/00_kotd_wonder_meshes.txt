@@ -1,0 +1,8 @@
+﻿# Kingdom of the Dawn: meshes of the wonders on the map (tools/map/regions/dawn_keep.py)
+mesh_list =
+{
+	name = "kotd_dawn_tower_meshes"
+	scale_settings_large = { bias = 0 min = 1 max = 1 }
+	should_spawn_flags = no
+	kotd_dawn_tower_mesh = 1
+}

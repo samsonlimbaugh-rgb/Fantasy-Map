@@ -1,23 +1,167 @@
-﻿KGE_scenario = {
-	country = KGE
+﻿DWN_scenario = {
+	country = DWN
 	player_playstyle = MILITARY
 	player_proficiency = NOVICE
 	bookmark = bookmark_1337
 }
-KSL_scenario = {
-	country = KSL
+AUR_scenario = {
+	country = AUR
 	player_playstyle = MILITARY
 	player_proficiency = NOVICE
 	bookmark = bookmark_1337
 }
-KFR_scenario = {
-	country = KFR
+BEL_scenario = {
+	country = BEL
 	player_playstyle = MILITARY
 	player_proficiency = NOVICE
 	bookmark = bookmark_1337
 }
-KIT_scenario = {
-	country = KIT
+COR_scenario = {
+	country = COR
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+DOR_scenario = {
+	country = DOR
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+EST_scenario = {
+	country = EST
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+FON_scenario = {
+	country = FON
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+GAR_scenario = {
+	country = GAR
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+GAU_scenario = {
+	country = GAU
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+FER_scenario = {
+	country = FER
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+MGN_scenario = {
+	country = MGN
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+MTV_scenario = {
+	country = MTV
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+PTV_scenario = {
+	country = PTV
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+INV_scenario = {
+	country = INV
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+SOL_scenario = {
+	country = SOL
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+MRT_scenario = {
+	country = MRT
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+GLV_scenario = {
+	country = GLV
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+ULT_scenario = {
+	country = ULT
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+MAR_scenario = {
+	country = MAR
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+TAU_scenario = {
+	country = TAU
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+SLV_scenario = {
+	country = SLV
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+POL_scenario = {
+	country = POL
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+ZAF_scenario = {
+	country = ZAF
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+DAR_scenario = {
+	country = DAR
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+OLY_scenario = {
+	country = OLY
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+FOR_scenario = {
+	country = FOR
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+BLK_scenario = {
+	country = BLK
+	player_playstyle = MILITARY
+	player_proficiency = NOVICE
+	bookmark = bookmark_1337
+}
+SIN_scenario = {
+	country = SIN
 	player_playstyle = MILITARY
 	player_proficiency = NOVICE
 	bookmark = bookmark_1337

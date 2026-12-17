@@ -1,0 +1,23 @@
+# Kingdom of the Dawn: the Tower of the Dawn - the Kutubiyya (Across the Pillars DLC) in ivory (tools/map/regions/dawn_keep.py)
+pdxmesh = {
+	name = "kotd_dawn_tower_mesh"
+	file = "kotd_dawn_tower.mesh"
+	scale = 0.2                     # twice the DLC's size
+
+	meshsettings = {
+		name = "mosque_full_model_1Shape"
+		index = 0
+		texture_diffuse = "kotd_dawn_tower_diffuse.dds"
+		texture_normal = "d009_building_monument_maghrebi_al_qarawiyyin_kutubiyya_normal.dds"
+		texture_specular = "d009_building_monument_maghrebi_al_qarawiyyin_kutubiyya_properties.dds"
+		shader = "snap_to_terrain_atlas"
+		texture = { file = "d009_building_monument_maghrebi_kutubiyya_ao_unique.dds" index = 5 }
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+
+}
+
+entity = {
+	name = "kotd_dawn_tower_entity"
+	pdxmesh = "kotd_dawn_tower_mesh"
+}

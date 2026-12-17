@@ -1,4 +1,76 @@
-﻿KGE = {
+﻿DWN = {
+	color = rgb { 240 215 140 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = udzalim
+	religion_definition = nestorianism
+	description_category = administrative
+	difficulty = 2
+}
+
+AUR = {
+	color = rgb { 50 80 170 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = french
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+BEL = {
+	color = rgb { 215 185 115 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = french
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+COR = {
+	color = rgb { 140 195 235 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = french
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+DOR = {
+	color = rgb { 230 135 40 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = french
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+EST = {
+	color = rgb { 115 75 40 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = french
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+FON = {
+	color = rgb { 245 228 110 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = french
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+GAR = {
+	color = rgb { 235 235 235 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = french
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+GAU = {
 	color = rgb { 90 90 96 }
 	color2 = rgb { 20 20 20 }
 	culture_definition = swabian
@@ -7,7 +79,106 @@
 	difficulty = 2
 }
 
-KSL = {
+FER = {
+	color = rgb { 220 180 60 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = tuscan
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+MGN = {
+	color = rgb { 50 80 170 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = tuscan
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+MTV = {
+	color = rgb { 235 235 235 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = tuscan
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+PTV = {
+	color = rgb { 230 135 40 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = tuscan
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+INV = {
+	color = rgb { 140 195 235 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = tuscan
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+SOL = {
+	color = rgb { 115 75 40 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = tuscan
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+MRT = {
+	color = rgb { 245 228 110 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = tuscan
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+GLV = {
+	color = rgb { 215 185 115 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = tuscan
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+ULT = {
+	color = rgb { 245 228 110 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = tuscan
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+MAR = {
+	color = rgb { 140 195 235 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = french
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+TAU = {
+	color = rgb { 230 135 40 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = french
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+SLV = {
 	color = rgb { 200 200 200 }
 	color2 = rgb { 20 20 20 }
 	culture_definition = greater_polish
@@ -16,19 +187,64 @@ KSL = {
 	difficulty = 2
 }
 
-KFR = {
-	color = rgb { 60 90 170 }
+POL = {
+	color = rgb { 245 228 110 }
 	color2 = rgb { 20 20 20 }
-	culture_definition = french
+	culture_definition = greater_polish
 	religion_definition = catholic
 	description_category = administrative
 	difficulty = 2
 }
 
-KIT = {
-	color = rgb { 220 180 60 }
+ZAF = {
+	color = rgb { 235 235 235 }
 	color2 = rgb { 20 20 20 }
-	culture_definition = tuscan
+	culture_definition = hungarian
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+DAR = {
+	color = rgb { 115 75 40 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = hungarian
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+OLY = {
+	color = rgb { 140 195 235 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = greek_culture
+	religion_definition = orthodox
+	description_category = administrative
+	difficulty = 2
+}
+
+FOR = {
+	color = rgb { 70 70 70 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = hungarian
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+BLK = {
+	color = rgb { 25 25 25 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = hungarian
+	religion_definition = catholic
+	description_category = administrative
+	difficulty = 2
+}
+
+SIN = {
+	color = rgb { 230 135 40 }
+	color2 = rgb { 20 20 20 }
+	culture_definition = hungarian
 	religion_definition = catholic
 	description_category = administrative
 	difficulty = 2

@@ -3,15 +3,15 @@ institution_manager = {
 	institutions = {
 		feudalism = {
 			active = yes
-			birth_place = kotd_02839
+			birth_place = kotd_01041
 		}
 		legalism = {
 			active = yes
-			birth_place = kotd_09081
+			birth_place = kotd_06118
 		}
 		meritocracy = {
 			active = yes
-			birth_place = kotd_06118
+			birth_place = kotd_05259
 		}
 	}
 }

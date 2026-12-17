@@ -82,6 +82,17 @@ def main():
     glow = np.exp(-dcoast / 6.0)[..., None]                           # thin bright band right at the shore
     col = col * (1 - 0.25 * glow) + np.array([66, 138, 128]) * 0.25 * glow
     col = col * (1 + 0.06 * var[..., None])
+    # drowned land a region pass marks (base/terrain.npz "ghost", 0-255): deep, but lighter, as vanilla's water showed
+    # Earth's continents (user, 2026-12-09: the old peninsula "should just be a lighter color")
+    T = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "base", "terrain.npz"))
+    if "ghost" in T:
+        import json
+        BX, BY, BW, BH = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "base", "locations.json"),
+                                        encoding="utf-8"))["box"]
+        gc = np.zeros((8192, 16384), np.float32)
+        gc[BY:BY + BH, BX:BX + BW] = T["ghost"].astype(np.float32) / 255.0
+        gw = gaussian_filter(gc.reshape(4096, 2, 8192, 2).mean(axis=(1, 3)), 1.5)[..., None] * (~land[..., None])
+        col = col * (1 - 0.7 * gw) + np.array([44, 104, 104]) * 0.7 * gw
     col = np.where(land[..., None], np.array([41, 113, 115]), col)    # under land: vanilla's land value
     rgba = np.dstack([np.clip(col, 0, 255).astype(np.uint8), np.full(h.shape, 255, np.uint8)])
     save_dds(os.path.join(OUT, "watercolor_rgb_waterspec_a.dds"), rgba)

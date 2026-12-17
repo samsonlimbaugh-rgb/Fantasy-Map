@@ -1,0 +1,5528 @@
+{
+"locations": {
+"kotd_00296": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Aganig",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.129,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00292": {
+"vegetation": "grasslands",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Liqa",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.075,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00293": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Zugilkha",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.037,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00404": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Lalgar",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.07,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00405": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Akaqemar",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.128,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00541": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Alangidir",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.065,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00542": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Gikha",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.104,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00294": {
+"vegetation": "sparse",
+"raw_material": "iron",
+"pop": 0.35,
+"name": "Khamad",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.058,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00295": {
+"vegetation": "grasslands",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Bamar",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.069,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00409": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Nirasha",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.016,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00410": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Talqe",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.082,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00412": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.3,
+"name": "Tashilgul",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.036,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00414": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.3,
+"name": "Bikha",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.046,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00416": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Qaqez",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.032,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00418": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Agakantez",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.032,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00419": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Agagarag",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.084,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00422": {
+"vegetation": "grasslands",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Zazlam",
+"rank": "town",
+"town_setup": "greek_town_port",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.096,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00424": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Zaqkhez",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.044,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00543": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Gilzed",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.056,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00547": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Ashentad",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.11,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00548": {
+"vegetation": "grasslands",
+"raw_material": "wool",
+"pop": 0.6,
+"name": "Namtar",
+"rank": "city",
+"town_setup": "greek_city_port",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.106,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00549": {
+"vegetation": "grasslands",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Limrutaq",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.027,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00550": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Agukhan",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.087,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00557": {
+"vegetation": "sparse",
+"raw_material": "salt",
+"pop": 0.35,
+"name": "Khumanqi",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.118,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00678": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Zikila",
+"rank": "town",
+"town_setup": "greek_town_port",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.049,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00679": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Alagagig",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.108,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00680": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Adedaz",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.088,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00686": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Khiril",
+"rank": "town",
+"town_setup": "greek_town_port",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.069,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00687": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Akanen",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.066,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00690": {
+"vegetation": "sparse",
+"raw_material": "salt",
+"pop": 0.35,
+"name": "Qasha",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.127,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00691": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Atadezgiq",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.086,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00833": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Azadelkul",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.136,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00844": {
+"vegetation": "grasslands",
+"raw_material": "iron",
+"pop": 0.35,
+"name": "Azazaz",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.134,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00846": {
+"vegetation": "grasslands",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Amalal",
+"rank": "town",
+"town_setup": "greek_town_port",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.071,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00406": {
+"vegetation": "grasslands",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Lazad-Ladil",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.108,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00407": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Targar",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.054,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00425": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Adashal"
+},
+"kotd_00426": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Badbishaq"
+},
+"kotd_00559": {
+"vegetation": "grasslands",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Bakizan"
+},
+"kotd_00560": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Litikaq"
+},
+"kotd_00408": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Garar",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.072,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00562": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Aniqri",
+"rank": "town",
+"town_setup": "greek_town_port"
+},
+"kotd_01429": {
+"vegetation": "sparse",
+"raw_material": "iron",
+"pop": 0.35,
+"name": "Aranreraz"
+},
+"kotd_01393": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Azaznam"
+},
+"kotd_01394": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Lamtikaz"
+},
+"kotd_01427": {
+"vegetation": "grasslands",
+"raw_material": "livestock",
+"pop": 0.0,
+"name": "Markhegez",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.095,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_01428": {
+"vegetation": "sparse",
+"raw_material": "salt",
+"pop": 0.0,
+"name": "Garaz",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.016,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_01694": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.0,
+"name": "Mamit",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.09,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_01696": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.0,
+"name": "Zula",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.168,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_01693": {
+"vegetation": "woods",
+"raw_material": "livestock",
+"pop": 0.0,
+"name": "Tazil",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.091,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_01695": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.0,
+"name": "Dalnadmu",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.097,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_02063": {
+"vegetation": "grasslands",
+"raw_material": "wool",
+"pop": 0.0,
+"name": "Khalze",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.13,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_02064": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.0,
+"name": "Rama",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.139,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_02065": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.0,
+"name": "Anirarni",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.204,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_02061": {
+"vegetation": "grasslands",
+"raw_material": "livestock",
+"pop": 0.0,
+"name": "Ashemiqra",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.148,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_02533": {
+"vegetation": "grasslands",
+"raw_material": "iron",
+"pop": 0.0,
+"name": "Riqen",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.129,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_02062": {
+"vegetation": "grasslands",
+"raw_material": "iron",
+"pop": 0.0,
+"name": "Babal-Garar",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.117,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_02534": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.0,
+"name": "Azag",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.143,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_02535": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.0,
+"name": "Lilezir",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.163,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_02536": {
+"vegetation": "grasslands",
+"raw_material": "livestock",
+"pop": 0.0,
+"name": "Kalaq",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.058,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_02537": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.0,
+"name": "Dudalag",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.109,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_03049": {
+"vegetation": "grasslands",
+"raw_material": "wool",
+"pop": 0.0,
+"name": "Dazimgiz",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.071,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_03050": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.0,
+"name": "Riguz",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.13,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_02531": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.0,
+"name": "Guntili",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.113,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_02532": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.0,
+"name": "Lartu",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.122,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_03956": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.0,
+"name": "Akhalziq",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.121,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_04351": {
+"vegetation": "woods",
+"raw_material": "livestock",
+"pop": 0.0,
+"name": "Rakhadil",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.128,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_04352": {
+"vegetation": "woods",
+"raw_material": "wool",
+"pop": 0.0,
+"name": "Gashala",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.121,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_04353": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.0,
+"name": "Ladikan",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.08,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_04354": {
+"vegetation": "grasslands",
+"raw_material": "stone",
+"pop": 0.0,
+"name": "Ligashuz",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.094,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_04349": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.0,
+"name": "Rinal",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.099,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_04350": {
+"vegetation": "grasslands",
+"raw_material": "livestock",
+"pop": 0.0,
+"name": "Shateka",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.1,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_04743": {
+"vegetation": "woods",
+"raw_material": "livestock",
+"pop": 0.0,
+"name": "Mikhizar",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.096,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_04744": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.0,
+"name": "Talshem",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.084,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_04745": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.0,
+"name": "Amildanil",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.076,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_05147": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.0,
+"name": "Khasheg",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.102,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_05148": {
+"vegetation": "woods",
+"raw_material": "wool",
+"pop": 0.0,
+"name": "Shaza",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.062,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_05149": {
+"vegetation": "sparse",
+"raw_material": "iron",
+"pop": 0.0,
+"name": "Zamimkem",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.113,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_05150": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.0,
+"name": "Alaridig",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.079,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_05151": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.0,
+"name": "Araze",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.132,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_05152": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.0,
+"name": "Zargir",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.06,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_05938": {
+"vegetation": "woods",
+"raw_material": "fish",
+"pop": 0.0,
+"name": "Kaqal",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.089,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_05939": {
+"vegetation": "grasslands",
+"raw_material": "wool",
+"pop": 0.0,
+"name": "Anelezshil",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.107,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_05940": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.0,
+"name": "Bidza",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.112,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_05941": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.0,
+"name": "Adenir",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.094,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_05942": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.0,
+"name": "Kiqal",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.137,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_05943": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.0,
+"name": "Kalalba",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.15,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_06455": {
+"vegetation": "woods",
+"raw_material": "iron",
+"pop": 0.0,
+"name": "Gizar",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.084,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_06924": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.0,
+"name": "Alalgad",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.098,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_06925": {
+"vegetation": "woods",
+"raw_material": "iron",
+"pop": 0.0,
+"name": "Khazaquz",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.096,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_06926": {
+"vegetation": "grasslands",
+"raw_material": "livestock",
+"pop": 0.0,
+"name": "Aregakhaq",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.121,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_06927": {
+"vegetation": "grasslands",
+"raw_material": "wool",
+"pop": 0.0,
+"name": "Aradarshel",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.14,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_07306": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.0,
+"name": "Nanal",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.071,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_07307": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.0,
+"name": "Azuqnem",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.079,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_07308": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.0,
+"name": "Agarag",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.135,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_07643": {
+"vegetation": "sparse",
+"raw_material": "iron",
+"pop": 0.0,
+"name": "Kazer",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.077,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_07644": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.0,
+"name": "Mabaga",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.11,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_06920": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.0,
+"name": "Aqargakhen",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.161,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_06921": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.0,
+"name": "Lishazshiq",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.143,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_06922": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.0,
+"name": "Zigin",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.109,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_07302": {
+"vegetation": "sparse",
+"raw_material": "iron",
+"pop": 0.0,
+"name": "Rutite",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.113,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_07303": {
+"vegetation": "sparse",
+"raw_material": "iron",
+"pop": 0.0,
+"name": "Atali",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.11,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_07304": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.0,
+"name": "Alaberter",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.151,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_07637": {
+"vegetation": "grasslands",
+"raw_material": "wool",
+"pop": 0.0,
+"name": "Agaqaz",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.092,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_07638": {
+"vegetation": "grasslands",
+"raw_material": "iron",
+"pop": 0.0,
+"name": "Atiqem",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.127,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_06923": {
+"vegetation": "grasslands",
+"raw_material": "iron",
+"pop": 0.0,
+"name": "Kirabal",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.073,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_07305": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.0,
+"name": "Aderan",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.119,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_07639": {
+"vegetation": "grasslands",
+"raw_material": "livestock",
+"pop": 0.0,
+"name": "Aradad",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.105,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_07640": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.0,
+"name": "Azaler",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.095,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_07641": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.0,
+"name": "Lanaq",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.086,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_07642": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.0,
+"name": "Larta",
+"extra_pops": [
+[
+"kotd_wraiths",
+0.126,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_00561": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Gadi"
+},
+"kotd_00563": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Akilalkhar"
+},
+"kotd_00564": {
+"vegetation": "grasslands",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Agagu-Gadir"
+},
+"kotd_00697": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Ratarin"
+},
+"kotd_00698": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Adakhir"
+},
+"kotd_00699": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Naqa"
+},
+"kotd_00700": {
+"vegetation": "grasslands",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Anulbaqra"
+},
+"kotd_00701": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Atemligir"
+},
+"kotd_00702": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Magarlug"
+},
+"kotd_00703": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.3,
+"name": "Aqarkili"
+},
+"kotd_00704": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.35,
+"name": "Lakuq"
+},
+"kotd_00705": {
+"vegetation": "grasslands",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Ziliglad"
+},
+"kotd_00706": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.3,
+"name": "Dugakhad"
+},
+"kotd_00707": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.3,
+"name": "Nilil"
+},
+"kotd_00708": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Azalkhag"
+},
+"kotd_00709": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Adizez"
+},
+"kotd_00710": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Gashashin"
+},
+"kotd_00711": {
+"vegetation": "farmland",
+"raw_material": "wheat",
+"pop": 0.75,
+"name": "Anigiq"
+},
+"kotd_00712": {
+"vegetation": "farmland",
+"raw_material": "wheat",
+"pop": 0.75,
+"name": "Lakhar"
+},
+"kotd_00713": {
+"vegetation": "farmland",
+"raw_material": "legumes",
+"pop": 0.75,
+"name": "Qarum"
+},
+"kotd_00714": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.35,
+"name": "Aregag"
+},
+"kotd_00715": {
+"vegetation": "farmland",
+"raw_material": "livestock",
+"pop": 0.75,
+"name": "Razkulil",
+"rank": "town",
+"town_setup": "greek_town_port"
+},
+"kotd_00716": {
+"vegetation": "farmland",
+"raw_material": "wheat",
+"pop": 0.75,
+"name": "Karuq"
+},
+"kotd_00717": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Budegaz"
+},
+"kotd_00718": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Akegaq"
+},
+"kotd_00719": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Kalal"
+},
+"kotd_00720": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Azarmi"
+},
+"kotd_00721": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Daqitar"
+},
+"kotd_00826": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Aminsha"
+},
+"kotd_00827": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Niqakhel"
+},
+"kotd_00828": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Kigil"
+},
+"kotd_00829": {
+"vegetation": "grasslands",
+"raw_material": "salt",
+"pop": 0.35,
+"name": "Shinshel"
+},
+"kotd_00830": {
+"vegetation": "grasslands",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Qaman"
+},
+"kotd_00837": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Abigedla"
+},
+"kotd_00838": {
+"vegetation": "sparse",
+"raw_material": "salt",
+"pop": 0.35,
+"name": "Lanmal",
+"rank": "town",
+"town_setup": "greek_town_port"
+},
+"kotd_00847": {
+"vegetation": "grasslands",
+"raw_material": "marble",
+"pop": 0.35,
+"name": "Amegil",
+"rank": "town",
+"town_setup": "greek_town_port"
+},
+"kotd_00848": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Darmi"
+},
+"kotd_00849": {
+"vegetation": "grasslands",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Shaquqlir"
+},
+"kotd_00850": {
+"vegetation": "sparse",
+"raw_material": "salt",
+"pop": 0.35,
+"name": "Dinaq-Zaraz"
+},
+"kotd_00851": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Alazeded"
+},
+"kotd_00852": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Alekhiq"
+},
+"kotd_00853": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.3,
+"name": "Zilmam"
+},
+"kotd_00854": {
+"vegetation": "farmland",
+"raw_material": "wheat",
+"pop": 0.75,
+"name": "Didag"
+},
+"kotd_00855": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.3,
+"name": "Atirar"
+},
+"kotd_00856": {
+"vegetation": "farmland",
+"raw_material": "legumes",
+"pop": 0.75,
+"name": "Ashazim"
+},
+"kotd_00857": {
+"vegetation": "sparse",
+"raw_material": "iron",
+"pop": 0.35,
+"name": "Ritazlil"
+},
+"kotd_00858": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.3,
+"name": "Akalenra"
+},
+"kotd_00859": {
+"vegetation": "farmland",
+"raw_material": "wheat",
+"pop": 0.75,
+"name": "Gadadbid"
+},
+"kotd_00860": {
+"vegetation": "grasslands",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Akugba"
+},
+"kotd_00861": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Dikanlad"
+},
+"kotd_00862": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Laza",
+"rank": "town",
+"town_setup": "greek_town_port"
+},
+"kotd_00863": {
+"vegetation": "grasslands",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Gada"
+},
+"kotd_00961": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Girban"
+},
+"kotd_00962": {
+"vegetation": "woods",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Rilaned"
+},
+"kotd_00963": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Ramanar"
+},
+"kotd_00964": {
+"vegetation": "sparse",
+"raw_material": "iron",
+"pop": 0.35,
+"name": "Daqirqam"
+},
+"kotd_00965": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Nidara"
+},
+"kotd_00966": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Timbal",
+"rank": "town",
+"town_setup": "greek_town_port"
+},
+"kotd_00967": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Diliq-Raral"
+},
+"kotd_00968": {
+"vegetation": "sparse",
+"raw_material": "salt",
+"pop": 0.35,
+"name": "Lagaz-Ralal"
+},
+"kotd_00969": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Dizen"
+},
+"kotd_00970": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Rabadnal"
+},
+"kotd_00971": {
+"vegetation": "grasslands",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Taqaz"
+},
+"kotd_00972": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Qartunqi"
+},
+"kotd_00973": {
+"vegetation": "farmland",
+"raw_material": "wheat",
+"pop": 0.75,
+"name": "Ababerel"
+},
+"kotd_00974": {
+"vegetation": "farmland",
+"raw_material": "wheat",
+"pop": 0.75,
+"name": "Zalarul"
+},
+"kotd_00975": {
+"vegetation": "woods",
+"raw_material": "salt",
+"pop": 0.35,
+"name": "Azeli"
+},
+"kotd_00976": {
+"vegetation": "woods",
+"raw_material": "iron",
+"pop": 0.6,
+"name": "Lagamal",
+"rank": "city",
+"town_setup": "greek_city_port"
+},
+"kotd_00977": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Akhiga"
+},
+"kotd_00978": {
+"vegetation": "farmland",
+"raw_material": "legumes",
+"pop": 0.75,
+"name": "Natagez"
+},
+"kotd_00979": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Ataqbalmi"
+},
+"kotd_00980": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Bakirkham"
+},
+"kotd_00981": {
+"vegetation": "farmland",
+"raw_material": "legumes",
+"pop": 0.75,
+"name": "Azalramlil"
+},
+"kotd_00982": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Abiqun"
+},
+"kotd_00983": {
+"vegetation": "grasslands",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Raqel",
+"rank": "town",
+"town_setup": "greek_town_port"
+},
+"kotd_00984": {
+"vegetation": "grasslands",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Zada"
+},
+"kotd_00985": {
+"vegetation": "woods",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Damel"
+},
+"kotd_00986": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Agenkhe"
+},
+"kotd_00987": {
+"vegetation": "grasslands",
+"raw_material": "iron",
+"pop": 0.35,
+"name": "Khilta"
+},
+"kotd_00988": {
+"vegetation": "grasslands",
+"raw_material": "iron",
+"pop": 0.35,
+"name": "Azirarzim",
+"rank": "town",
+"town_setup": "greek_town_port"
+},
+"kotd_00989": {
+"vegetation": "grasslands",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Qizag"
+},
+"kotd_00990": {
+"vegetation": "grasslands",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Kamza"
+},
+"kotd_00991": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Lazgu"
+},
+"kotd_00992": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Mabadin"
+},
+"kotd_00993": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Khukada"
+},
+"kotd_00994": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Laqnaqda"
+},
+"kotd_00995": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Shida"
+},
+"kotd_00996": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Gital"
+},
+"kotd_00997": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Akazater"
+},
+"kotd_00998": {
+"vegetation": "farmland",
+"raw_material": "wheat",
+"pop": 0.75,
+"name": "Lagadziq",
+"rank": "town",
+"town_setup": "greek_town_port"
+},
+"kotd_00999": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.35,
+"name": "Alabe"
+},
+"kotd_01000": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Zalaz"
+},
+"kotd_01001": {
+"vegetation": "farmland",
+"raw_material": "livestock",
+"pop": 0.75,
+"name": "Aganmag"
+},
+"kotd_01002": {
+"vegetation": "farmland",
+"raw_material": "livestock",
+"pop": 0.75,
+"name": "Dagu-Bamal"
+},
+"kotd_01003": {
+"vegetation": "farmland",
+"raw_material": "legumes",
+"pop": 0.75,
+"name": "Digag"
+},
+"kotd_01004": {
+"vegetation": "farmland",
+"raw_material": "wheat",
+"pop": 0.75,
+"name": "Lakharim"
+},
+"kotd_01005": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Ridid-Kadad"
+},
+"kotd_01006": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.35,
+"name": "Kanaldal"
+},
+"kotd_01007": {
+"vegetation": "grasslands",
+"raw_material": "iron",
+"pop": 0.35,
+"name": "Gazam"
+},
+"kotd_01008": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Adarkhil"
+},
+"kotd_01009": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Tamim-Qaraq"
+},
+"kotd_01010": {
+"vegetation": "farmland",
+"raw_material": "wheat",
+"pop": 0.75,
+"name": "Didkag"
+},
+"kotd_01011": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Qikhul"
+},
+"kotd_01012": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Qizazar"
+},
+"kotd_01013": {
+"vegetation": "farmland",
+"raw_material": "wheat",
+"pop": 0.75,
+"name": "Daqlul"
+},
+"kotd_01014": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Lanabig"
+},
+"kotd_01015": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.3,
+"name": "Arishil"
+},
+"kotd_01016": {
+"vegetation": "grasslands",
+"raw_material": "iron",
+"pop": 0.35,
+"name": "Liqkham",
+"rank": "town",
+"town_setup": "greek_town_port"
+},
+"kotd_01017": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.3,
+"name": "Azeza"
+},
+"kotd_01018": {
+"vegetation": "sparse",
+"raw_material": "iron",
+"pop": 0.35,
+"name": "Lariz"
+},
+"kotd_01019": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.35,
+"name": "Nunim"
+},
+"kotd_01020": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.35,
+"name": "Khudeg"
+},
+"kotd_01021": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.3,
+"name": "Kaqber"
+},
+"kotd_01022": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Qildirlad"
+},
+"kotd_01023": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Makheqkuz"
+},
+"kotd_01024": {
+"vegetation": "farmland",
+"raw_material": "wheat",
+"pop": 0.75,
+"name": "Azuzim"
+},
+"kotd_01025": {
+"vegetation": "grasslands",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Zardabi"
+},
+"kotd_01026": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Rakal"
+},
+"kotd_01027": {
+"vegetation": "farmland",
+"raw_material": "wheat",
+"pop": 0.75,
+"name": "Khalig"
+},
+"kotd_01028": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Amasherdam"
+},
+"kotd_01029": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.3,
+"name": "Zazlalbir"
+},
+"kotd_01030": {
+"vegetation": "farmland",
+"raw_material": "legumes",
+"pop": 0.75,
+"name": "Ararugad"
+},
+"kotd_01031": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.3,
+"name": "Azaltug"
+},
+"kotd_01032": {
+"vegetation": "farmland",
+"raw_material": "legumes",
+"pop": 0.75,
+"name": "Arala-Ralaz",
+"rank": "town",
+"town_setup": "greek_town"
+},
+"kotd_01033": {
+"vegetation": "grasslands",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Marizler"
+},
+"kotd_01034": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.3,
+"name": "Azigambu"
+},
+"kotd_01035": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Diqrar"
+},
+"kotd_01036": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Gagded"
+},
+"kotd_01037": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Dizelzir"
+},
+"kotd_01038": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Khagdar"
+},
+"kotd_01039": {
+"vegetation": "grasslands",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Atuqal"
+},
+"kotd_01040": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Sharaq"
+},
+"kotd_01041": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 1.0,
+"name": "Anzagar-Udzala",
+"port": [
+10209,
+1321
+],
+"extra_pops": [
+[
+"kotd_wraiths",
+7.19,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_01165": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Miqaq-Danil"
+},
+"kotd_01166": {
+"vegetation": "sparse",
+"raw_material": "salt",
+"pop": 0.35,
+"name": "Adashader"
+},
+"kotd_01167": {
+"vegetation": "grasslands",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Nalir"
+},
+"kotd_01168": {
+"vegetation": "woods",
+"raw_material": "salt",
+"pop": 0.35,
+"name": "Zildekhar"
+},
+"kotd_01169": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Giqar"
+},
+"kotd_01170": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Rirag"
+},
+"kotd_01171": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Amagkhun"
+},
+"kotd_01172": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Anena"
+},
+"kotd_01173": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Shirdaz"
+},
+"kotd_01174": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Zarlim"
+},
+"kotd_01175": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Ralaz"
+},
+"kotd_01176": {
+"vegetation": "farmland",
+"raw_material": "legumes",
+"pop": 0.75,
+"name": "Alane"
+},
+"kotd_01177": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Qagel"
+},
+"kotd_01178": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Niki"
+},
+"kotd_01179": {
+"vegetation": "woods",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Adalzisha"
+},
+"kotd_01180": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Adinqar"
+},
+"kotd_01181": {
+"vegetation": "grasslands",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Khiraq"
+},
+"kotd_01182": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.35,
+"name": "Ragti"
+},
+"kotd_01183": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Lama"
+},
+"kotd_01184": {
+"vegetation": "grasslands",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Arardarul"
+},
+"kotd_01185": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Zigir"
+},
+"kotd_01186": {
+"vegetation": "grasslands",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Adazagdid"
+},
+"kotd_01187": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Lambal"
+},
+"kotd_01188": {
+"vegetation": "farmland",
+"raw_material": "legumes",
+"pop": 0.75,
+"name": "Akata"
+},
+"kotd_01189": {
+"vegetation": "farmland",
+"raw_material": "legumes",
+"pop": 0.75,
+"name": "Lalibaq"
+},
+"kotd_01190": {
+"vegetation": "sparse",
+"raw_material": "iron",
+"pop": 0.35,
+"name": "Akhidar"
+},
+"kotd_01191": {
+"vegetation": "farmland",
+"raw_material": "wheat",
+"pop": 0.75,
+"name": "Qizeqkeq"
+},
+"kotd_01192": {
+"vegetation": "sparse",
+"raw_material": "iron",
+"pop": 0.35,
+"name": "Gugamler"
+},
+"kotd_01193": {
+"vegetation": "farmland",
+"raw_material": "wheat",
+"pop": 0.75,
+"name": "Arashan",
+"rank": "town",
+"town_setup": "greek_town"
+},
+"kotd_01194": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Dalti"
+},
+"kotd_01195": {
+"vegetation": "farmland",
+"raw_material": "livestock",
+"pop": 0.75,
+"name": "Daqum"
+},
+"kotd_01196": {
+"vegetation": "farmland",
+"raw_material": "wheat",
+"pop": 0.75,
+"name": "Kishe-Narar"
+},
+"kotd_01197": {
+"vegetation": "grasslands",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Dazadag"
+},
+"kotd_01198": {
+"vegetation": "farmland",
+"raw_material": "wheat",
+"pop": 0.75,
+"name": "Dugar"
+},
+"kotd_01199": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Alarkhe"
+},
+"kotd_01200": {
+"vegetation": "farmland",
+"raw_material": "wheat",
+"pop": 0.75,
+"name": "Damnal"
+},
+"kotd_01201": {
+"vegetation": "farmland",
+"raw_material": "livestock",
+"pop": 0.75,
+"name": "Zaral-Gagar",
+"rank": "town",
+"town_setup": "greek_town"
+},
+"kotd_01202": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Gakil"
+},
+"kotd_01203": {
+"vegetation": "farmland",
+"raw_material": "livestock",
+"pop": 0.75,
+"name": "Quzamkir"
+},
+"kotd_01204": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.35,
+"name": "Shaqraka"
+},
+"kotd_01205": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Abagag"
+},
+"kotd_01206": {
+"vegetation": "farmland",
+"raw_material": "legumes",
+"pop": 0.75,
+"name": "Aqadaq"
+},
+"kotd_01207": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.3,
+"name": "Razi"
+},
+"kotd_01208": {
+"vegetation": "farmland",
+"raw_material": "livestock",
+"pop": 0.75,
+"name": "Alaga"
+},
+"kotd_01209": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Midkhe"
+},
+"kotd_01210": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Qirlelza"
+},
+"kotd_01211": {
+"vegetation": "farmland",
+"raw_material": "livestock",
+"pop": 0.75,
+"name": "Zazin"
+},
+"kotd_01212": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.3,
+"name": "Tamazar"
+},
+"kotd_01213": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Raza"
+},
+"kotd_01214": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Agishalral"
+},
+"kotd_01215": {
+"vegetation": "sparse",
+"raw_material": "salt",
+"pop": 0.35,
+"name": "Narir"
+},
+"kotd_01216": {
+"vegetation": "grasslands",
+"raw_material": "iron",
+"pop": 0.35,
+"name": "Rinil",
+"rank": "town",
+"town_setup": "greek_town_port"
+},
+"kotd_01217": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.35,
+"name": "Akhatir"
+},
+"kotd_01218": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Tali"
+},
+"kotd_01219": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Radigel"
+},
+"kotd_01220": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Gageq"
+},
+"kotd_01221": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Abeqzanag"
+},
+"kotd_01222": {
+"vegetation": "farmland",
+"raw_material": "wheat",
+"pop": 0.35,
+"name": "Agarzal",
+"topography": "flatland",
+"rank": "city",
+"town_setup": "greek_city_port",
+"extra_pops": [
+[
+"kotd_wraiths",
+11.503,
+"udzalim",
+"nestorianism"
+]
+]
+},
+"kotd_01395": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Rara",
+"rank": "town",
+"town_setup": "greek_town_port"
+},
+"kotd_01396": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Zishigki"
+},
+"kotd_01397": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Akaga"
+},
+"kotd_01398": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.35,
+"name": "Azinra"
+},
+"kotd_01399": {
+"vegetation": "woods",
+"raw_material": "marble",
+"pop": 0.35,
+"name": "Qire"
+},
+"kotd_01400": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Zadad"
+},
+"kotd_01401": {
+"vegetation": "sparse",
+"raw_material": "iron",
+"pop": 0.35,
+"name": "Mimil"
+},
+"kotd_01402": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Ladad"
+},
+"kotd_01403": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Lader-Qalad"
+},
+"kotd_01404": {
+"vegetation": "grasslands",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Bimkhinqiz"
+},
+"kotd_01405": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.35,
+"name": "Ralin"
+},
+"kotd_01406": {
+"vegetation": "grasslands",
+"raw_material": "salt",
+"pop": 0.35,
+"name": "Aralzatar",
+"rank": "town",
+"town_setup": "greek_town_port"
+},
+"kotd_01407": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Laqshimza"
+},
+"kotd_01408": {
+"vegetation": "grasslands",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Talkhigar"
+},
+"kotd_01409": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Zutikaq"
+},
+"kotd_01410": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Ategshul"
+},
+"kotd_01411": {
+"vegetation": "sparse",
+"raw_material": "salt",
+"pop": 0.35,
+"name": "Zazun"
+},
+"kotd_01412": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Amile"
+},
+"kotd_01413": {
+"vegetation": "grasslands",
+"raw_material": "iron",
+"pop": 0.35,
+"name": "Anebam"
+},
+"kotd_01414": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Anala"
+},
+"kotd_01415": {
+"vegetation": "sparse",
+"raw_material": "iron",
+"pop": 0.35,
+"name": "Agilgir"
+},
+"kotd_01416": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Akhamzar"
+},
+"kotd_01417": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.6,
+"name": "Adar",
+"rank": "city",
+"town_setup": "german_city"
+},
+"kotd_01418": {
+"vegetation": "grasslands",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Bada"
+},
+"kotd_01419": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Azigadaz"
+},
+"kotd_01420": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Lakan"
+},
+"kotd_01421": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Labagler"
+},
+"kotd_01422": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Raqrer"
+},
+"kotd_01423": {
+"vegetation": "sparse",
+"raw_material": "salt",
+"pop": 0.35,
+"name": "Zagdam"
+},
+"kotd_01424": {
+"vegetation": "grasslands",
+"raw_material": "marble",
+"pop": 0.35,
+"name": "Gilnalgaz"
+},
+"kotd_01425": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Gabalmiz"
+},
+"kotd_01426": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Zidshen"
+},
+"kotd_01430": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Agarin"
+},
+"kotd_01431": {
+"vegetation": "grasslands",
+"raw_material": "marble",
+"pop": 0.35,
+"name": "Ziqa",
+"rank": "town",
+"town_setup": "greek_town_port"
+},
+"kotd_01432": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.3,
+"name": "Mulamar"
+},
+"kotd_01433": {
+"vegetation": "sparse",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Biqam-Dalaq"
+},
+"kotd_01434": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.35,
+"name": "Zakimki"
+},
+"kotd_01435": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.3,
+"name": "Aqakhin"
+},
+"kotd_01436": {
+"vegetation": "sparse",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Tashar"
+},
+"kotd_01437": {
+"vegetation": "sparse",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Anazaz"
+},
+"kotd_01682": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Arilikha"
+},
+"kotd_01683": {
+"vegetation": "grasslands",
+"raw_material": "wool",
+"pop": 0.35,
+"name": "Atiral",
+"rank": "town",
+"town_setup": "greek_town_port"
+},
+"kotd_01684": {
+"vegetation": "sparse",
+"raw_material": "marble",
+"pop": 0.35,
+"name": "Azikha"
+},
+"kotd_01685": {
+"vegetation": "grasslands",
+"raw_material": "livestock",
+"pop": 0.35,
+"name": "Alikha"
+},
+"kotd_01686": {
+"vegetation": "sparse",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Rugegdi"
+},
+"kotd_01687": {
+"vegetation": "grasslands",
+"raw_material": "marble",
+"pop": 0.35,
+"name": "Zalzarag",
+"rank": "town",
+"town_setup": "greek_town_port"
+},
+"kotd_01688": {
+"vegetation": "woods",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Adaralal"
+},
+"kotd_01689": {
+"vegetation": "woods",
+"raw_material": "fish",
+"pop": 0.35,
+"name": "Arakhad"
+},
+"kotd_01690": {
+"vegetation": "sparse",
+"raw_material": "iron",
+"pop": 0.35,
+"name": "Lanukheq"
+},
+"kotd_01691": {
+"vegetation": "sparse",
+"raw_material": "iron",
+"pop": 0.35,
+"name": "Abarar"
+},
+"kotd_01692": {
+"vegetation": "grasslands",
+"raw_material": "stone",
+"pop": 0.35,
+"name": "Ashigkhal",
+"rank": "town",
+"town_setup": "greek_town_port"
+},
+"kotd_15777": {
+"name": "Ashaga Mere"
+},
+"kotd_15778": {
+"name": "Adilam Mere"
+},
+"kotd_15779": {
+"name": "Dashar Mere"
+},
+"kotd_15780": {
+"name": "Bara Mere"
+},
+"kotd_15781": {
+"name": "Zabal Mere"
+},
+"kotd_15782": {
+"name": "Raglam Mere"
+},
+"kotd_18228": {
+"name": "Shalam Mere"
+},
+"kotd_18229": {
+"name": "Azaqkhan Mere"
+},
+"kotd_18230": {
+"name": "Shikhaq Mere"
+},
+"kotd_18231": {
+"name": "Qazrag Mere"
+},
+"kotd_00004": {
+"pop": 0.25
+},
+"kotd_00005": {
+"pop": 0.25
+},
+"kotd_00006": {
+"pop": 0.25
+},
+"kotd_00046": {
+"pop": 0.25
+},
+"kotd_00047": {
+"pop": 0.25
+},
+"kotd_00048": {
+"pop": 0.25
+},
+"kotd_00180": {
+"pop": 0.25
+},
+"kotd_00288": {
+"pop": 0.25
+},
+"kotd_00290": {
+"pop": 0.25
+},
+"kotd_00291": {
+"pop": 0.25
+},
+"kotd_00402": {
+"pop": 0.25
+},
+"kotd_00403": {
+"pop": 0.25
+},
+"kotd_00526": {
+"pop": 0.25
+},
+"kotd_00528": {
+"pop": 0.25
+},
+"kotd_00531": {
+"pop": 0.25
+},
+"kotd_00536": {
+"pop": 0.25
+},
+"kotd_00538": {
+"pop": 0.25
+},
+"kotd_00539": {
+"pop": 0.25
+},
+"kotd_00540": {
+"pop": 0.25
+},
+"kotd_00674": {
+"pop": 0.25
+},
+"kotd_00675": {
+"pop": 0.25
+},
+"kotd_00676": {
+"pop": 0.25
+},
+"kotd_01378": {
+"pop": 0.25
+},
+"kotd_01380": {
+"pop": 0.25
+},
+"kotd_01382": {
+"pop": 0.25
+},
+"kotd_01384": {
+"pop": 0.25
+},
+"kotd_01386": {
+"pop": 0.25
+},
+"kotd_01388": {
+"pop": 0.25
+},
+"kotd_01389": {
+"pop": 0.25
+},
+"kotd_01390": {
+"pop": 0.25
+},
+"kotd_01391": {
+"pop": 0.25
+},
+"kotd_01392": {
+"pop": 0.25
+},
+"kotd_01650": {
+"pop": 0.25
+},
+"kotd_01674": {
+"pop": 0.25
+},
+"kotd_01675": {
+"pop": 0.25
+},
+"kotd_01676": {
+"pop": 0.25
+},
+"kotd_01678": {
+"pop": 0.25
+},
+"kotd_01679": {
+"pop": 0.25
+},
+"kotd_01680": {
+"pop": 0.25
+},
+"kotd_01681": {
+"pop": 0.25
+},
+"kotd_02050": {
+"pop": 0.25
+},
+"kotd_02053": {
+"pop": 0.25
+},
+"kotd_02054": {
+"pop": 0.25
+},
+"kotd_02056": {
+"pop": 0.25
+},
+"kotd_02057": {
+"pop": 0.25
+},
+"kotd_02058": {
+"pop": 0.25
+},
+"kotd_02059": {
+"pop": 0.25
+},
+"kotd_02060": {
+"pop": 0.25
+},
+"kotd_02512": {
+"pop": 0.25
+},
+"kotd_02515": {
+"pop": 0.25
+},
+"kotd_02517": {
+"pop": 0.25
+},
+"kotd_02520": {
+"pop": 0.25
+},
+"kotd_02522": {
+"pop": 0.25
+},
+"kotd_02525": {
+"pop": 0.25
+},
+"kotd_02527": {
+"pop": 0.25
+},
+"kotd_02528": {
+"pop": 0.25
+},
+"kotd_02529": {
+"pop": 0.25
+},
+"kotd_02530": {
+"pop": 0.25
+},
+"kotd_03035": {
+"pop": 0.25
+},
+"kotd_03038": {
+"pop": 0.25
+},
+"kotd_03041": {
+"pop": 0.25
+},
+"kotd_03042": {
+"pop": 0.25
+},
+"kotd_03043": {
+"pop": 0.25
+},
+"kotd_03045": {
+"pop": 0.25
+},
+"kotd_03046": {
+"pop": 0.25
+},
+"kotd_03047": {
+"pop": 0.25
+},
+"kotd_03048": {
+"pop": 0.25
+},
+"kotd_03538": {
+"pop": 0.25
+},
+"kotd_03539": {
+"pop": 0.25
+},
+"kotd_03541": {
+"pop": 0.25
+},
+"kotd_03542": {
+"pop": 0.25
+},
+"kotd_03946": {
+"pop": 0.25
+},
+"kotd_03950": {
+"pop": 0.25
+},
+"kotd_03951": {
+"pop": 0.25
+},
+"kotd_03952": {
+"pop": 0.25
+},
+"kotd_03953": {
+"pop": 0.25
+},
+"kotd_03954": {
+"pop": 0.25
+},
+"kotd_03955": {
+"pop": 0.25
+},
+"kotd_04309": {
+"pop": 0.25
+},
+"kotd_04313": {
+"pop": 0.25
+},
+"kotd_04316": {
+"pop": 0.25
+},
+"kotd_04318": {
+"pop": 0.25
+},
+"kotd_04320": {
+"pop": 0.25
+},
+"kotd_04322": {
+"pop": 0.25
+},
+"kotd_04325": {
+"pop": 0.25
+},
+"kotd_04330": {
+"pop": 0.25
+},
+"kotd_04340": {
+"pop": 0.25
+},
+"kotd_04343": {
+"pop": 0.25
+},
+"kotd_04345": {
+"pop": 0.25
+},
+"kotd_04346": {
+"pop": 0.25
+},
+"kotd_04347": {
+"pop": 0.25
+},
+"kotd_04348": {
+"pop": 0.25
+},
+"kotd_04730": {
+"pop": 0.25
+},
+"kotd_04733": {
+"pop": 0.25
+},
+"kotd_04735": {
+"pop": 0.25
+},
+"kotd_04737": {
+"pop": 0.25
+},
+"kotd_04738": {
+"pop": 0.25
+},
+"kotd_04739": {
+"pop": 0.25
+},
+"kotd_04740": {
+"pop": 0.25
+},
+"kotd_04741": {
+"pop": 0.25
+},
+"kotd_04742": {
+"pop": 0.25
+},
+"kotd_05132": {
+"pop": 0.25
+},
+"kotd_05133": {
+"pop": 0.25
+},
+"kotd_05135": {
+"pop": 0.25
+},
+"kotd_05137": {
+"pop": 0.25
+},
+"kotd_05139": {
+"pop": 0.25
+},
+"kotd_05141": {
+"pop": 0.25
+},
+"kotd_05142": {
+"pop": 0.25
+},
+"kotd_05143": {
+"pop": 0.25
+},
+"kotd_05144": {
+"pop": 0.25
+},
+"kotd_05145": {
+"pop": 0.25
+},
+"kotd_05146": {
+"pop": 0.25
+},
+"kotd_05554": {
+"pop": 0.25
+},
+"kotd_05555": {
+"pop": 0.25
+},
+"kotd_05556": {
+"pop": 0.25
+},
+"kotd_05557": {
+"pop": 0.25
+},
+"kotd_06434": {
+"pop": 0.25
+},
+"kotd_06437": {
+"pop": 0.25
+},
+"kotd_06440": {
+"pop": 0.25
+},
+"kotd_06443": {
+"pop": 0.25
+},
+"kotd_06448": {
+"pop": 0.25
+},
+"kotd_06449": {
+"pop": 0.25
+},
+"kotd_06451": {
+"pop": 0.25
+},
+"kotd_06452": {
+"pop": 0.25
+},
+"kotd_06453": {
+"pop": 0.25
+},
+"kotd_06454": {
+"pop": 0.25
+},
+"kotd_06918": {
+"pop": 0.25
+},
+"kotd_06919": {
+"pop": 0.25
+},
+"kotd_07300": {
+"pop": 0.25
+},
+"kotd_07301": {
+"pop": 0.25
+},
+"kotd_07634": {
+"pop": 0.25
+},
+"kotd_07635": {
+"pop": 0.25
+},
+"kotd_07636": {
+"pop": 0.25
+},
+"kotd_07953": {
+"pop": 0.25
+},
+"kotd_07955": {
+"pop": 0.25
+},
+"kotd_07956": {
+"pop": 0.25
+},
+"kotd_07957": {
+"pop": 0.25
+},
+"kotd_14957": {
+"pop": 0.25
+},
+"kotd_15868": {
+"name": "Dashal Sound"
+},
+"kotd_15869": {
+"name": "Kasham Deep"
+},
+"kotd_15870": {
+"name": "Lagam Deep"
+},
+"kotd_15871": {
+"name": "Dumrig Deep"
+},
+"kotd_15874": {
+"name": "Likha Sound"
+},
+"kotd_15875": {
+"name": "Tigbaq Deep"
+},
+"kotd_15876": {
+"name": "Akhagre Deep"
+},
+"kotd_15877": {
+"name": "Dirin Deep"
+},
+"kotd_15878": {
+"name": "Qude Deep"
+},
+"kotd_15879": {
+"name": "Kaner-Karim Deep"
+},
+"kotd_15883": {
+"name": "Narda Sound"
+},
+"kotd_15884": {
+"name": "Amarir Sound"
+},
+"kotd_15885": {
+"name": "Azigra Deep"
+},
+"kotd_15886": {
+"name": "Tatel Deep"
+},
+"kotd_15887": {
+"name": "Bilaz Deep"
+},
+"kotd_15888": {
+"name": "Akimzag Deep"
+},
+"kotd_15889": {
+"name": "Lakha Deep"
+},
+"kotd_15890": {
+"name": "Bagad Deep"
+},
+"kotd_15909": {
+"name": "Alita Sound"
+},
+"kotd_15910": {
+"name": "Gagaz-Balim Deep"
+},
+"kotd_15911": {
+"name": "Anaqlaz Sound"
+},
+"kotd_15912": {
+"name": "Atarar Sound"
+},
+"kotd_15913": {
+"name": "Agiged Deep"
+},
+"kotd_15914": {
+"name": "Qamad Deep"
+},
+"kotd_15915": {
+"name": "Akhegel Deep"
+},
+"kotd_15916": {
+"name": "Kharu Deep"
+},
+"kotd_15917": {
+"name": "Zali Sound"
+},
+"kotd_15918": {
+"name": "Lanu Deep"
+},
+"kotd_15919": {
+"name": "Agabal Deep"
+},
+"kotd_15920": {
+"name": "Ashashag Deep"
+},
+"kotd_15941": {
+"name": "Shimtid Sound"
+},
+"kotd_15942": {
+"name": "Atirmal Sound"
+},
+"kotd_15943": {
+"name": "Dada Deep"
+},
+"kotd_15944": {
+"name": "Damar Deep"
+},
+"kotd_15945": {
+"name": "Bilid Deep"
+},
+"kotd_15946": {
+"name": "Liga Sound"
+},
+"kotd_15947": {
+"name": "Aqikil Sound"
+},
+"kotd_15948": {
+"name": "Nazuq Sound"
+},
+"kotd_15949": {
+"name": "Azargag Deep"
+},
+"kotd_15950": {
+"name": "Liqshar Sound"
+},
+"kotd_15951": {
+"name": "Ageduq Deep"
+},
+"kotd_15952": {
+"name": "Akalig Deep"
+},
+"kotd_15953": {
+"name": "Kadam Deep"
+},
+"kotd_15978": {
+"name": "Rigeg Sound"
+},
+"kotd_15979": {
+"name": "Zaqa Deep"
+},
+"kotd_15980": {
+"name": "Abader Deep"
+},
+"kotd_15981": {
+"name": "Ramkaz Deep"
+},
+"kotd_15982": {
+"name": "Atili Deep"
+},
+"kotd_15983": {
+"name": "Agadig Deep"
+},
+"kotd_15984": {
+"name": "Zigag Sound"
+},
+"kotd_15985": {
+"name": "Birde Sound"
+},
+"kotd_15986": {
+"name": "Aneba Sound"
+},
+"kotd_15987": {
+"name": "Qineq Sound"
+},
+"kotd_15988": {
+"name": "Zaga Deep"
+},
+"kotd_15989": {
+"name": "Kuleq Deep"
+},
+"kotd_15990": {
+"name": "Baran Deep"
+},
+"kotd_16014": {
+"name": "Dila Sound"
+},
+"kotd_16015": {
+"name": "Guqshar Deep"
+},
+"kotd_16016": {
+"name": "Agegar Deep"
+},
+"kotd_16017": {
+"name": "Tagil Deep"
+},
+"kotd_16018": {
+"name": "Dumal Deep"
+},
+"kotd_16019": {
+"name": "Rinag-Zadid Deep"
+},
+"kotd_16020": {
+"name": "Shigki Deep"
+},
+"kotd_16021": {
+"name": "Khaqzu Sound"
+},
+"kotd_16022": {
+"name": "Shizi Sound"
+},
+"kotd_16023": {
+"name": "Zatad Sound"
+},
+"kotd_16024": {
+"name": "Aqadir Sound"
+},
+"kotd_16025": {
+"name": "Shuza Sound"
+},
+"kotd_16026": {
+"name": "Baliz Sound"
+},
+"kotd_16027": {
+"name": "Atalku Sound"
+},
+"kotd_16028": {
+"name": "Khame Deep"
+},
+"kotd_16052": {
+"name": "Aranal Sound"
+},
+"kotd_16053": {
+"name": "Shasha Sound"
+},
+"kotd_16054": {
+"name": "Rular Deep"
+},
+"kotd_16055": {
+"name": "Duled Deep"
+},
+"kotd_16056": {
+"name": "Zamga Deep"
+},
+"kotd_16057": {
+"name": "Zishaq Deep"
+},
+"kotd_16058": {
+"name": "Khiqlir Sound"
+},
+"kotd_16059": {
+"name": "Ziri Sound"
+},
+"kotd_16060": {
+"name": "Tulel Sound"
+},
+"kotd_16061": {
+"name": "Aziqe Sound"
+},
+"kotd_16062": {
+"name": "Miker Sound"
+},
+"kotd_16063": {
+"name": "Amalil Sound"
+},
+"kotd_16064": {
+"name": "Alamer Sound"
+},
+"kotd_16065": {
+"name": "Balmar Deep"
+},
+"kotd_16094": {
+"name": "Shaka Deep"
+},
+"kotd_16095": {
+"name": "Raqshaq Deep"
+},
+"kotd_16096": {
+"name": "Lakher Deep"
+},
+"kotd_16097": {
+"name": "Dagen Deep"
+},
+"kotd_16098": {
+"name": "Tanrad Deep"
+},
+"kotd_16099": {
+"name": "Nagaz Deep"
+},
+"kotd_16100": {
+"name": "Agazan Deep"
+},
+"kotd_16101": {
+"name": "Anibar Deep"
+},
+"kotd_16102": {
+"name": "Lizrag Sound"
+},
+"kotd_16103": {
+"name": "Ladqin Sound"
+},
+"kotd_16104": {
+"name": "Shakhaz Sound"
+},
+"kotd_16105": {
+"name": "Anamziq Sound"
+},
+"kotd_16106": {
+"name": "Bader Sound"
+},
+"kotd_16107": {
+"name": "Zazed-Ragil Sound"
+},
+"kotd_16108": {
+"name": "Zade Sound"
+},
+"kotd_16109": {
+"name": "Arikhal Deep"
+},
+"kotd_16139": {
+"name": "Banam Deep"
+},
+"kotd_16140": {
+"name": "Lunaq Deep"
+},
+"kotd_16141": {
+"name": "Qarshar Deep"
+},
+"kotd_16142": {
+"name": "Aderal Deep"
+},
+"kotd_16143": {
+"name": "Liqkar Sound"
+},
+"kotd_16144": {
+"name": "Adela Sound"
+},
+"kotd_16145": {
+"name": "Matan Sound"
+},
+"kotd_16146": {
+"name": "Zumaz-Kamin Sound"
+},
+"kotd_16147": {
+"name": "Amadag Sound"
+},
+"kotd_16180": {
+"name": "Tizan Deep"
+},
+"kotd_16181": {
+"name": "Magti Deep"
+},
+"kotd_16182": {
+"name": "Lizer-Nagin Deep"
+},
+"kotd_16183": {
+"name": "Digzar Deep"
+},
+"kotd_16184": {
+"name": "Khidra Deep"
+},
+"kotd_16185": {
+"name": "Azaga Deep"
+},
+"kotd_16186": {
+"name": "Qadir Sound"
+},
+"kotd_16187": {
+"name": "Lalal Sound"
+},
+"kotd_16188": {
+"name": "Gashud Sound"
+},
+"kotd_16189": {
+"name": "Lamal Sound"
+},
+"kotd_16190": {
+"name": "Zaban Deep"
+},
+"kotd_16223": {
+"name": "Duben Sound"
+},
+"kotd_16224": {
+"name": "Nazaq Deep"
+},
+"kotd_16225": {
+"name": "Munzar Deep"
+},
+"kotd_16226": {
+"name": "Radi Deep"
+},
+"kotd_16227": {
+"name": "Radig Deep"
+},
+"kotd_16228": {
+"name": "Akhirer Deep"
+},
+"kotd_16229": {
+"name": "Nazeg Deep"
+},
+"kotd_16230": {
+"name": "Niged Sound"
+},
+"kotd_16231": {
+"name": "Areli Sound"
+},
+"kotd_16232": {
+"name": "Akanqul Sound"
+},
+"kotd_16233": {
+"name": "Shilaz Sound"
+},
+"kotd_16234": {
+"name": "Kagtag Sound"
+},
+"kotd_16235": {
+"name": "Aqama-Zaram Sound"
+},
+"kotd_16236": {
+"name": "Qidil Sound"
+},
+"kotd_16271": {
+"name": "Laqar Sound"
+},
+"kotd_16272": {
+"name": "Tabaz Deep"
+},
+"kotd_16273": {
+"name": "Zalzuz Deep"
+},
+"kotd_16274": {
+"name": "Adabar Deep"
+},
+"kotd_16275": {
+"name": "Khaduz Deep"
+},
+"kotd_16276": {
+"name": "Ridkhuz Deep"
+},
+"kotd_16277": {
+"name": "Riqiq Deep"
+},
+"kotd_16278": {
+"name": "Laba Deep"
+},
+"kotd_16279": {
+"name": "Qatar Sound"
+},
+"kotd_16280": {
+"name": "Gidig Sound"
+},
+"kotd_16281": {
+"name": "Naki Deep"
+},
+"kotd_16282": {
+"name": "Amashaz Sound"
+},
+"kotd_16283": {
+"name": "Shalin Sound"
+},
+"kotd_16284": {
+"name": "Ababil Sound"
+},
+"kotd_16285": {
+"name": "Dagdan Sound"
+},
+"kotd_16286": {
+"name": "Gata Sound"
+},
+"kotd_16287": {
+"name": "Shaqgim Deep"
+},
+"kotd_16288": {
+"name": "Zulad Deep"
+},
+"kotd_16322": {
+"name": "Migdim Sound"
+},
+"kotd_16323": {
+"name": "Razal Sound"
+},
+"kotd_16324": {
+"name": "Alaqel Sound"
+},
+"kotd_16325": {
+"name": "Maqam Deep"
+},
+"kotd_16326": {
+"name": "Lamnam Deep"
+},
+"kotd_16327": {
+"name": "Ladqel Deep"
+},
+"kotd_16328": {
+"name": "Kamul Sound"
+},
+"kotd_16329": {
+"name": "Magza Sound"
+},
+"kotd_16330": {
+"name": "Abaram Sound"
+},
+"kotd_16331": {
+"name": "Girler Sound"
+},
+"kotd_16332": {
+"name": "Gadgez Deep"
+},
+"kotd_16333": {
+"name": "Daza Sound"
+},
+"kotd_16334": {
+"name": "Abuki Sound"
+},
+"kotd_16335": {
+"name": "Azemi Sound"
+},
+"kotd_16336": {
+"name": "Adegaq Deep"
+},
+"kotd_16370": {
+"name": "Alangig Deep"
+},
+"kotd_16371": {
+"name": "Adagdil Deep"
+},
+"kotd_16372": {
+"name": "Adumal Deep"
+},
+"kotd_16373": {
+"name": "Mirda-Qaqal Deep"
+},
+"kotd_16374": {
+"name": "Sunken Aqilam"
+},
+"kotd_16375": {
+"name": "Sunken Digel"
+},
+"kotd_16376": {
+"name": "Sunken Abazaq"
+},
+"kotd_16377": {
+"name": "Nadan Sound"
+},
+"kotd_16378": {
+"name": "Dadar Deep"
+},
+"kotd_16379": {
+"name": "Azeda Deep"
+},
+"kotd_16380": {
+"name": "Aqerez Deep"
+},
+"kotd_16381": {
+"name": "Zake Deep"
+},
+"kotd_16408": {
+"name": "Mimaz Sound"
+},
+"kotd_16409": {
+"name": "Ziqam Sound"
+},
+"kotd_16410": {
+"name": "Gumad Deep"
+},
+"kotd_16411": {
+"name": "Shidaq Deep"
+},
+"kotd_16412": {
+"name": "Langud Deep"
+},
+"kotd_16413": {
+"name": "Sunken Lazan"
+},
+"kotd_16414": {
+"name": "Sunken Zinan"
+},
+"kotd_16415": {
+"name": "Sunken Anadbem"
+},
+"kotd_16416": {
+"name": "Sunken Shatar"
+},
+"kotd_16417": {
+"name": "Sunken Akhirud"
+},
+"kotd_16418": {
+"name": "Tamar-Zalaz Sound"
+},
+"kotd_16419": {
+"name": "Gagqal Deep"
+},
+"kotd_16420": {
+"name": "Kharta Deep"
+},
+"kotd_16443": {
+"name": "Lazda Sound"
+},
+"kotd_16444": {
+"name": "Zarlul Sound"
+},
+"kotd_16445": {
+"name": "Rime Sound"
+},
+"kotd_16446": {
+"name": "Azazen Deep"
+},
+"kotd_16447": {
+"name": "Nuler Deep"
+},
+"kotd_16448": {
+"name": "Qutag Deep"
+},
+"kotd_16449": {
+"name": "Sunken Khigar"
+},
+"kotd_16450": {
+"name": "Sunken Ashagda"
+},
+"kotd_16451": {
+"name": "Sunken Amalez"
+},
+"kotd_16452": {
+"name": "Sunken Khuqa-Kalid"
+},
+"kotd_16453": {
+"name": "Sunken Gikad"
+},
+"kotd_16454": {
+"name": "Gida-Kaman Deep"
+},
+"kotd_16455": {
+"name": "Diqe-Kazir Deep"
+},
+"kotd_16490": {
+"name": "Azadin Sound"
+},
+"kotd_16491": {
+"name": "Alilig Deep"
+},
+"kotd_16492": {
+"name": "Sunken Nadrag"
+},
+"kotd_16493": {
+"name": "Sunken Aladaz"
+},
+"kotd_16494": {
+"name": "Sunken Dalar"
+},
+"kotd_16495": {
+"name": "Sunken Azeder"
+},
+"kotd_16496": {
+"name": "Sunken Mataz"
+},
+"kotd_16497": {
+"name": "Sunken Lagil"
+},
+"kotd_16498": {
+"name": "Sunken Tadi"
+},
+"kotd_16499": {
+"name": "Shinzad Deep"
+},
+"kotd_16500": {
+"name": "Sunken Shaba"
+},
+"kotd_16501": {
+"name": "Khara Deep"
+},
+"kotd_16502": {
+"name": "Gani Deep"
+},
+"kotd_16533": {
+"name": "Gazar Sound"
+},
+"kotd_16534": {
+"name": "Lagid Deep"
+},
+"kotd_16535": {
+"name": "Sunken Dasha"
+},
+"kotd_16536": {
+"name": "Sunken Ladiq"
+},
+"kotd_16537": {
+"name": "Sunken Adigiz"
+},
+"kotd_16538": {
+"name": "Sunken Ariren"
+},
+"kotd_16539": {
+"name": "Sunken Garir"
+},
+"kotd_16540": {
+"name": "Sunken Gikhag"
+},
+"kotd_16541": {
+"name": "Sunken Qalzaq"
+},
+"kotd_16542": {
+"name": "Taqir Sound"
+},
+"kotd_16543": {
+"name": "Zaga-Radaz Deep"
+},
+"kotd_16544": {
+"name": "Diril Deep"
+},
+"kotd_16545": {
+"name": "Kagkal Deep"
+},
+"kotd_16580": {
+"name": "Laqril Sound"
+},
+"kotd_16581": {
+"name": "Lashud Sound"
+},
+"kotd_16582": {
+"name": "Ribar Sound"
+},
+"kotd_16583": {
+"name": "Qilan Sound"
+},
+"kotd_16584": {
+"name": "Bakar Deep"
+},
+"kotd_16585": {
+"name": "Ashatag Deep"
+},
+"kotd_16586": {
+"name": "Sunken Aletiz"
+},
+"kotd_16587": {
+"name": "Sunken Gaga-Shanir"
+},
+"kotd_16588": {
+"name": "Sunken Aqikhad"
+},
+"kotd_16589": {
+"name": "Sunken Aqari"
+},
+"kotd_16590": {
+"name": "Sunken Gaba"
+},
+"kotd_16591": {
+"name": "Sunken Abilta"
+},
+"kotd_16592": {
+"name": "Sunken Raga"
+},
+"kotd_16593": {
+"name": "Sunken Bazag"
+},
+"kotd_16594": {
+"name": "Sunken Khashir"
+},
+"kotd_16595": {
+"name": "Sunken Gaki"
+},
+"kotd_16596": {
+"name": "Lidan Deep"
+},
+"kotd_16597": {
+"name": "Diraq Deep"
+},
+"kotd_16623": {
+"name": "Azilal Sound"
+},
+"kotd_16624": {
+"name": "Akunar Deep"
+},
+"kotd_16625": {
+"name": "Laldan Deep"
+},
+"kotd_16626": {
+"name": "Rade Deep"
+},
+"kotd_16627": {
+"name": "Bamga Deep"
+},
+"kotd_16628": {
+"name": "Sunken Nagkhaq"
+},
+"kotd_16629": {
+"name": "Sunken Dunim"
+},
+"kotd_16630": {
+"name": "Sunken Anabam"
+},
+"kotd_16631": {
+"name": "Sunken Rarga"
+},
+"kotd_16632": {
+"name": "Sunken Rumba"
+},
+"kotd_16633": {
+"name": "Sunken Mudkhal"
+},
+"kotd_16634": {
+"name": "Sunken Abargeg"
+},
+"kotd_16635": {
+"name": "Khadle Deep"
+},
+"kotd_16636": {
+"name": "Kudeg Deep"
+},
+"kotd_16637": {
+"name": "Tidul Deep"
+},
+"kotd_16671": {
+"name": "Adizel Deep"
+},
+"kotd_16672": {
+"name": "Bashid Deep"
+},
+"kotd_16673": {
+"name": "Anelaq Deep"
+},
+"kotd_16674": {
+"name": "Kaqgad Sound"
+},
+"kotd_16675": {
+"name": "Qaze Deep"
+},
+"kotd_16676": {
+"name": "Sunken Dina"
+},
+"kotd_16677": {
+"name": "Sunken Zakiz"
+},
+"kotd_16678": {
+"name": "Sunken Gagir"
+},
+"kotd_16679": {
+"name": "Sunken Daqar"
+},
+"kotd_16680": {
+"name": "Sunken Kugir"
+},
+"kotd_16681": {
+"name": "Sunken Lumla"
+},
+"kotd_16682": {
+"name": "Sunken Shigag"
+},
+"kotd_16683": {
+"name": "Sunken Khuli"
+},
+"kotd_16684": {
+"name": "Raqa Deep"
+},
+"kotd_16685": {
+"name": "Maglem Deep"
+},
+"kotd_16686": {
+"name": "Duqbag Deep"
+},
+"kotd_16687": {
+"name": "Zazal Deep"
+},
+"kotd_16723": {
+"name": "Kuqal Deep"
+},
+"kotd_16724": {
+"name": "Shilag Deep"
+},
+"kotd_16725": {
+"name": "Shaqan Sound"
+},
+"kotd_16726": {
+"name": "Sunken Dizim"
+},
+"kotd_16727": {
+"name": "Sunken Taqi"
+},
+"kotd_16728": {
+"name": "Sunken Agaqan"
+},
+"kotd_16729": {
+"name": "Sunken Shaqa"
+},
+"kotd_16730": {
+"name": "Sunken Zakhal"
+},
+"kotd_16731": {
+"name": "Sunken Abadiq"
+},
+"kotd_16732": {
+"name": "Sunken Badi"
+},
+"kotd_16733": {
+"name": "Sunken Aremza"
+},
+"kotd_16753": {
+"name": "Aziqan Sound"
+},
+"kotd_16754": {
+"name": "Lalnaz Deep"
+},
+"kotd_16755": {
+"name": "Zamez-Kalil Deep"
+},
+"kotd_16756": {
+"name": "Sunken Khagkhez"
+},
+"kotd_16757": {
+"name": "Sunken Gadga"
+},
+"kotd_16758": {
+"name": "Sunken Dadir"
+},
+"kotd_16759": {
+"name": "Sunken Shalzal"
+},
+"kotd_16760": {
+"name": "Sunken Dagliq"
+},
+"kotd_16761": {
+"name": "Sunken Guqe"
+},
+"kotd_16762": {
+"name": "Sunken Zamgi"
+},
+"kotd_16763": {
+"name": "Sunken Dalin"
+},
+"kotd_16764": {
+"name": "Sunken Tikal"
+},
+"kotd_16765": {
+"name": "Sunken Nalar"
+},
+"kotd_16766": {
+"name": "Sunken Lagag"
+},
+"kotd_16767": {
+"name": "Sunken Dudan"
+},
+"kotd_16768": {
+"name": "Aruda Deep"
+},
+"kotd_16769": {
+"name": "Adaraq Deep"
+},
+"kotd_16770": {
+"name": "Amatan Deep"
+},
+"kotd_16771": {
+"name": "Lazim Deep"
+},
+"kotd_16798": {
+"name": "Alarin Sound"
+},
+"kotd_16799": {
+"name": "Akibaz Deep"
+},
+"kotd_16800": {
+"name": "Akhuzraq Deep"
+},
+"kotd_16801": {
+"name": "Sunken Raral"
+},
+"kotd_16802": {
+"name": "Sunken Zadal"
+},
+"kotd_16803": {
+"name": "Sunken Binlad"
+},
+"kotd_16804": {
+"name": "Sunken Limam"
+},
+"kotd_16805": {
+"name": "Sunken Rini"
+},
+"kotd_16806": {
+"name": "Sunken Azazar"
+},
+"kotd_16807": {
+"name": "Sunken Zitaq"
+},
+"kotd_16808": {
+"name": "Sunken Amamne"
+},
+"kotd_16809": {
+"name": "Akugi Sound"
+},
+"kotd_16810": {
+"name": "Karam Deep"
+},
+"kotd_16811": {
+"name": "Bamul Deep"
+},
+"kotd_16812": {
+"name": "Taga Deep"
+},
+"kotd_16846": {
+"name": "Amuli Sound"
+},
+"kotd_16847": {
+"name": "Qamber Deep"
+},
+"kotd_16848": {
+"name": "Kankhar Sound"
+},
+"kotd_16849": {
+"name": "Sunken Kabiq"
+},
+"kotd_16850": {
+"name": "Sunken Akiga"
+},
+"kotd_16851": {
+"name": "Sunken Lashig"
+},
+"kotd_16852": {
+"name": "Sunken Kare"
+},
+"kotd_16853": {
+"name": "Sunken Zanal"
+},
+"kotd_16854": {
+"name": "Sunken Aqutal"
+},
+"kotd_16855": {
+"name": "Sunken Dagar"
+},
+"kotd_16856": {
+"name": "Sunken Anilim"
+},
+"kotd_16857": {
+"name": "Lilig Deep"
+},
+"kotd_16858": {
+"name": "Akhalral Deep"
+},
+"kotd_16859": {
+"name": "Runzaz Deep"
+},
+"kotd_16860": {
+"name": "Zadtug Deep"
+},
+"kotd_16895": {
+"name": "Azalan Sound"
+},
+"kotd_16896": {
+"name": "Ragtuz Sound"
+},
+"kotd_16897": {
+"name": "Daqgaz Deep"
+},
+"kotd_16898": {
+"name": "Tirag Sound"
+},
+"kotd_16899": {
+"name": "Digkhaz Sound"
+},
+"kotd_16900": {
+"name": "Tarad Deep"
+},
+"kotd_16901": {
+"name": "Dazi Sound"
+},
+"kotd_16902": {
+"name": "Sunken Shizil"
+},
+"kotd_16903": {
+"name": "Sunken Khigkam"
+},
+"kotd_16904": {
+"name": "Alekhin Sound"
+},
+"kotd_16905": {
+"name": "Khadter Sound"
+},
+"kotd_16906": {
+"name": "Arekun Sound"
+},
+"kotd_16907": {
+"name": "Lidral Deep"
+},
+"kotd_16943": {
+"name": "Ageli-Balar Sound"
+},
+"kotd_16944": {
+"name": "Rudam-Daziz Deep"
+},
+"kotd_16945": {
+"name": "Nadshaq Deep"
+},
+"kotd_16946": {
+"name": "Amedin Deep"
+},
+"kotd_16947": {
+"name": "Qanbar Deep"
+},
+"kotd_16948": {
+"name": "Nantar Sound"
+},
+"kotd_16949": {
+"name": "Adugar Deep"
+},
+"kotd_16950": {
+"name": "Aqiran Deep"
+},
+"kotd_16951": {
+"name": "Khaba Deep"
+},
+"kotd_16952": {
+"name": "Lalig Deep"
+},
+"kotd_16953": {
+"name": "Mabaq Deep"
+},
+"kotd_17002": {
+"name": "Azama Deep"
+},
+"kotd_17003": {
+"name": "Akhinag Deep"
+},
+"kotd_17006": {
+"name": "Midgez Deep"
+}
+},
+"hierarchy": [
+{
+"sub_continent": "The Isles of the Dawn",
+"regions": [
+{
+"name": "The Crown Isles",
+"areas": [
+{
+"name": "The Tombspire Coast",
+"keys": [
+"kotd_01021",
+"kotd_01024",
+"kotd_01027",
+"kotd_01030",
+"kotd_01032",
+"kotd_01033",
+"kotd_01035",
+"kotd_01036",
+"kotd_01038",
+"kotd_01039",
+"kotd_01040",
+"kotd_01041",
+"kotd_01202",
+"kotd_01204",
+"kotd_01205",
+"kotd_01206",
+"kotd_01207",
+"kotd_01208",
+"kotd_01209",
+"kotd_01210",
+"kotd_01211",
+"kotd_01212",
+"kotd_01213",
+"kotd_01214",
+"kotd_01215",
+"kotd_01216",
+"kotd_01217",
+"kotd_01218",
+"kotd_01219",
+"kotd_01220",
+"kotd_01221",
+"kotd_01222",
+"kotd_01430",
+"kotd_01431",
+"kotd_01432",
+"kotd_01433",
+"kotd_01434",
+"kotd_01435",
+"kotd_01436",
+"kotd_01437",
+"kotd_15778",
+"kotd_15781",
+"kotd_15782"
+],
+"province_size": 6
+},
+{
+"name": "The Pale Fields",
+"keys": [
+"kotd_01004",
+"kotd_01005",
+"kotd_01006",
+"kotd_01007",
+"kotd_01008",
+"kotd_01009",
+"kotd_01010",
+"kotd_01011",
+"kotd_01012",
+"kotd_01013",
+"kotd_01014",
+"kotd_01015",
+"kotd_01016",
+"kotd_01017",
+"kotd_01019",
+"kotd_01194",
+"kotd_01195",
+"kotd_01196",
+"kotd_01197",
+"kotd_01198",
+"kotd_01199",
+"kotd_01200",
+"kotd_01201",
+"kotd_01203",
+"kotd_15780"
+],
+"province_size": 6
+},
+{
+"name": "The Bone Heights",
+"keys": [
+"kotd_00425",
+"kotd_00426",
+"kotd_00559",
+"kotd_00560",
+"kotd_00561",
+"kotd_00562",
+"kotd_00563",
+"kotd_00564",
+"kotd_00697",
+"kotd_00698",
+"kotd_00699",
+"kotd_00700",
+"kotd_00701",
+"kotd_00702",
+"kotd_00703",
+"kotd_00704",
+"kotd_00705",
+"kotd_00706",
+"kotd_00707",
+"kotd_00708",
+"kotd_00709",
+"kotd_00710",
+"kotd_00711",
+"kotd_00712",
+"kotd_00713",
+"kotd_00714",
+"kotd_00715",
+"kotd_00716",
+"kotd_00717",
+"kotd_00718",
+"kotd_00719",
+"kotd_00720",
+"kotd_00721",
+"kotd_00847",
+"kotd_00848",
+"kotd_00849",
+"kotd_00850",
+"kotd_00851",
+"kotd_00852",
+"kotd_00853",
+"kotd_00854",
+"kotd_00855",
+"kotd_00856",
+"kotd_00857",
+"kotd_00858",
+"kotd_00859",
+"kotd_00860",
+"kotd_00861",
+"kotd_00862",
+"kotd_00863",
+"kotd_01018",
+"kotd_01020",
+"kotd_01022",
+"kotd_01023",
+"kotd_01025",
+"kotd_01026",
+"kotd_01028",
+"kotd_01029",
+"kotd_01031",
+"kotd_01034",
+"kotd_01037",
+"kotd_18228",
+"kotd_18229"
+],
+"province_size": 6
+}
+]
+},
+{
+"name": "The Five Holds",
+"areas": [
+{
+"name": "Hold of No-Mercy",
+"keys": [
+"kotd_00826",
+"kotd_00827",
+"kotd_00828",
+"kotd_00829",
+"kotd_00830",
+"kotd_00837",
+"kotd_00838",
+"kotd_00961",
+"kotd_00962",
+"kotd_00963",
+"kotd_00964",
+"kotd_00965",
+"kotd_00966",
+"kotd_00967",
+"kotd_00968",
+"kotd_00969",
+"kotd_00970",
+"kotd_00971",
+"kotd_00972",
+"kotd_00973",
+"kotd_00974",
+"kotd_00975",
+"kotd_00976",
+"kotd_00977",
+"kotd_00978",
+"kotd_00979",
+"kotd_00980",
+"kotd_00981",
+"kotd_00982",
+"kotd_00983",
+"kotd_00984",
+"kotd_00985",
+"kotd_00986",
+"kotd_00987",
+"kotd_00989",
+"kotd_00990",
+"kotd_00992",
+"kotd_00993",
+"kotd_01165",
+"kotd_01166",
+"kotd_01167",
+"kotd_15777",
+"kotd_15779"
+],
+"province_size": 6
+},
+{
+"name": "The Spear Isles",
+"keys": [
+"kotd_00988",
+"kotd_00991",
+"kotd_00994",
+"kotd_00995",
+"kotd_01168",
+"kotd_01169",
+"kotd_01170",
+"kotd_01171",
+"kotd_01172",
+"kotd_01173",
+"kotd_01174",
+"kotd_01175",
+"kotd_01176",
+"kotd_01177",
+"kotd_01178",
+"kotd_01179",
+"kotd_01181",
+"kotd_01393",
+"kotd_01394",
+"kotd_01395",
+"kotd_01396",
+"kotd_01400",
+"kotd_01401",
+"kotd_01403",
+"kotd_01406"
+],
+"province_size": 6
+},
+{
+"name": "Hold of the Dread",
+"keys": [
+"kotd_00996",
+"kotd_00997",
+"kotd_00998",
+"kotd_00999",
+"kotd_01000",
+"kotd_01001",
+"kotd_01002",
+"kotd_01003",
+"kotd_01182",
+"kotd_01184",
+"kotd_01185",
+"kotd_01186",
+"kotd_01187",
+"kotd_01188",
+"kotd_01189",
+"kotd_01190",
+"kotd_01191",
+"kotd_01192",
+"kotd_01193",
+"kotd_01425",
+"kotd_01426",
+"kotd_18230",
+"kotd_18231"
+],
+"province_size": 6
+},
+{
+"name": "The Black Armouries",
+"keys": [
+"kotd_01180",
+"kotd_01183",
+"kotd_01397",
+"kotd_01398",
+"kotd_01399",
+"kotd_01402",
+"kotd_01404",
+"kotd_01405",
+"kotd_01407",
+"kotd_01408",
+"kotd_01409",
+"kotd_01410",
+"kotd_01411",
+"kotd_01412",
+"kotd_01413",
+"kotd_01414",
+"kotd_01415",
+"kotd_01416",
+"kotd_01417",
+"kotd_01418",
+"kotd_01419",
+"kotd_01420",
+"kotd_01421",
+"kotd_01422",
+"kotd_01423",
+"kotd_01424",
+"kotd_01682",
+"kotd_01683",
+"kotd_01684",
+"kotd_01685",
+"kotd_01686",
+"kotd_01687",
+"kotd_01688",
+"kotd_01689",
+"kotd_01690",
+"kotd_01691",
+"kotd_01692"
+],
+"province_size": 6
+},
+{
+"name": "Hold of Doom",
+"keys": [
+"kotd_00292",
+"kotd_00293",
+"kotd_00294",
+"kotd_00295",
+"kotd_00296",
+"kotd_00404",
+"kotd_00405",
+"kotd_00406",
+"kotd_00407",
+"kotd_00408",
+"kotd_00409",
+"kotd_00410",
+"kotd_00412",
+"kotd_00414",
+"kotd_00416",
+"kotd_00418",
+"kotd_00419",
+"kotd_00422",
+"kotd_00424",
+"kotd_00541",
+"kotd_00542",
+"kotd_00543",
+"kotd_00547",
+"kotd_00548",
+"kotd_00549",
+"kotd_00550",
+"kotd_00557",
+"kotd_00678",
+"kotd_00679",
+"kotd_00680",
+"kotd_00686",
+"kotd_00687",
+"kotd_00690",
+"kotd_00691",
+"kotd_00833",
+"kotd_00844",
+"kotd_00846"
+],
+"province_size": 4
+},
+{
+"name": "Hold of the Curse",
+"keys": [
+"kotd_01427",
+"kotd_01428",
+"kotd_01429",
+"kotd_01693",
+"kotd_01694",
+"kotd_01695",
+"kotd_01696",
+"kotd_02063",
+"kotd_02064",
+"kotd_02065"
+],
+"province_size": 4
+},
+{
+"name": "Hold of the Plague",
+"keys": [
+"kotd_02061",
+"kotd_02062",
+"kotd_02531",
+"kotd_02532",
+"kotd_02533",
+"kotd_02534",
+"kotd_02535",
+"kotd_02536",
+"kotd_02537",
+"kotd_03049",
+"kotd_03050"
+],
+"province_size": 4
+}
+]
+},
+{
+"name": "The Outer Isles",
+"areas": [
+{
+"name": "The Grey Sails",
+"keys": [
+"kotd_03956",
+"kotd_04349",
+"kotd_04350",
+"kotd_04351",
+"kotd_04352",
+"kotd_04353",
+"kotd_04354",
+"kotd_04743",
+"kotd_04744",
+"kotd_04745",
+"kotd_05147",
+"kotd_05148",
+"kotd_05149",
+"kotd_05150",
+"kotd_05151",
+"kotd_05152"
+],
+"province_size": 4
+},
+{
+"name": "The Slaver Isles",
+"keys": [
+"kotd_05938",
+"kotd_05939",
+"kotd_05940",
+"kotd_05941",
+"kotd_05942",
+"kotd_05943",
+"kotd_06455",
+"kotd_06920",
+"kotd_06921",
+"kotd_06922",
+"kotd_06923",
+"kotd_06924",
+"kotd_06925",
+"kotd_06926",
+"kotd_06927",
+"kotd_07302",
+"kotd_07303",
+"kotd_07304",
+"kotd_07305",
+"kotd_07306",
+"kotd_07307",
+"kotd_07308",
+"kotd_07637",
+"kotd_07638",
+"kotd_07639",
+"kotd_07640",
+"kotd_07641",
+"kotd_07642",
+"kotd_07643",
+"kotd_07644"
+],
+"province_size": 4
+}
+]
+}
+]
+}
+],
+"countries": {
+"DWN": {
+"name": "the Dawn",
+"adj": "Dawn",
+"culture": "udzalim",
+"religion": "nestorianism",
+"accepted": [
+"dvorniki"
+],
+"population": {
+"total": 578.842,
+"culture": "dvorniki",
+"religion": "nestorianism",
+"town_burghers": 0.25
+},
+"color": [
+240,
+215,
+140
+],
+"capital": "kotd_01041",
+"keys": [
+"kotd_00292",
+"kotd_00293",
+"kotd_00294",
+"kotd_00295",
+"kotd_00296",
+"kotd_00404",
+"kotd_00405",
+"kotd_00406",
+"kotd_00407",
+"kotd_00408",
+"kotd_00409",
+"kotd_00410",
+"kotd_00412",
+"kotd_00414",
+"kotd_00416",
+"kotd_00418",
+"kotd_00419",
+"kotd_00422",
+"kotd_00424",
+"kotd_00425",
+"kotd_00426",
+"kotd_00541",
+"kotd_00542",
+"kotd_00543",
+"kotd_00547",
+"kotd_00548",
+"kotd_00549",
+"kotd_00550",
+"kotd_00557",
+"kotd_00559",
+"kotd_00560",
+"kotd_00561",
+"kotd_00562",
+"kotd_00563",
+"kotd_00564",
+"kotd_00678",
+"kotd_00679",
+"kotd_00680",
+"kotd_00686",
+"kotd_00687",
+"kotd_00690",
+"kotd_00691",
+"kotd_00697",
+"kotd_00698",
+"kotd_00699",
+"kotd_00700",
+"kotd_00701",
+"kotd_00702",
+"kotd_00703",
+"kotd_00704",
+"kotd_00705",
+"kotd_00706",
+"kotd_00707",
+"kotd_00708",
+"kotd_00709",
+"kotd_00710",
+"kotd_00711",
+"kotd_00712",
+"kotd_00713",
+"kotd_00714",
+"kotd_00715",
+"kotd_00716",
+"kotd_00717",
+"kotd_00718",
+"kotd_00719",
+"kotd_00720",
+"kotd_00721",
+"kotd_00826",
+"kotd_00827",
+"kotd_00828",
+"kotd_00829",
+"kotd_00830",
+"kotd_00833",
+"kotd_00837",
+"kotd_00838",
+"kotd_00844",
+"kotd_00846",
+"kotd_00847",
+"kotd_00848",
+"kotd_00849",
+"kotd_00850",
+"kotd_00851",
+"kotd_00852",
+"kotd_00853",
+"kotd_00854",
+"kotd_00855",
+"kotd_00856",
+"kotd_00857",
+"kotd_00858",
+"kotd_00859",
+"kotd_00860",
+"kotd_00861",
+"kotd_00862",
+"kotd_00863",
+"kotd_00961",
+"kotd_00962",
+"kotd_00963",
+"kotd_00964",
+"kotd_00965",
+"kotd_00966",
+"kotd_00967",
+"kotd_00968",
+"kotd_00969",
+"kotd_00970",
+"kotd_00971",
+"kotd_00972",
+"kotd_00973",
+"kotd_00974",
+"kotd_00975",
+"kotd_00976",
+"kotd_00977",
+"kotd_00978",
+"kotd_00979",
+"kotd_00980",
+"kotd_00981",
+"kotd_00982",
+"kotd_00983",
+"kotd_00984",
+"kotd_00985",
+"kotd_00986",
+"kotd_00987",
+"kotd_00988",
+"kotd_00989",
+"kotd_00990",
+"kotd_00991",
+"kotd_00992",
+"kotd_00993",
+"kotd_00994",
+"kotd_00995",
+"kotd_00996",
+"kotd_00997",
+"kotd_00998",
+"kotd_00999",
+"kotd_01000",
+"kotd_01001",
+"kotd_01002",
+"kotd_01003",
+"kotd_01004",
+"kotd_01005",
+"kotd_01006",
+"kotd_01007",
+"kotd_01008",
+"kotd_01009",
+"kotd_01010",
+"kotd_01011",
+"kotd_01012",
+"kotd_01013",
+"kotd_01014",
+"kotd_01015",
+"kotd_01016",
+"kotd_01017",
+"kotd_01018",
+"kotd_01019",
+"kotd_01020",
+"kotd_01021",
+"kotd_01022",
+"kotd_01023",
+"kotd_01024",
+"kotd_01025",
+"kotd_01026",
+"kotd_01027",
+"kotd_01028",
+"kotd_01029",
+"kotd_01030",
+"kotd_01031",
+"kotd_01032",
+"kotd_01033",
+"kotd_01034",
+"kotd_01035",
+"kotd_01036",
+"kotd_01037",
+"kotd_01038",
+"kotd_01039",
+"kotd_01040",
+"kotd_01041",
+"kotd_01165",
+"kotd_01166",
+"kotd_01167",
+"kotd_01168",
+"kotd_01169",
+"kotd_01170",
+"kotd_01171",
+"kotd_01172",
+"kotd_01173",
+"kotd_01174",
+"kotd_01175",
+"kotd_01176",
+"kotd_01177",
+"kotd_01178",
+"kotd_01179",
+"kotd_01180",
+"kotd_01181",
+"kotd_01182",
+"kotd_01183",
+"kotd_01184",
+"kotd_01185",
+"kotd_01186",
+"kotd_01187",
+"kotd_01188",
+"kotd_01189",
+"kotd_01190",
+"kotd_01191",
+"kotd_01192",
+"kotd_01193",
+"kotd_01194",
+"kotd_01195",
+"kotd_01196",
+"kotd_01197",
+"kotd_01198",
+"kotd_01199",
+"kotd_01200",
+"kotd_01201",
+"kotd_01202",
+"kotd_01203",
+"kotd_01204",
+"kotd_01205",
+"kotd_01206",
+"kotd_01207",
+"kotd_01208",
+"kotd_01209",
+"kotd_01210",
+"kotd_01211",
+"kotd_01212",
+"kotd_01213",
+"kotd_01214",
+"kotd_01215",
+"kotd_01216",
+"kotd_01217",
+"kotd_01218",
+"kotd_01219",
+"kotd_01220",
+"kotd_01221",
+"kotd_01222",
+"kotd_01393",
+"kotd_01394",
+"kotd_01395",
+"kotd_01396",
+"kotd_01397",
+"kotd_01398",
+"kotd_01399",
+"kotd_01400",
+"kotd_01401",
+"kotd_01402",
+"kotd_01403",
+"kotd_01404",
+"kotd_01405",
+"kotd_01406",
+"kotd_01407",
+"kotd_01408",
+"kotd_01409",
+"kotd_01410",
+"kotd_01411",
+"kotd_01412",
+"kotd_01413",
+"kotd_01414",
+"kotd_01415",
+"kotd_01416",
+"kotd_01417",
+"kotd_01418",
+"kotd_01419",
+"kotd_01420",
+"kotd_01421",
+"kotd_01422",
+"kotd_01423",
+"kotd_01424",
+"kotd_01425",
+"kotd_01426",
+"kotd_01427",
+"kotd_01428",
+"kotd_01429",
+"kotd_01430",
+"kotd_01431",
+"kotd_01432",
+"kotd_01433",
+"kotd_01434",
+"kotd_01435",
+"kotd_01436",
+"kotd_01437",
+"kotd_01682",
+"kotd_01683",
+"kotd_01684",
+"kotd_01685",
+"kotd_01686",
+"kotd_01687",
+"kotd_01688",
+"kotd_01689",
+"kotd_01690",
+"kotd_01691",
+"kotd_01692",
+"kotd_01693",
+"kotd_01694",
+"kotd_01695",
+"kotd_01696",
+"kotd_02061",
+"kotd_02062",
+"kotd_02063",
+"kotd_02064",
+"kotd_02065",
+"kotd_02531",
+"kotd_02532",
+"kotd_02533",
+"kotd_02534",
+"kotd_02535",
+"kotd_02536",
+"kotd_02537",
+"kotd_03049",
+"kotd_03050",
+"kotd_03956",
+"kotd_04349",
+"kotd_04350",
+"kotd_04351",
+"kotd_04352",
+"kotd_04353",
+"kotd_04354",
+"kotd_04743",
+"kotd_04744",
+"kotd_04745",
+"kotd_05147",
+"kotd_05148",
+"kotd_05149",
+"kotd_05150",
+"kotd_05151",
+"kotd_05152",
+"kotd_05938",
+"kotd_05939",
+"kotd_05940",
+"kotd_05941",
+"kotd_05942",
+"kotd_05943",
+"kotd_06455",
+"kotd_06920",
+"kotd_06921",
+"kotd_06922",
+"kotd_06923",
+"kotd_06924",
+"kotd_06925",
+"kotd_06926",
+"kotd_06927",
+"kotd_07302",
+"kotd_07303",
+"kotd_07304",
+"kotd_07305",
+"kotd_07306",
+"kotd_07307",
+"kotd_07308",
+"kotd_07637",
+"kotd_07638",
+"kotd_07639",
+"kotd_07640",
+"kotd_07641",
+"kotd_07642",
+"kotd_07643",
+"kotd_07644"
+],
+"rank": "rank_kingdom",
+"town_setup": "greek_town",
+"coa": {
+"pattern": "pattern_solid.dds",
+"color1": "black",
+"color2": "yellow",
+"emblem": "ce_sun_radiant_simple.dds",
+"scale": 0.8
+}
+}
+},
+"straits": [
+[
+"kotd_00294",
+"kotd_00296",
+"kotd_15917",
+5002,
+352,
+5002,
+345
+],
+[
+"kotd_00405",
+"kotd_00406",
+"kotd_15984",
+4960,
+387,
+4964,
+391
+],
+[
+"kotd_00407",
+"kotd_00295",
+"kotd_15985",
+5009,
+398,
+5011,
+391
+],
+[
+"kotd_00408",
+"kotd_00409",
+"kotd_15985",
+5058,
+436,
+5065,
+436
+],
+[
+"kotd_00690",
+"kotd_00559",
+"kotd_16025",
+5160,
+498,
+5166,
+488
+],
+[
+"kotd_00833",
+"kotd_00986",
+"kotd_16104",
+5045,
+636,
+5045,
+643
+],
+[
+"kotd_01394",
+"kotd_01395",
+"kotd_16230",
+4941,
+777,
+4947,
+775
+],
+[
+"kotd_01427",
+"kotd_01429",
+"kotd_16234",
+5242,
+786,
+5246,
+781
+],
+[
+"kotd_01219",
+"kotd_01218",
+"kotd_16236",
+5357,
+746,
+5354,
+750
+],
+[
+"kotd_01431",
+"kotd_01696",
+"kotd_16285",
+5286,
+818,
+5281,
+822
+],
+[
+"kotd_01694",
+"kotd_01693",
+"kotd_16284",
+5216,
+872,
+5215,
+880
+],
+[
+"kotd_00407",
+"kotd_00408",
+"kotd_15985",
+5016,
+412,
+5028,
+417
+]
+]
+}

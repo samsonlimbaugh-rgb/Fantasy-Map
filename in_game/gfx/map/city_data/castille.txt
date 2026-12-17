@@ -398,73 +398,67 @@ mesh_list = {
 ## 11. CULTURE DATA
 ##################################################
 
+# Kingdom of the Dawn TEST: Castile's style block replaced by the Udzalim's (tools/map/regions/dawn_buildings.py)
 culture_data = {
 	graphical_culture = west_mediterranean_gfx
-
-	@noble_mesh_list    = castillian_noble
-	@burgher_mesh_list  = castillian_burgher
-	@peasant_mesh_list  = castillian_peasant
-	@peasant_rural_mesh = castillian_peasant_rural_mesh
-	@farming_mesh_list  = castillian_farming_mesh_list
-
+	##FORTS##
 	load_template player_buildings {
-		##INFRASTRUCTURE##
-		default_bridge_meshes = castilian_bridges
+		fort_meshes     = udzalim_fort
+		bastion_meshes  = udzalim_bastion
+		starfort_meshes = udzalim_starfort
+		fortress_meshes = udzalim_fortress
 
 		##PORTS##
-		dock_meshes           = castilian_dock
-		dry_dock_meshes       = castilian_dry_dock
-		shipyard_meshes       = castilian_shipyard
-		grand_shipyard_meshes = castilian_grand_shipyard
-		naval_base_meshes     = castilian_naval_base
-
-		##FORTS##
-		fort_meshes     = castilian_fort
-		bastion_meshes  = castilian_bastion
-		starfort_meshes = castilian_starfort
-		fortress_meshes = castilian_fortress
-
-		##SPECIAL##
-		market_meshes  = castilian_market
-		culture_meshes = castilian_culture
+		dock_meshes           = udzalim_dock
+		dry_dock_meshes       = udzalim_dry_dock
+		shipyard_meshes       = udzalim_shipyard
+		grand_shipyard_meshes = udzalim_grand_shipyard
+		naval_base_meshes     = udzalim_naval_base
 
 		##PRODUCTION##
-		factory_meshes        = castilian_factory
-		factory_tier_2_meshes = castilian_factory_tier_2
-		factory_tier_3_meshes = castilian_factory_tier_3
+		factory_meshes        = udzalim_factory
+		factory_tier_2_meshes = udzalim_factory_tier_2
+		factory_tier_3_meshes = udzalim_factory_tier_3
 
 		##MILITARY##
-		noble_military_meshes = castilian_noble_military
-		# republican_assembly_meshes = castillian_republic_assembly
+		noble_military_meshes      = udzalim_noble_military
+		republican_assembly_meshes = udzalim_republic_assembly
 	}
 
+	##RELIGION##
 	load_template religius_buildings {
-		small_clergy_meshes  = castilian_small_clergy
-		medium_clergy_meshes = castilian_medium_clergy
-		large_clergy_meshes  = castilian_large_clergy
+		small_clergy_meshes  = udzalim_small_clergy
+		medium_clergy_meshes = udzalim_medium_clergy
+		large_clergy_meshes  = udzalim_large_clergy
 	}
 
+	##UNIQUE BUILDINGS##
 	load_template unique_buildings {}
-	load_template = santiago_de_compostela { replace_meshes = castilian_large_clergy }
-	load_template cordoba_mosque {}
-	load_template cordoba_cathedral {}
 
-	load_template nobles        { mesh_list = @noble_mesh_list }
-	load_template burghers      { mesh_list = @burgher_mesh_list }
-	load_template peasants      { mesh_list = @peasant_mesh_list }
-	load_template peasant_rural { mesh_list = @peasant_rural_mesh }
+	##POPULATION##
+	load_template nobles        { mesh_list = udzalim_noble }
+	load_template burghers      { mesh_list = udzalim_burgher }
+	load_template peasants      { mesh_list = udzalim_peasant }
+	load_template peasant_rural { mesh_list = udzalim_peasant_rural_mesh }
 
-	load_template rgo_all { farming_mesh_list = @farming_mesh_list }
+	##RGO##
+	load_template rgo_all { farming_mesh_list = byzantine_farming_mesh_list }
+
+	##WALLS##
 
 	load_template large_city_walls {
-		wall_mesh_list  = castilian_wall
-		tower_mesh_list = castilian_wall_tower
-		gate_mesh_list  = castilian_wall_gate
+		wall_mesh_list  = udzalim_wall
+		tower_mesh_list = udzalim_wall_tower
+		gate_mesh_list  = udzalim_wall_gate
 	}
 	load_template small_city_walls {
-		wall_mesh_list  = castilian_wall
-		tower_mesh_list = castilian_wall_tower
-		gate_mesh_list  = castilian_wall_gate
+		wall_mesh_list  = udzalim_wall
+		tower_mesh_list = udzalim_wall_tower
+		gate_mesh_list  = udzalim_wall_gate
 	}
-	load_template small_city_walls_under_construction {}
+	load_template small_city_walls_under_construction {
+		wall_mesh_list  = udzalim_wall_underconstruction
+		gate_mesh_list  = udzalim_wall_gate
+	}
 }
+

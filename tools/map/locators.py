@@ -60,6 +60,17 @@ if os.path.exists(_cp):
             print(f"city position: {k} at E {spec['at'][0]}, N {spec['at'][1]}")
         else:
             print(f"city position: {k} at {spec['at']} is not inside its location - kept at its deepest point")
+# city positions chosen in the region passes (regions/*_city_positions.json: key -> canvas [x, y]); kept only inside
+# the location
+import glob as _glob, json as _json
+_kidx = {k: i + 1 for i, k in enumerate(keys)}
+for _f in sorted(_glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "regions", "*_city_positions.json"))):
+    for k, (x, y) in _json.load(open(_f, encoding="utf-8")).items():
+        if k in _kidx and 0 <= x < W and 0 <= y < H and lab[y, x] == _kidx[k]:
+            pos[k] = (y, x)
+            print(f"city position: {k} at {x},{y}")
+        else:
+            print(f"city position: {k} at {x},{y} is not inside its location - kept at its deepest point")
 unit = {}
 for i, k in enumerate(keys):
     cy, cx = pos[k]

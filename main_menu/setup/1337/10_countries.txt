@@ -4,16 +4,57 @@ current_age = age_1_traditions
 countries = {
 	countries = {
 
-	KGE = { # Germanic Test Realm (placeholder)
+	DWN = { # the Dawn
 		own_control_core = {
-			kotd_02315 kotd_02316 kotd_02317 kotd_02318 kotd_02319 kotd_02322 kotd_02323 kotd_02326
-			kotd_02329 kotd_02331 kotd_02332 kotd_02333 kotd_02335 kotd_02829 kotd_02832 kotd_02833
-			kotd_02835 kotd_02836 kotd_02837 kotd_02838 kotd_02839 kotd_02840 kotd_02841 kotd_02842
-			kotd_02843 kotd_02844 kotd_02845 kotd_02846 kotd_02848 kotd_02849 kotd_02850 kotd_02851
-			kotd_02853
+			kotd_00292 kotd_00293 kotd_00294 kotd_00295 kotd_00296 kotd_00404 kotd_00405 kotd_00406
+			kotd_00407 kotd_00408 kotd_00409 kotd_00410 kotd_00412 kotd_00414 kotd_00416 kotd_00418
+			kotd_00419 kotd_00422 kotd_00424 kotd_00425 kotd_00426 kotd_00541 kotd_00542 kotd_00543
+			kotd_00547 kotd_00548 kotd_00549 kotd_00550 kotd_00557 kotd_00559 kotd_00560 kotd_00561
+			kotd_00562 kotd_00563 kotd_00564 kotd_00678 kotd_00679 kotd_00680 kotd_00686 kotd_00687
+			kotd_00690 kotd_00691 kotd_00697 kotd_00698 kotd_00699 kotd_00700 kotd_00701 kotd_00702
+			kotd_00703 kotd_00704 kotd_00705 kotd_00706 kotd_00707 kotd_00708 kotd_00709 kotd_00710
+			kotd_00711 kotd_00712 kotd_00713 kotd_00714 kotd_00715 kotd_00716 kotd_00717 kotd_00718
+			kotd_00719 kotd_00720 kotd_00721 kotd_00826 kotd_00827 kotd_00828 kotd_00829 kotd_00830
+			kotd_00833 kotd_00837 kotd_00838 kotd_00844 kotd_00846 kotd_00847 kotd_00848 kotd_00849
+			kotd_00850 kotd_00851 kotd_00852 kotd_00853 kotd_00854 kotd_00855 kotd_00856 kotd_00857
+			kotd_00858 kotd_00859 kotd_00860 kotd_00861 kotd_00862 kotd_00863 kotd_00961 kotd_00962
+			kotd_00963 kotd_00964 kotd_00965 kotd_00966 kotd_00967 kotd_00968 kotd_00969 kotd_00970
+			kotd_00971 kotd_00972 kotd_00973 kotd_00974 kotd_00975 kotd_00976 kotd_00977 kotd_00978
+			kotd_00979 kotd_00980 kotd_00981 kotd_00982 kotd_00983 kotd_00984 kotd_00985 kotd_00986
+			kotd_00987 kotd_00988 kotd_00989 kotd_00990 kotd_00991 kotd_00992 kotd_00993 kotd_00994
+			kotd_00995 kotd_00996 kotd_00997 kotd_00998 kotd_00999 kotd_01000 kotd_01001 kotd_01002
+			kotd_01003 kotd_01004 kotd_01005 kotd_01006 kotd_01007 kotd_01008 kotd_01009 kotd_01010
+			kotd_01011 kotd_01012 kotd_01013 kotd_01014 kotd_01015 kotd_01016 kotd_01017 kotd_01018
+			kotd_01019 kotd_01020 kotd_01021 kotd_01022 kotd_01023 kotd_01024 kotd_01025 kotd_01026
+			kotd_01027 kotd_01028 kotd_01029 kotd_01030 kotd_01031 kotd_01032 kotd_01033 kotd_01034
+			kotd_01035 kotd_01036 kotd_01037 kotd_01038 kotd_01039 kotd_01040 kotd_01041 kotd_01165
+			kotd_01166 kotd_01167 kotd_01168 kotd_01169 kotd_01170 kotd_01171 kotd_01172 kotd_01173
+			kotd_01174 kotd_01175 kotd_01176 kotd_01177 kotd_01178 kotd_01179 kotd_01180 kotd_01181
+			kotd_01182 kotd_01183 kotd_01184 kotd_01185 kotd_01186 kotd_01187 kotd_01188 kotd_01189
+			kotd_01190 kotd_01191 kotd_01192 kotd_01193 kotd_01194 kotd_01195 kotd_01196 kotd_01197
+			kotd_01198 kotd_01199 kotd_01200 kotd_01201 kotd_01202 kotd_01203 kotd_01204 kotd_01205
+			kotd_01206 kotd_01207 kotd_01208 kotd_01209 kotd_01210 kotd_01211 kotd_01212 kotd_01213
+			kotd_01214 kotd_01215 kotd_01216 kotd_01217 kotd_01218 kotd_01219 kotd_01220 kotd_01221
+			kotd_01222 kotd_01393 kotd_01394 kotd_01395 kotd_01396 kotd_01397 kotd_01398 kotd_01399
+			kotd_01400 kotd_01401 kotd_01402 kotd_01403 kotd_01404 kotd_01405 kotd_01406 kotd_01407
+			kotd_01408 kotd_01409 kotd_01410 kotd_01411 kotd_01412 kotd_01413 kotd_01414 kotd_01415
+			kotd_01416 kotd_01417 kotd_01418 kotd_01419 kotd_01420 kotd_01421 kotd_01422 kotd_01423
+			kotd_01424 kotd_01425 kotd_01426 kotd_01427 kotd_01428 kotd_01429 kotd_01430 kotd_01431
+			kotd_01432 kotd_01433 kotd_01434 kotd_01435 kotd_01436 kotd_01437 kotd_01682 kotd_01683
+			kotd_01684 kotd_01685 kotd_01686 kotd_01687 kotd_01688 kotd_01689 kotd_01690 kotd_01691
+			kotd_01692 kotd_01693 kotd_01694 kotd_01695 kotd_01696 kotd_02061 kotd_02062 kotd_02063
+			kotd_02064 kotd_02065 kotd_02531 kotd_02532 kotd_02533 kotd_02534 kotd_02535 kotd_02536
+			kotd_02537 kotd_03049 kotd_03050 kotd_03956 kotd_04349 kotd_04350 kotd_04351 kotd_04352
+			kotd_04353 kotd_04354 kotd_04743 kotd_04744 kotd_04745 kotd_05147 kotd_05148 kotd_05149
+			kotd_05150 kotd_05151 kotd_05152 kotd_05938 kotd_05939 kotd_05940 kotd_05941 kotd_05942
+			kotd_05943 kotd_06455 kotd_06920 kotd_06921 kotd_06922 kotd_06923 kotd_06924 kotd_06925
+			kotd_06926 kotd_06927 kotd_07302 kotd_07303 kotd_07304 kotd_07305 kotd_07306 kotd_07307
+			kotd_07308 kotd_07637 kotd_07638 kotd_07639 kotd_07640 kotd_07641 kotd_07642 kotd_07643
+			kotd_07644
 		}
-		country_rank = rank_duchy
+		country_rank = rank_kingdom
 		starting_technology_level = 3
+		accepted_cultures = { dvorniki }
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
@@ -28,19 +69,68 @@ countries = {
 			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
 			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
 			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
-			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
 		}
-		capital = kotd_02839
+		capital = kotd_01041
 	}
 
-	KSL = { # Slavic Test Realm (placeholder)
+	AUR = { # Cordevaux
 		own_control_core = {
-			kotd_04234 kotd_04238 kotd_04241 kotd_04244 kotd_04247 kotd_04249 kotd_04250 kotd_04253
-			kotd_04661 kotd_04663 kotd_04664 kotd_04665 kotd_04666 kotd_04667 kotd_04668 kotd_04669
-			kotd_04670 kotd_04671 kotd_04672 kotd_04673 kotd_04674 kotd_04675 kotd_04676 kotd_04677
-			kotd_04678 kotd_04680 kotd_05080 kotd_05082 kotd_05085 kotd_05087 kotd_05088 kotd_05089
+			kotd_01497 kotd_01498 kotd_01808 kotd_01809 kotd_01810 kotd_01811 kotd_01812 kotd_01813
+			kotd_01814 kotd_01815 kotd_01816 kotd_01817 kotd_01818 kotd_01819 kotd_01820 kotd_01821
+			kotd_01822 kotd_01823 kotd_02189 kotd_02190 kotd_02191 kotd_02192 kotd_02194 kotd_02195
+			kotd_02196 kotd_02197 kotd_02198 kotd_02199 kotd_02200 kotd_02201 kotd_02202 kotd_02203
+			kotd_02204 kotd_02205 kotd_02206 kotd_02207 kotd_02208 kotd_02209 kotd_02210 kotd_02211
+			kotd_02212 kotd_02213 kotd_02214 kotd_02668 kotd_02669 kotd_02670 kotd_02671 kotd_02672
+			kotd_02673 kotd_02674 kotd_02675 kotd_02676 kotd_02677 kotd_02678 kotd_02679 kotd_02680
+			kotd_02681 kotd_02682 kotd_02683 kotd_02684 kotd_02685 kotd_02686 kotd_02687 kotd_02688
+			kotd_02689 kotd_02690 kotd_02691 kotd_02692 kotd_02693 kotd_02694 kotd_02695 kotd_02696
+			kotd_02697 kotd_02698 kotd_02699 kotd_02700 kotd_02701 kotd_02702 kotd_02703 kotd_02704
+			kotd_02705 kotd_02706 kotd_02707 kotd_02708 kotd_02709 kotd_03133 kotd_03134 kotd_03135
+			kotd_03136 kotd_03137 kotd_03138 kotd_03139 kotd_03141 kotd_03142 kotd_03143 kotd_03144
+			kotd_03145 kotd_03146 kotd_03147 kotd_03148 kotd_03149 kotd_03150 kotd_03151 kotd_03152
+			kotd_03153 kotd_03154 kotd_03155 kotd_03156 kotd_03157 kotd_03158 kotd_03159 kotd_03160
+			kotd_03161 kotd_03162 kotd_03163 kotd_03164 kotd_03165 kotd_03166 kotd_03167 kotd_03168
+			kotd_03169 kotd_03170 kotd_03171 kotd_03172 kotd_03173 kotd_03174 kotd_03175 kotd_03176
+			kotd_03177 kotd_03178 kotd_03179 kotd_03180 kotd_03181 kotd_03182 kotd_03183 kotd_03184
+			kotd_03185 kotd_03557 kotd_03558 kotd_03559 kotd_03560 kotd_03561 kotd_03562 kotd_03563
+			kotd_03564 kotd_03565 kotd_03566 kotd_03567 kotd_03568 kotd_03569 kotd_03570 kotd_03571
+			kotd_03572 kotd_03573 kotd_03574 kotd_03575 kotd_03576 kotd_03577 kotd_03578 kotd_03579
+			kotd_03580 kotd_03581 kotd_03582 kotd_03583 kotd_03584 kotd_03585 kotd_03586 kotd_03587
+			kotd_03588 kotd_03589 kotd_03590 kotd_03591 kotd_03592 kotd_03593 kotd_03594 kotd_03595
+			kotd_03596 kotd_03597 kotd_03598 kotd_03599 kotd_03600 kotd_03601 kotd_03602 kotd_03603
+			kotd_03604 kotd_03605 kotd_03606 kotd_03607 kotd_03608 kotd_03961 kotd_03962 kotd_03963
+			kotd_03964 kotd_03965 kotd_03966 kotd_03967 kotd_03968 kotd_03969 kotd_03970 kotd_03971
+			kotd_03972 kotd_03973 kotd_03974 kotd_03975 kotd_03976 kotd_03977 kotd_03978 kotd_03979
+			kotd_03980 kotd_03981 kotd_03982 kotd_03983 kotd_03984 kotd_03985 kotd_03986 kotd_03987
+			kotd_03988 kotd_03989 kotd_03990 kotd_03991 kotd_03992 kotd_03993 kotd_03994 kotd_03995
+			kotd_03996 kotd_03997 kotd_03998 kotd_03999 kotd_04000 kotd_04001 kotd_04002 kotd_04003
+			kotd_04004 kotd_04005 kotd_04006 kotd_04007 kotd_04008 kotd_04009 kotd_04010 kotd_04011
+			kotd_04012 kotd_04013 kotd_04014 kotd_04015 kotd_04016 kotd_04017 kotd_04018 kotd_04019
+			kotd_04020 kotd_04361 kotd_04362 kotd_04363 kotd_04364 kotd_04365 kotd_04366 kotd_04367
+			kotd_04368 kotd_04369 kotd_04370 kotd_04371 kotd_04372 kotd_04373 kotd_04374 kotd_04375
+			kotd_04376 kotd_04377 kotd_04378 kotd_04379 kotd_04380 kotd_04381 kotd_04382 kotd_04383
+			kotd_04384 kotd_04385 kotd_04386 kotd_04387 kotd_04388 kotd_04389 kotd_04390 kotd_04391
+			kotd_04392 kotd_04393 kotd_04394 kotd_04395 kotd_04396 kotd_04397 kotd_04398 kotd_04399
+			kotd_04400 kotd_04401 kotd_04402 kotd_04403 kotd_04404 kotd_04405 kotd_04406 kotd_04407
+			kotd_04408 kotd_04409 kotd_04410 kotd_04411 kotd_04412 kotd_04413 kotd_04414 kotd_04415
+			kotd_04416 kotd_04417 kotd_04418 kotd_04419 kotd_04420 kotd_04421 kotd_04422 kotd_04423
+			kotd_04424 kotd_04425 kotd_04784 kotd_04785 kotd_04786 kotd_04787 kotd_04788 kotd_04789
+			kotd_04790 kotd_04791 kotd_04792 kotd_04793 kotd_04794 kotd_04795 kotd_04796 kotd_04797
+			kotd_04798 kotd_04799 kotd_04800 kotd_04801 kotd_04802 kotd_04803 kotd_04804 kotd_04805
+			kotd_04806 kotd_04807 kotd_04808 kotd_04809 kotd_04810 kotd_04811 kotd_04812 kotd_04813
+			kotd_04814 kotd_04815 kotd_04816 kotd_04817 kotd_04818 kotd_04819 kotd_04820 kotd_04821
+			kotd_04822 kotd_04823 kotd_04824 kotd_04825 kotd_04826 kotd_04828 kotd_04829 kotd_04831
+			kotd_04835 kotd_04839 kotd_05218 kotd_05219 kotd_05220 kotd_05221 kotd_05222 kotd_05223
+			kotd_05224 kotd_05225 kotd_05226 kotd_05227 kotd_05228 kotd_05229 kotd_05230 kotd_05231
+			kotd_05232 kotd_05233 kotd_05234 kotd_05235 kotd_05236 kotd_05237 kotd_05238 kotd_05239
+			kotd_05240 kotd_05241 kotd_05242 kotd_05243 kotd_05244 kotd_05245 kotd_05246 kotd_05247
+			kotd_05248 kotd_05618 kotd_05619 kotd_05620 kotd_05621 kotd_05622 kotd_05623 kotd_05624
+			kotd_05625 kotd_05626 kotd_05627 kotd_05628 kotd_05629 kotd_05630 kotd_05631 kotd_05632
+			kotd_05633 kotd_05634 kotd_05635 kotd_05636 kotd_05637 kotd_05638 kotd_05639 kotd_05640
+			kotd_05641 kotd_06102 kotd_06103 kotd_06104 kotd_06105 kotd_06106 kotd_06107
 		}
-		country_rank = rank_duchy
+		country_rank = rank_kingdom
 		starting_technology_level = 3
 		government = {
 			type = monarchy
@@ -56,20 +146,23 @@ countries = {
 			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
 			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
 			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
-			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
 		}
-		capital = kotd_04674
+		capital = kotd_02206
 	}
 
-	KFR = { # Fleur-de-lis Test Realm (placeholder)
+	BEL = { # Lumeria
 		own_control_core = {
-			kotd_06117 kotd_06118 kotd_06121 kotd_06122 kotd_06125 kotd_06126 kotd_06131 kotd_06582
-			kotd_06584 kotd_06585 kotd_06586 kotd_06587 kotd_06588 kotd_06589 kotd_06590 kotd_06591
-			kotd_06592 kotd_06593 kotd_06594 kotd_06595 kotd_06596 kotd_06597 kotd_06598 kotd_06599
-			kotd_06600 kotd_06995 kotd_06996 kotd_06997 kotd_06998 kotd_06999 kotd_07000 kotd_07001
-			kotd_07002 kotd_07003 kotd_07004 kotd_07006 kotd_07007
+			kotd_04827 kotd_04830 kotd_04832 kotd_04833 kotd_04834 kotd_04836 kotd_04837 kotd_04838
+			kotd_04840 kotd_04841 kotd_04842 kotd_04843 kotd_04844 kotd_04845 kotd_04846 kotd_05249
+			kotd_05250 kotd_05251 kotd_05252 kotd_05253 kotd_05254 kotd_05255 kotd_05256 kotd_05257
+			kotd_05258 kotd_05259 kotd_05260 kotd_05261 kotd_05262 kotd_05263 kotd_05264 kotd_05265
+			kotd_05266 kotd_05267 kotd_05268 kotd_05269 kotd_05270 kotd_05271 kotd_05272 kotd_05273
+			kotd_05274 kotd_05275 kotd_05276 kotd_05277 kotd_05279 kotd_05280 kotd_05643 kotd_05646
+			kotd_05648 kotd_05649 kotd_05651 kotd_05652 kotd_05653 kotd_05654 kotd_05655 kotd_05657
+			kotd_05658 kotd_05660 kotd_05663 kotd_05666
 		}
-		country_rank = rank_duchy
+		country_rank = rank_kingdom
 		starting_technology_level = 3
 		government = {
 			type = monarchy
@@ -85,22 +178,354 @@ countries = {
 			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
 			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
 			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
-			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_05259
+	}
+
+	COR = { # Ardevaux
+		own_control_core = {
+			kotd_05642 kotd_05644 kotd_05645 kotd_05647 kotd_05650 kotd_06108 kotd_06109 kotd_06110
+			kotd_06111 kotd_06112 kotd_06113 kotd_06114 kotd_06115 kotd_06116 kotd_06117 kotd_06118
+			kotd_06119 kotd_06120 kotd_06121 kotd_06122 kotd_06123 kotd_06124 kotd_06125 kotd_06126
+			kotd_06127 kotd_06128 kotd_06129 kotd_06130 kotd_06131 kotd_06132 kotd_06580 kotd_06581
+			kotd_06582 kotd_06583 kotd_06584 kotd_06585 kotd_06586 kotd_06587 kotd_06588 kotd_06589
+			kotd_06590 kotd_06591 kotd_06592 kotd_06595 kotd_06995 kotd_06996 kotd_06997
+		}
+		country_rank = rank_kingdom
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
 		}
 		capital = kotd_06118
 	}
 
-	KIT = { # Laurel Test Realm (placeholder)
+	DOR = { # Alveraine
 		own_control_core = {
-			kotd_08146 kotd_08150 kotd_08440 kotd_08441 kotd_08442 kotd_08443 kotd_08445 kotd_08446
-			kotd_08447 kotd_08448 kotd_08449 kotd_08450 kotd_08451 kotd_08452 kotd_08453 kotd_08454
-			kotd_08455 kotd_08456 kotd_08458 kotd_08459 kotd_08460 kotd_08461 kotd_08733 kotd_08734
-			kotd_08736 kotd_08737 kotd_08738 kotd_08739 kotd_08740 kotd_08741 kotd_08742 kotd_08743
-			kotd_08744 kotd_08745 kotd_08746 kotd_08747 kotd_08748 kotd_08749 kotd_08750 kotd_08751
-			kotd_08752 kotd_08753 kotd_08754 kotd_08755 kotd_08756 kotd_08757 kotd_08758 kotd_08759
-			kotd_08760 kotd_09081 kotd_09082 kotd_09084 kotd_09085 kotd_09086 kotd_09087 kotd_09090
-			kotd_09092 kotd_09093 kotd_09095 kotd_09096 kotd_09097 kotd_09098 kotd_09099 kotd_09100
-			kotd_09101 kotd_09102
+			kotd_05282 kotd_05656 kotd_05659 kotd_05661 kotd_05662 kotd_05664 kotd_05665 kotd_05667
+			kotd_05668 kotd_05669 kotd_05670 kotd_05671 kotd_05672 kotd_05673 kotd_05674 kotd_05675
+			kotd_05676 kotd_05677 kotd_05678 kotd_05679 kotd_05680 kotd_05681 kotd_05682 kotd_05683
+			kotd_05686 kotd_06133 kotd_06134 kotd_06136 kotd_06137 kotd_06139 kotd_06140 kotd_06141
+			kotd_06142 kotd_06143 kotd_06144 kotd_06145 kotd_06146 kotd_06147 kotd_06148 kotd_06149
+			kotd_06153 kotd_06157
+		}
+		country_rank = rank_kingdom
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_05671
+	}
+
+	EST = { # Ferracourt
+		own_control_core = {
+			kotd_05687 kotd_06150 kotd_06151 kotd_06152 kotd_06154 kotd_06155 kotd_06156 kotd_06158
+			kotd_06159 kotd_06160 kotd_06161 kotd_06162 kotd_06163 kotd_06164 kotd_06166 kotd_06167
+			kotd_06169 kotd_06170 kotd_06174 kotd_06615 kotd_06617 kotd_06618 kotd_06619 kotd_06620
+			kotd_06621 kotd_06622 kotd_06623 kotd_06624 kotd_06625 kotd_06626 kotd_06627 kotd_06628
+			kotd_06629 kotd_06630 kotd_06631 kotd_06632 kotd_06633 kotd_06634 kotd_06635 kotd_06636
+			kotd_06637 kotd_06638 kotd_06639 kotd_06640 kotd_06641 kotd_06642 kotd_06643 kotd_06644
+			kotd_06647 kotd_07030 kotd_07032 kotd_07034 kotd_07035 kotd_07036 kotd_07037 kotd_07039
+			kotd_07040 kotd_07042 kotd_07043 kotd_07044 kotd_07045 kotd_07046 kotd_07047 kotd_07048
+			kotd_07049 kotd_07050 kotd_07052 kotd_07055 kotd_07390
+		}
+		country_rank = rank_kingdom
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_06628
+	}
+
+	FON = { # Ferrolais
+		own_control_core = {
+			kotd_06135 kotd_06138 kotd_06593 kotd_06594 kotd_06596 kotd_06597 kotd_06598 kotd_06599
+			kotd_06600 kotd_06601 kotd_06602 kotd_06603 kotd_06604 kotd_06605 kotd_06606 kotd_06607
+			kotd_06608 kotd_06609 kotd_06610 kotd_06611 kotd_06612 kotd_06613 kotd_06614 kotd_06616
+			kotd_06998 kotd_06999 kotd_07000 kotd_07001 kotd_07002 kotd_07003 kotd_07004 kotd_07005
+			kotd_07006 kotd_07007 kotd_07008 kotd_07009 kotd_07010 kotd_07011 kotd_07012 kotd_07013
+			kotd_07014 kotd_07015 kotd_07016 kotd_07017 kotd_07018 kotd_07019 kotd_07020 kotd_07021
+			kotd_07022 kotd_07023 kotd_07024 kotd_07025 kotd_07026 kotd_07027 kotd_07028 kotd_07029
+			kotd_07031 kotd_07363 kotd_07364 kotd_07365 kotd_07366 kotd_07367 kotd_07368 kotd_07369
+			kotd_07370 kotd_07371 kotd_07372 kotd_07373 kotd_07374 kotd_07375 kotd_07376 kotd_07377
+			kotd_07378 kotd_07379 kotd_07380 kotd_07381 kotd_07382 kotd_07383 kotd_07384 kotd_07385
+			kotd_07387 kotd_07708
+		}
+		country_rank = rank_kingdom
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_07016
+	}
+
+	GAR = { # Montelais
+		own_control_core = {
+			kotd_07703 kotd_07704 kotd_07705 kotd_07706 kotd_07707 kotd_07709 kotd_07710 kotd_07711
+			kotd_07712 kotd_07713 kotd_07714 kotd_07715 kotd_07716 kotd_07717 kotd_07718 kotd_07719
+			kotd_07720 kotd_07721 kotd_07722 kotd_07723 kotd_07724 kotd_07725 kotd_07728 kotd_08024
+			kotd_08025 kotd_08026 kotd_08027 kotd_08028 kotd_08029 kotd_08030 kotd_08031 kotd_08032
+			kotd_08033 kotd_08034 kotd_08035 kotd_08036 kotd_08037 kotd_08038 kotd_08039 kotd_08040
+			kotd_08041 kotd_08042 kotd_08043 kotd_08044 kotd_08045 kotd_08046 kotd_08047 kotd_08048
+			kotd_08049 kotd_08051 kotd_08053 kotd_08056 kotd_08059 kotd_08062 kotd_08325 kotd_08326
+			kotd_08327 kotd_08328 kotd_08329 kotd_08330 kotd_08331 kotd_08332 kotd_08333 kotd_08334
+			kotd_08335 kotd_08336 kotd_08337 kotd_08338 kotd_08339 kotd_08340 kotd_08341 kotd_08342
+			kotd_08343 kotd_08344 kotd_08345 kotd_08346 kotd_08347 kotd_08348 kotd_08349 kotd_08350
+			kotd_08351 kotd_08352 kotd_08353 kotd_08354 kotd_08355 kotd_08356 kotd_08357 kotd_08358
+			kotd_08359 kotd_08360 kotd_08361 kotd_08362 kotd_08363 kotd_08620 kotd_08621 kotd_08622
+			kotd_08623 kotd_08624 kotd_08625 kotd_08626 kotd_08627 kotd_08628 kotd_08629 kotd_08630
+			kotd_08631 kotd_08632 kotd_08633 kotd_08634 kotd_08635 kotd_08636 kotd_08637 kotd_08638
+			kotd_08639 kotd_08640 kotd_08641 kotd_08642 kotd_08643 kotd_08958 kotd_08959 kotd_08960
+			kotd_08961 kotd_08962 kotd_08963 kotd_08964 kotd_08965 kotd_08966 kotd_08967 kotd_08968
+			kotd_08969 kotd_08970 kotd_08971 kotd_08972 kotd_08973 kotd_08974 kotd_08975 kotd_08976
+			kotd_08977 kotd_08978 kotd_08979 kotd_08980 kotd_08981 kotd_08982 kotd_08983 kotd_08984
+			kotd_09289 kotd_09290 kotd_09291 kotd_09292 kotd_09293 kotd_09294 kotd_09295
+		}
+		country_rank = rank_kingdom
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_08335
+	}
+
+	GAU = { # Gautheim
+		own_control_core = {
+			kotd_00208 kotd_00323 kotd_00324 kotd_00325 kotd_00326 kotd_00327 kotd_00328 kotd_00329
+			kotd_00330 kotd_00331 kotd_00332 kotd_00333 kotd_00334 kotd_00335 kotd_00453 kotd_00454
+			kotd_00455 kotd_00456 kotd_00457 kotd_00458 kotd_00459 kotd_00460 kotd_00461 kotd_00462
+			kotd_00463 kotd_00464 kotd_00465 kotd_00466 kotd_00467 kotd_00468 kotd_00469 kotd_00470
+			kotd_00471 kotd_00472 kotd_00599 kotd_00600 kotd_00601 kotd_00602 kotd_00603 kotd_00604
+			kotd_00605 kotd_00606 kotd_00607 kotd_00608 kotd_00609 kotd_00610 kotd_00611 kotd_00612
+			kotd_00613 kotd_00614 kotd_00615 kotd_00616 kotd_00617 kotd_00618 kotd_00619 kotd_00620
+			kotd_00621 kotd_00622 kotd_00623 kotd_00624 kotd_00763 kotd_00764 kotd_00765 kotd_00766
+			kotd_00767 kotd_00768 kotd_00769 kotd_00770 kotd_00771 kotd_00772 kotd_00773 kotd_00774
+			kotd_00775 kotd_00776 kotd_00777 kotd_00778 kotd_00779 kotd_00780 kotd_00781 kotd_00900
+			kotd_00901 kotd_00902 kotd_00903 kotd_00904 kotd_00905 kotd_00906 kotd_00907 kotd_00908
+			kotd_00909 kotd_00910 kotd_00911 kotd_00912 kotd_00913 kotd_00914 kotd_00915 kotd_00916
+			kotd_00917 kotd_00918 kotd_00919 kotd_00920 kotd_00921 kotd_00922 kotd_00924 kotd_01078
+			kotd_01079 kotd_01080 kotd_01081 kotd_01082 kotd_01083 kotd_01084 kotd_01085 kotd_01086
+			kotd_01087 kotd_01088 kotd_01089 kotd_01090 kotd_01091 kotd_01092 kotd_01093 kotd_01094
+			kotd_01095 kotd_01096 kotd_01097 kotd_01098 kotd_01099 kotd_01100 kotd_01101 kotd_01102
+			kotd_01103 kotd_01104 kotd_01105 kotd_01106 kotd_01107 kotd_01108 kotd_01109 kotd_01110
+			kotd_01111 kotd_01112 kotd_01113 kotd_01114 kotd_01115 kotd_01116 kotd_01117 kotd_01118
+			kotd_01119 kotd_01120 kotd_01121 kotd_01122 kotd_01123 kotd_01124 kotd_01125 kotd_01126
+			kotd_01127 kotd_01128 kotd_01129 kotd_01133 kotd_01135 kotd_01266 kotd_01267 kotd_01268
+			kotd_01269 kotd_01270 kotd_01271 kotd_01272 kotd_01273 kotd_01274 kotd_01275 kotd_01276
+			kotd_01277 kotd_01278 kotd_01279 kotd_01280 kotd_01281 kotd_01282 kotd_01283 kotd_01284
+			kotd_01285 kotd_01286 kotd_01287 kotd_01288 kotd_01289 kotd_01290 kotd_01291 kotd_01292
+			kotd_01293 kotd_01294 kotd_01295 kotd_01296 kotd_01297 kotd_01298 kotd_01299 kotd_01300
+			kotd_01301 kotd_01302 kotd_01303 kotd_01304 kotd_01305 kotd_01306 kotd_01307 kotd_01308
+			kotd_01309 kotd_01310 kotd_01311 kotd_01312 kotd_01313 kotd_01314 kotd_01315 kotd_01316
+			kotd_01317 kotd_01318 kotd_01319 kotd_01320 kotd_01321 kotd_01322 kotd_01323 kotd_01324
+			kotd_01325 kotd_01326 kotd_01327 kotd_01328 kotd_01329 kotd_01330 kotd_01331 kotd_01332
+			kotd_01333 kotd_01334 kotd_01335 kotd_01336 kotd_01337 kotd_01338 kotd_01339 kotd_01340
+			kotd_01341 kotd_01342 kotd_01343 kotd_01344 kotd_01345 kotd_01346 kotd_01347 kotd_01349
+			kotd_01508 kotd_01509 kotd_01510 kotd_01511 kotd_01512 kotd_01513 kotd_01514 kotd_01515
+			kotd_01516 kotd_01517 kotd_01518 kotd_01519 kotd_01520 kotd_01521 kotd_01522 kotd_01523
+			kotd_01524 kotd_01525 kotd_01526 kotd_01527 kotd_01528 kotd_01529 kotd_01530 kotd_01531
+			kotd_01532 kotd_01533 kotd_01534 kotd_01535 kotd_01536 kotd_01537 kotd_01538 kotd_01539
+			kotd_01540 kotd_01541 kotd_01542 kotd_01543 kotd_01544 kotd_01545 kotd_01546 kotd_01547
+			kotd_01548 kotd_01549 kotd_01550 kotd_01551 kotd_01552 kotd_01553 kotd_01554 kotd_01555
+			kotd_01556 kotd_01557 kotd_01558 kotd_01559 kotd_01560 kotd_01561 kotd_01562 kotd_01563
+			kotd_01564 kotd_01565 kotd_01566 kotd_01567 kotd_01568 kotd_01569 kotd_01570 kotd_01571
+			kotd_01572 kotd_01573 kotd_01574 kotd_01575 kotd_01576 kotd_01577 kotd_01578 kotd_01579
+			kotd_01580 kotd_01581 kotd_01582 kotd_01583 kotd_01584 kotd_01585 kotd_01586 kotd_01587
+			kotd_01588 kotd_01589 kotd_01590 kotd_01591 kotd_01592 kotd_01593 kotd_01594 kotd_01597
+			kotd_01851 kotd_01852 kotd_01853 kotd_01854 kotd_01855 kotd_01856 kotd_01857 kotd_01858
+			kotd_01859 kotd_01860 kotd_01861 kotd_01862 kotd_01863 kotd_01864 kotd_01865 kotd_01866
+			kotd_01867 kotd_01868 kotd_01869 kotd_01870 kotd_01871 kotd_01872 kotd_01873 kotd_01874
+			kotd_01875 kotd_01876 kotd_01877 kotd_01878 kotd_01879 kotd_01880 kotd_01881 kotd_01882
+			kotd_01883 kotd_01884 kotd_01885 kotd_01886 kotd_01887 kotd_01888 kotd_01889 kotd_01890
+			kotd_01891 kotd_01892 kotd_01893 kotd_01894 kotd_01895 kotd_01896 kotd_01897 kotd_01898
+			kotd_01899 kotd_01900 kotd_01901 kotd_01902 kotd_01903 kotd_01904 kotd_01905 kotd_01906
+			kotd_01907 kotd_01908 kotd_01910 kotd_01911 kotd_01914 kotd_01917 kotd_01918 kotd_01921
+			kotd_01922 kotd_01926 kotd_02264 kotd_02265 kotd_02266 kotd_02267 kotd_02268 kotd_02269
+			kotd_02270 kotd_02271 kotd_02272 kotd_02273 kotd_02274 kotd_02275 kotd_02276 kotd_02277
+			kotd_02278 kotd_02279 kotd_02280 kotd_02281 kotd_02282 kotd_02283 kotd_02284 kotd_02285
+			kotd_02286 kotd_02287 kotd_02288 kotd_02289 kotd_02290 kotd_02291 kotd_02292 kotd_02293
+			kotd_02294 kotd_02295 kotd_02296 kotd_02297 kotd_02298 kotd_02299 kotd_02300 kotd_02301
+			kotd_02302 kotd_02303 kotd_02304 kotd_02305 kotd_02306 kotd_02307 kotd_02308 kotd_02309
+			kotd_02310 kotd_02311 kotd_02312 kotd_02313 kotd_02314 kotd_02315 kotd_02316 kotd_02317
+			kotd_02318 kotd_02319 kotd_02320 kotd_02321 kotd_02322 kotd_02323 kotd_02324 kotd_02325
+			kotd_02326 kotd_02327 kotd_02328 kotd_02329 kotd_02330 kotd_02331 kotd_02333 kotd_02760
+			kotd_02761 kotd_02762 kotd_02763 kotd_02764 kotd_02765 kotd_02766 kotd_02767 kotd_02768
+			kotd_02769 kotd_02770 kotd_02771 kotd_02772 kotd_02773 kotd_02774 kotd_02775 kotd_02776
+			kotd_02777 kotd_02778 kotd_02779 kotd_02780 kotd_02781 kotd_02782 kotd_02783 kotd_02784
+			kotd_02785 kotd_02786 kotd_02787 kotd_02788 kotd_02789 kotd_02790 kotd_02791 kotd_02792
+			kotd_02793 kotd_02794 kotd_02795 kotd_02796 kotd_02797 kotd_02798 kotd_02799 kotd_02800
+			kotd_02801 kotd_02802 kotd_02803 kotd_02804 kotd_02805 kotd_02806 kotd_02807 kotd_02808
+			kotd_02809 kotd_02810 kotd_02811 kotd_02812 kotd_02813 kotd_02814 kotd_02815 kotd_02816
+			kotd_02817 kotd_02818 kotd_02819 kotd_02820 kotd_02821 kotd_02822 kotd_02823 kotd_02824
+			kotd_02825 kotd_02826 kotd_02827 kotd_02828 kotd_02829 kotd_02830 kotd_02831 kotd_02832
+			kotd_02833 kotd_02834 kotd_02835 kotd_02836 kotd_02837 kotd_02838 kotd_02839 kotd_02840
+			kotd_02841 kotd_02842 kotd_02843 kotd_02844 kotd_02845 kotd_02846 kotd_02847 kotd_02848
+			kotd_02849 kotd_02850 kotd_03251 kotd_03252 kotd_03253 kotd_03254 kotd_03255 kotd_03256
+			kotd_03257 kotd_03258 kotd_03259 kotd_03260 kotd_03261 kotd_03262 kotd_03263 kotd_03264
+			kotd_03265 kotd_03266 kotd_03267 kotd_03268 kotd_03269 kotd_03270 kotd_03271 kotd_03272
+			kotd_03273 kotd_03274 kotd_03275 kotd_03276 kotd_03277 kotd_03278 kotd_03279 kotd_03280
+			kotd_03281 kotd_03282 kotd_03283 kotd_03284 kotd_03285 kotd_03286 kotd_03287 kotd_03288
+			kotd_03289 kotd_03290 kotd_03291 kotd_03292 kotd_03293 kotd_03294 kotd_03295 kotd_03296
+			kotd_03297 kotd_03298 kotd_03299 kotd_03300 kotd_03301 kotd_03302 kotd_03303 kotd_03304
+			kotd_03305 kotd_03306 kotd_03307 kotd_03308 kotd_03309 kotd_03310 kotd_03311 kotd_03312
+			kotd_03313 kotd_03314 kotd_03315 kotd_03316 kotd_03317 kotd_03318 kotd_03319 kotd_03320
+			kotd_03321 kotd_03322 kotd_03323 kotd_03324 kotd_03325 kotd_03326 kotd_03327 kotd_03328
+			kotd_03329 kotd_03330 kotd_03331 kotd_03332 kotd_03333 kotd_03334 kotd_03335 kotd_03336
+			kotd_03337 kotd_03338 kotd_03339 kotd_03340 kotd_03341 kotd_03342 kotd_03343 kotd_03344
+			kotd_03345 kotd_03346 kotd_03347 kotd_03348 kotd_03349 kotd_03350 kotd_03351 kotd_03352
+			kotd_03353 kotd_03354 kotd_03355 kotd_03356 kotd_03357 kotd_03359 kotd_03360 kotd_03361
+			kotd_03667 kotd_03669 kotd_03670 kotd_03671 kotd_03673 kotd_03674 kotd_03675 kotd_03676
+			kotd_03677 kotd_03678 kotd_03679 kotd_03680 kotd_03681 kotd_03682 kotd_03683 kotd_03684
+			kotd_03685 kotd_03686 kotd_03687 kotd_03688 kotd_03689 kotd_03690 kotd_03691 kotd_03692
+			kotd_03693 kotd_03694 kotd_03695 kotd_03696 kotd_03697 kotd_03698 kotd_03699 kotd_03700
+			kotd_03701 kotd_03702 kotd_03703 kotd_03704 kotd_03705 kotd_03706 kotd_03707 kotd_03708
+			kotd_03709 kotd_03710 kotd_03711 kotd_03712 kotd_03713 kotd_03714 kotd_03715 kotd_03716
+			kotd_03717 kotd_03718 kotd_03719 kotd_03720 kotd_03721 kotd_03722 kotd_03723 kotd_03724
+			kotd_03725 kotd_03726 kotd_03727 kotd_03728 kotd_03729 kotd_03730 kotd_03731 kotd_03732
+			kotd_03733 kotd_03734 kotd_03735 kotd_03736 kotd_03737 kotd_03738 kotd_03739 kotd_03740
+			kotd_03741 kotd_03742 kotd_03743 kotd_03744 kotd_03745 kotd_03746 kotd_03747 kotd_03748
+			kotd_03749 kotd_03750 kotd_03751 kotd_03752 kotd_03753 kotd_03754 kotd_03755 kotd_03756
+			kotd_03757 kotd_03758 kotd_03759 kotd_03760 kotd_04071 kotd_04072 kotd_04073 kotd_04074
+			kotd_04075 kotd_04076 kotd_04077 kotd_04078 kotd_04079 kotd_04080 kotd_04081 kotd_04082
+			kotd_04083 kotd_04084 kotd_04085 kotd_04086 kotd_04087 kotd_04088 kotd_04089 kotd_04090
+			kotd_04091 kotd_04092 kotd_04093 kotd_04094 kotd_04095 kotd_04096 kotd_04097 kotd_04098
+			kotd_04099 kotd_04100 kotd_04101 kotd_04102 kotd_04103 kotd_04105 kotd_04109 kotd_04113
+			kotd_04116 kotd_04120 kotd_04121 kotd_04123 kotd_04124 kotd_04126 kotd_04127 kotd_04128
+			kotd_04129 kotd_04130 kotd_04131 kotd_04132 kotd_04133 kotd_04134 kotd_04135 kotd_04136
+			kotd_04137 kotd_04138 kotd_04139 kotd_04140 kotd_04142 kotd_04143 kotd_04144 kotd_04145
+			kotd_04147 kotd_04148 kotd_04149 kotd_04150 kotd_04479 kotd_04480 kotd_04482 kotd_04483
+			kotd_04485 kotd_04487 kotd_04489 kotd_04490 kotd_04491 kotd_04494 kotd_04504 kotd_04505
+			kotd_04508 kotd_04509 kotd_04511 kotd_04512 kotd_04515 kotd_04517 kotd_09723 kotd_09727
+			kotd_09729 kotd_09731 kotd_09732 kotd_09733 kotd_09734 kotd_09735 kotd_09737 kotd_09850
+			kotd_09851 kotd_09852 kotd_09853 kotd_09854 kotd_09855 kotd_09856 kotd_09857 kotd_09858
+			kotd_09859 kotd_09860 kotd_09861 kotd_09862 kotd_09863 kotd_09864 kotd_09865 kotd_09866
+			kotd_09867 kotd_09868 kotd_09869 kotd_09870 kotd_09871 kotd_09977 kotd_09978 kotd_09979
+			kotd_09980 kotd_09981 kotd_09982 kotd_09983 kotd_09984 kotd_09985 kotd_09986 kotd_09987
+			kotd_09988 kotd_09989 kotd_09990 kotd_09991 kotd_09992 kotd_09993 kotd_09994 kotd_09995
+			kotd_10137 kotd_10138 kotd_10139 kotd_10140 kotd_10141 kotd_10142 kotd_10143 kotd_10144
+			kotd_10145 kotd_10146 kotd_10147 kotd_10148 kotd_10149 kotd_10150 kotd_10151 kotd_10152
+			kotd_10153 kotd_10154 kotd_10155 kotd_10156 kotd_10157 kotd_10158 kotd_10160 kotd_10336
+			kotd_10337 kotd_10338 kotd_10339 kotd_10340 kotd_10341 kotd_10342 kotd_10343 kotd_10344
+			kotd_10345 kotd_10346 kotd_10347 kotd_10348 kotd_10349 kotd_10350 kotd_10351 kotd_10352
+			kotd_10353 kotd_10354 kotd_10355 kotd_10356 kotd_10357 kotd_10358 kotd_10359 kotd_10360
+			kotd_10361 kotd_10523 kotd_10524 kotd_10525 kotd_10526 kotd_10527 kotd_10528 kotd_10529
+			kotd_10530 kotd_10531 kotd_10532 kotd_10533 kotd_10534 kotd_10535 kotd_10536 kotd_10537
+			kotd_10538 kotd_10539 kotd_10540 kotd_10541 kotd_10542 kotd_10543 kotd_10544 kotd_10545
+			kotd_10546 kotd_10547 kotd_10548 kotd_10549 kotd_10550 kotd_10746 kotd_10747 kotd_10748
+			kotd_10749 kotd_10750 kotd_10751 kotd_10752 kotd_10753 kotd_10754 kotd_10755 kotd_10756
+			kotd_10757 kotd_10758 kotd_10759 kotd_10760 kotd_10761 kotd_10762 kotd_10763 kotd_10764
+			kotd_10765 kotd_10766 kotd_10767 kotd_10768 kotd_10769 kotd_10770 kotd_10771 kotd_10772
+			kotd_10773 kotd_10774 kotd_10775 kotd_10776 kotd_10777 kotd_10977 kotd_10978 kotd_10979
+			kotd_10980 kotd_10981 kotd_10982 kotd_10983 kotd_10984 kotd_10985 kotd_10986 kotd_10996
+			kotd_10997 kotd_10998 kotd_10999 kotd_11000 kotd_11001 kotd_11002 kotd_11003 kotd_11004
+			kotd_11005 kotd_11006 kotd_11007 kotd_11008 kotd_11192 kotd_11194 kotd_11195 kotd_11197
+			kotd_11198 kotd_11199 kotd_11200 kotd_11201 kotd_11214 kotd_11215 kotd_11216 kotd_11218
+			kotd_11220 kotd_11221
+		}
+		country_rank = rank_kingdom
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_03298
+	}
+
+	FER = { # Ferrentia
+		own_control_core = {
+			kotd_07814 kotd_07815 kotd_07817 kotd_07819 kotd_08126 kotd_08127 kotd_08128 kotd_08129
+			kotd_08130 kotd_08131 kotd_08132 kotd_08133 kotd_08134 kotd_08135 kotd_08136 kotd_08137
+			kotd_08138 kotd_08139 kotd_08140 kotd_08141 kotd_08142 kotd_08143 kotd_08145 kotd_08146
+			kotd_08148 kotd_08149 kotd_08150 kotd_08152 kotd_08153 kotd_08154 kotd_08155 kotd_08157
+			kotd_08414 kotd_08415 kotd_08416 kotd_08417 kotd_08418 kotd_08419 kotd_08420 kotd_08421
+			kotd_08422 kotd_08423 kotd_08424 kotd_08425 kotd_08426 kotd_08427 kotd_08428 kotd_08429
+			kotd_08430 kotd_08431 kotd_08432 kotd_08433 kotd_08434 kotd_08435 kotd_08436 kotd_08437
+			kotd_08438 kotd_08439 kotd_08440 kotd_08441 kotd_08442 kotd_08443 kotd_08444 kotd_08445
+			kotd_08446 kotd_08447 kotd_08448 kotd_08449 kotd_08450 kotd_08451 kotd_08452 kotd_08453
+			kotd_08454 kotd_08455 kotd_08456 kotd_08457 kotd_08458 kotd_08459 kotd_08460 kotd_08461
+			kotd_08462 kotd_08708 kotd_08709 kotd_08711 kotd_08713 kotd_08714 kotd_08715 kotd_08716
+			kotd_08717 kotd_08718 kotd_08719 kotd_08720 kotd_08721 kotd_08722 kotd_08723 kotd_08724
+			kotd_08725 kotd_08726 kotd_08727 kotd_08728 kotd_08729 kotd_08730 kotd_08731 kotd_08732
+			kotd_08733 kotd_08734 kotd_08735 kotd_08736 kotd_08738 kotd_08739 kotd_08741 kotd_08742
+			kotd_08744 kotd_08745 kotd_08746 kotd_08748 kotd_08750 kotd_08751 kotd_08753 kotd_08756
+			kotd_09061 kotd_09072
 		}
 		country_rank = rank_duchy
 		starting_technology_level = 3
@@ -118,9 +543,1129 @@ countries = {
 			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
 			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
 			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
-			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_08426
+	}
+
+	MGN = { # Magnoria
+		own_control_core = {
+			kotd_08404 kotd_08405 kotd_08409 kotd_08411 kotd_08412 kotd_08413 kotd_08675 kotd_08678
+			kotd_08679 kotd_08681 kotd_08682 kotd_08683 kotd_08684 kotd_08685 kotd_08686 kotd_08687
+			kotd_08688 kotd_08689 kotd_08690 kotd_08691 kotd_08692 kotd_08693 kotd_08694 kotd_08695
+			kotd_08696 kotd_08697 kotd_08698 kotd_08699 kotd_08700 kotd_08701 kotd_08702 kotd_08703
+			kotd_08704 kotd_08705 kotd_08706 kotd_08707 kotd_08710 kotd_08712 kotd_09009 kotd_09010
+			kotd_09012 kotd_09013 kotd_09014 kotd_09015 kotd_09016 kotd_09017 kotd_09018 kotd_09019
+			kotd_09020 kotd_09021 kotd_09022 kotd_09023 kotd_09024 kotd_09025 kotd_09026 kotd_09027
+			kotd_09028 kotd_09029 kotd_09030 kotd_09031 kotd_09032 kotd_09033 kotd_09034 kotd_09035
+			kotd_09036 kotd_09037 kotd_09038 kotd_09039 kotd_09040 kotd_09041 kotd_09042 kotd_09043
+			kotd_09044 kotd_09045 kotd_09046 kotd_09047 kotd_09048 kotd_09049 kotd_09050 kotd_09051
+			kotd_09052 kotd_09053 kotd_09054 kotd_09055 kotd_09056 kotd_09057 kotd_09058 kotd_09059
+			kotd_09060 kotd_09319 kotd_09320 kotd_09321 kotd_09322 kotd_09323 kotd_09324 kotd_09325
+			kotd_09326 kotd_09327 kotd_09328 kotd_09329 kotd_09330 kotd_09331 kotd_09332 kotd_09333
+			kotd_09334 kotd_09335 kotd_09336 kotd_09337 kotd_09338 kotd_09339 kotd_09340 kotd_09341
+			kotd_09342 kotd_09343 kotd_09344 kotd_09345 kotd_09346 kotd_09347 kotd_09348 kotd_09349
+			kotd_09350 kotd_09351 kotd_09352 kotd_09353 kotd_09354 kotd_09355 kotd_09356 kotd_09357
+			kotd_09358 kotd_09359 kotd_09360 kotd_09361 kotd_09362 kotd_09363 kotd_09364 kotd_09365
+			kotd_09366 kotd_09367 kotd_09368 kotd_09369 kotd_09370 kotd_09371 kotd_09372 kotd_09373
+			kotd_09374 kotd_09375 kotd_09376 kotd_09591 kotd_09592 kotd_09593 kotd_09594 kotd_09595
+			kotd_09596 kotd_09597 kotd_09598 kotd_09599 kotd_09600 kotd_09601 kotd_09602 kotd_09603
+			kotd_09604 kotd_09605 kotd_09606 kotd_09607 kotd_09608 kotd_09609 kotd_09610 kotd_09611
+			kotd_09612 kotd_09613 kotd_09614 kotd_09615 kotd_09616 kotd_09617 kotd_09618 kotd_09619
+			kotd_09620 kotd_09621 kotd_09622 kotd_09623 kotd_09624 kotd_09625 kotd_09626 kotd_09627
+			kotd_09628 kotd_09779 kotd_09784 kotd_09785
+		}
+		country_rank = rank_duchy
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_09047
+	}
+
+	MTV = { # Montevallia
+		own_control_core = {
+			kotd_07159 kotd_07162 kotd_07165 kotd_07166 kotd_07167 kotd_07168 kotd_07169 kotd_07170
+			kotd_07172 kotd_07173 kotd_07175 kotd_07180 kotd_07495 kotd_07496 kotd_07497 kotd_07498
+			kotd_07499 kotd_07500 kotd_07501 kotd_07502 kotd_07503 kotd_07504 kotd_07505 kotd_07506
+			kotd_07507 kotd_07508 kotd_07509 kotd_07510 kotd_07511 kotd_07512 kotd_07513 kotd_07514
+			kotd_07515 kotd_07516 kotd_07517 kotd_07518 kotd_07519 kotd_07520 kotd_07521 kotd_07523
+			kotd_07816 kotd_07818 kotd_07820 kotd_07821 kotd_07822 kotd_07823 kotd_07824 kotd_07825
+			kotd_07826 kotd_07827 kotd_07828 kotd_07829 kotd_07830 kotd_07831 kotd_07832 kotd_07833
+			kotd_07834 kotd_07835 kotd_07836 kotd_07837 kotd_07838 kotd_07839 kotd_07840 kotd_07841
+			kotd_07842 kotd_07843 kotd_07844 kotd_07845 kotd_07846 kotd_07847 kotd_07848 kotd_07849
+			kotd_07850 kotd_07851 kotd_07852 kotd_07853 kotd_07855 kotd_07858 kotd_08144 kotd_08147
+			kotd_08151 kotd_08156 kotd_08158 kotd_08159 kotd_08160 kotd_08161 kotd_08162 kotd_08163
+			kotd_08164 kotd_08165 kotd_08166 kotd_08167 kotd_08168 kotd_08169 kotd_08170 kotd_08171
+			kotd_08172 kotd_08173 kotd_08174 kotd_08175 kotd_08176 kotd_08177 kotd_08178 kotd_08179
+			kotd_08180 kotd_08181 kotd_08182
+		}
+		country_rank = rank_duchy
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_07842
+	}
+
+	PTV = { # Portavero
+		own_control_core = {
+			kotd_08737 kotd_08740 kotd_08743 kotd_09062 kotd_09063 kotd_09064 kotd_09065 kotd_09066
+			kotd_09067 kotd_09068 kotd_09069 kotd_09070 kotd_09071 kotd_09073 kotd_09074 kotd_09075
+			kotd_09076 kotd_09077 kotd_09078 kotd_09079 kotd_09080 kotd_09081 kotd_09082 kotd_09083
+			kotd_09084 kotd_09085 kotd_09086 kotd_09087 kotd_09088 kotd_09089 kotd_09090 kotd_09377
+			kotd_09378 kotd_09379 kotd_09380 kotd_09381 kotd_09382 kotd_09383 kotd_09384 kotd_09385
+			kotd_09386 kotd_09387 kotd_09388 kotd_09389 kotd_09390 kotd_09391 kotd_09392 kotd_09393
+			kotd_09394 kotd_09395 kotd_09629 kotd_09630 kotd_09631 kotd_09632 kotd_09633 kotd_09634
+			kotd_09635 kotd_09636 kotd_09637 kotd_09638 kotd_09639 kotd_09640 kotd_09641 kotd_09642
+			kotd_09643 kotd_09644 kotd_09645 kotd_09646 kotd_09647 kotd_09648 kotd_09649 kotd_09650
+			kotd_09651 kotd_09652 kotd_09653 kotd_09654 kotd_09786 kotd_09787 kotd_09788 kotd_09789
+			kotd_09790 kotd_09791 kotd_09792 kotd_09793 kotd_09794 kotd_09795 kotd_09796 kotd_09797
+			kotd_09798 kotd_09799 kotd_09800 kotd_09801 kotd_09802
+		}
+		country_rank = rank_duchy
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
 		}
 		capital = kotd_09081
+	}
+
+	INV = { # Invictoria
+		own_control_core = {
+			kotd_08747 kotd_08749 kotd_08752 kotd_08754 kotd_08755 kotd_08757 kotd_08758 kotd_08759
+			kotd_08760 kotd_08761 kotd_08762 kotd_09091 kotd_09092 kotd_09093 kotd_09094 kotd_09095
+			kotd_09096 kotd_09097 kotd_09098 kotd_09099 kotd_09100 kotd_09101 kotd_09102 kotd_09103
+			kotd_09104 kotd_09105 kotd_09106 kotd_09107 kotd_09108 kotd_09109 kotd_09110 kotd_09111
+			kotd_09112 kotd_09113 kotd_09114 kotd_09115 kotd_09116 kotd_09117 kotd_09396 kotd_09397
+			kotd_09398 kotd_09399 kotd_09400 kotd_09401 kotd_09402 kotd_09403 kotd_09404 kotd_09405
+			kotd_09406 kotd_09407 kotd_09408 kotd_09410
+		}
+		country_rank = rank_duchy
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_09101
+	}
+
+	SOL = { # Solentia
+		own_control_core = {
+			kotd_08463 kotd_08464 kotd_08465 kotd_08466 kotd_08467 kotd_08468 kotd_08469 kotd_08470
+			kotd_08471 kotd_08472 kotd_08473 kotd_08474 kotd_08475 kotd_08476 kotd_08477 kotd_08478
+			kotd_08763 kotd_08764 kotd_08765 kotd_08766 kotd_08767 kotd_08768 kotd_08769 kotd_08770
+			kotd_08771 kotd_08772 kotd_08773 kotd_08774 kotd_08775 kotd_08776 kotd_08777 kotd_08778
+			kotd_08779 kotd_08780 kotd_08781 kotd_08782 kotd_08783 kotd_08784 kotd_08785 kotd_08786
+			kotd_08787 kotd_08788 kotd_08789 kotd_08790 kotd_08791 kotd_08792 kotd_08793 kotd_08794
+			kotd_08795 kotd_08796 kotd_08797 kotd_08798 kotd_08799 kotd_08800 kotd_09118 kotd_09119
+			kotd_09120 kotd_09121 kotd_09122 kotd_09124 kotd_09125 kotd_09127 kotd_09128 kotd_09130
+			kotd_09131 kotd_09133 kotd_09134 kotd_09135 kotd_09137 kotd_09140 kotd_09421
+		}
+		country_rank = rank_duchy
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_08774
+	}
+
+	MRT = { # Martellium
+		own_control_core = {
+			kotd_09123 kotd_09126 kotd_09129 kotd_09132 kotd_09136 kotd_09138 kotd_09139 kotd_09141
+			kotd_09142 kotd_09143 kotd_09144 kotd_09145 kotd_09146 kotd_09147 kotd_09148 kotd_09149
+			kotd_09409 kotd_09411 kotd_09412 kotd_09413 kotd_09414 kotd_09415 kotd_09416 kotd_09417
+			kotd_09418 kotd_09419 kotd_09420 kotd_09422 kotd_09423 kotd_09424 kotd_09425 kotd_09426
+			kotd_09427 kotd_09428 kotd_09429 kotd_09430 kotd_09431 kotd_09432 kotd_09433 kotd_09434
+			kotd_09435 kotd_09436 kotd_09437 kotd_09438 kotd_09439 kotd_09440 kotd_09441 kotd_09442
+			kotd_09443 kotd_09444 kotd_09445 kotd_09446 kotd_09447 kotd_09448 kotd_09449 kotd_09450
+			kotd_09655 kotd_09656 kotd_09657 kotd_09658 kotd_09659 kotd_09660 kotd_09661 kotd_09662
+			kotd_09663 kotd_09664 kotd_09665 kotd_09666 kotd_09667 kotd_09668 kotd_09669 kotd_09670
+		}
+		country_rank = rank_duchy
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_09431
+	}
+
+	GLV = { # Glavarium
+		own_control_core = {
+			kotd_09780 kotd_09781 kotd_09782 kotd_09783 kotd_09898 kotd_09899 kotd_09900 kotd_09901
+			kotd_09902 kotd_09903 kotd_09904 kotd_09905 kotd_09906 kotd_09907 kotd_09908 kotd_09909
+			kotd_09910 kotd_09911 kotd_09912 kotd_09913 kotd_09914 kotd_09915 kotd_09916 kotd_09917
+			kotd_09918 kotd_09919 kotd_10020 kotd_10021 kotd_10022 kotd_10023 kotd_10024 kotd_10025
+			kotd_10026 kotd_10027 kotd_10028 kotd_10029 kotd_10030 kotd_10031 kotd_10032 kotd_10033
+			kotd_10034 kotd_10035 kotd_10036 kotd_10037 kotd_10038 kotd_10039 kotd_10040 kotd_10041
+			kotd_10042 kotd_10043 kotd_10044 kotd_10045 kotd_10046 kotd_10047 kotd_10048 kotd_10049
+			kotd_10050 kotd_10051 kotd_10052 kotd_10053 kotd_10054 kotd_10055 kotd_10056 kotd_10057
+			kotd_10058 kotd_10059 kotd_10060 kotd_10061 kotd_10062 kotd_10063 kotd_10207 kotd_10208
+			kotd_10209 kotd_10210 kotd_10211 kotd_10212 kotd_10213 kotd_10214 kotd_10215 kotd_10216
+			kotd_10217 kotd_10218 kotd_10219 kotd_10220 kotd_10221 kotd_10222 kotd_10223 kotd_10224
+			kotd_10225 kotd_10226 kotd_10227 kotd_10228 kotd_10229 kotd_10230 kotd_10231 kotd_10232
+			kotd_10233 kotd_10234 kotd_10235 kotd_10236 kotd_10237 kotd_10238 kotd_10239 kotd_10240
+			kotd_10241 kotd_10436 kotd_10437 kotd_10438
+		}
+		country_rank = rank_duchy
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_09902
+	}
+
+	ULT = { # Ultramaria
+		own_control_core = {
+			kotd_09205 kotd_09207 kotd_09208 kotd_09500 kotd_09501 kotd_09503 kotd_09505 kotd_09506
+			kotd_09507 kotd_09508 kotd_09509 kotd_09510 kotd_09511 kotd_09512 kotd_09739 kotd_09740
+			kotd_09741 kotd_09742 kotd_09743 kotd_09744 kotd_09745 kotd_09746 kotd_09747 kotd_09748
+			kotd_09749 kotd_09750 kotd_09751 kotd_09752 kotd_09753 kotd_09754 kotd_09872 kotd_09873
+			kotd_09874 kotd_09875 kotd_09876 kotd_09877 kotd_09878 kotd_09879 kotd_09880 kotd_09881
+			kotd_09882 kotd_09883 kotd_09884 kotd_09885 kotd_09996 kotd_09997 kotd_09998 kotd_09999
+			kotd_10000 kotd_10001 kotd_10002 kotd_10003 kotd_10004 kotd_10005 kotd_10006 kotd_10007
+			kotd_10008 kotd_10009 kotd_10010 kotd_10011 kotd_10012 kotd_10013 kotd_10014 kotd_10015
+			kotd_10159 kotd_10161 kotd_10162 kotd_10163 kotd_10164 kotd_10165 kotd_10166 kotd_10167
+			kotd_10168 kotd_10169 kotd_10170 kotd_10171 kotd_10172 kotd_10173 kotd_10174 kotd_10175
+			kotd_10176 kotd_10178 kotd_10179 kotd_10362 kotd_10363 kotd_10364 kotd_10365 kotd_10366
+			kotd_10367 kotd_10369 kotd_10554
+		}
+		country_rank = rank_duchy
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_09750
+	}
+
+	MAR = { # Marélesse
+		own_control_core = {
+			kotd_11124 kotd_11125 kotd_11331 kotd_11332 kotd_11333 kotd_11334 kotd_11335 kotd_11336
+			kotd_11337 kotd_11338 kotd_11339 kotd_11340 kotd_11341 kotd_11342 kotd_11485 kotd_11486
+			kotd_11487 kotd_11488 kotd_11489 kotd_11490 kotd_11491 kotd_11492 kotd_11493 kotd_11494
+			kotd_11624 kotd_11625 kotd_11626 kotd_11627 kotd_11628 kotd_11629 kotd_11630 kotd_11631
+			kotd_11632 kotd_11633 kotd_11634 kotd_11635 kotd_11636 kotd_11637 kotd_11638 kotd_11639
+			kotd_11640 kotd_11641 kotd_11642 kotd_11643 kotd_11645 kotd_11800 kotd_11802 kotd_11803
+			kotd_11804 kotd_11805 kotd_11806 kotd_11807 kotd_11808 kotd_11809 kotd_11810 kotd_11811
+			kotd_11812 kotd_11813 kotd_11814 kotd_11815 kotd_11816 kotd_11817 kotd_11818 kotd_11819
+			kotd_11820 kotd_11821 kotd_11823 kotd_12020 kotd_12023 kotd_12025 kotd_12026 kotd_12027
+			kotd_12028 kotd_12029 kotd_12030 kotd_12031 kotd_12032 kotd_12033 kotd_12034 kotd_12035
+			kotd_12036 kotd_12037 kotd_12253 kotd_12254 kotd_12255 kotd_12256 kotd_12257 kotd_12258
+			kotd_12259 kotd_12260 kotd_12474 kotd_12479
+		}
+		country_rank = rank_duchy
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_11812
+	}
+
+	TAU = { # Tauravelle
+		own_control_core = {
+			kotd_10199 kotd_10200 kotd_10201 kotd_10202 kotd_10203 kotd_10204 kotd_10205 kotd_10206
+			kotd_10410 kotd_10411 kotd_10412 kotd_10413 kotd_10414 kotd_10415 kotd_10416 kotd_10417
+			kotd_10418 kotd_10419 kotd_10420 kotd_10421 kotd_10422 kotd_10423 kotd_10424 kotd_10425
+			kotd_10426 kotd_10427 kotd_10428 kotd_10429 kotd_10430 kotd_10431 kotd_10432 kotd_10433
+			kotd_10434 kotd_10435 kotd_10631 kotd_10632 kotd_10633 kotd_10634 kotd_10635 kotd_10636
+			kotd_10637 kotd_10638 kotd_10639 kotd_10640 kotd_10641 kotd_10642 kotd_10643 kotd_10644
+			kotd_10645 kotd_10646 kotd_10647 kotd_10648 kotd_10649 kotd_10650 kotd_10651 kotd_10652
+			kotd_10653 kotd_10654 kotd_10655 kotd_10656 kotd_10657 kotd_10658 kotd_10659 kotd_10660
+			kotd_10661 kotd_10662 kotd_10663 kotd_10664 kotd_10665 kotd_10889 kotd_10890 kotd_10891
+			kotd_10892 kotd_10893 kotd_10894 kotd_10895 kotd_10896 kotd_10897 kotd_10898 kotd_10899
+			kotd_10900 kotd_10901 kotd_10902 kotd_10903 kotd_10904 kotd_10905 kotd_10906 kotd_11117
+			kotd_11118 kotd_11119 kotd_11120 kotd_11121 kotd_11122 kotd_11123
+		}
+		country_rank = rank_duchy
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_10419
+	}
+
+	SLV = { # Slav Lands
+		own_control_core = {
+			kotd_01379 kotd_01381 kotd_01383 kotd_01385 kotd_01387 kotd_01632 kotd_01633 kotd_01634
+			kotd_01635 kotd_01636 kotd_01637 kotd_01638 kotd_01639 kotd_01640 kotd_01641 kotd_01642
+			kotd_01643 kotd_01644 kotd_01645 kotd_01646 kotd_01647 kotd_01648 kotd_01649 kotd_01651
+			kotd_01652 kotd_01653 kotd_01654 kotd_01655 kotd_01656 kotd_01657 kotd_01658 kotd_01659
+			kotd_01660 kotd_01661 kotd_01662 kotd_01663 kotd_01664 kotd_01665 kotd_01666 kotd_01667
+			kotd_01668 kotd_01669 kotd_01670 kotd_01671 kotd_01672 kotd_01673 kotd_01677 kotd_01987
+			kotd_01988 kotd_01989 kotd_01990 kotd_01991 kotd_01992 kotd_01993 kotd_01994 kotd_01995
+			kotd_01996 kotd_01997 kotd_01998 kotd_01999 kotd_02000 kotd_02001 kotd_02002 kotd_02003
+			kotd_02004 kotd_02005 kotd_02006 kotd_02007 kotd_02008 kotd_02009 kotd_02010 kotd_02011
+			kotd_02012 kotd_02013 kotd_02014 kotd_02015 kotd_02016 kotd_02017 kotd_02018 kotd_02019
+			kotd_02020 kotd_02021 kotd_02022 kotd_02023 kotd_02024 kotd_02025 kotd_02026 kotd_02027
+			kotd_02028 kotd_02029 kotd_02030 kotd_02031 kotd_02032 kotd_02033 kotd_02034 kotd_02035
+			kotd_02036 kotd_02037 kotd_02038 kotd_02039 kotd_02040 kotd_02041 kotd_02042 kotd_02043
+			kotd_02044 kotd_02045 kotd_02046 kotd_02047 kotd_02048 kotd_02049 kotd_02051 kotd_02052
+			kotd_02055 kotd_02417 kotd_02418 kotd_02419 kotd_02420 kotd_02421 kotd_02422 kotd_02423
+			kotd_02424 kotd_02425 kotd_02426 kotd_02427 kotd_02428 kotd_02429 kotd_02430 kotd_02431
+			kotd_02432 kotd_02433 kotd_02434 kotd_02435 kotd_02436 kotd_02437 kotd_02438 kotd_02439
+			kotd_02440 kotd_02441 kotd_02442 kotd_02443 kotd_02444 kotd_02445 kotd_02446 kotd_02447
+			kotd_02448 kotd_02449 kotd_02450 kotd_02451 kotd_02452 kotd_02453 kotd_02454 kotd_02455
+			kotd_02456 kotd_02457 kotd_02458 kotd_02459 kotd_02460 kotd_02461 kotd_02462 kotd_02463
+			kotd_02464 kotd_02465 kotd_02466 kotd_02467 kotd_02468 kotd_02469 kotd_02470 kotd_02471
+			kotd_02472 kotd_02473 kotd_02474 kotd_02475 kotd_02476 kotd_02477 kotd_02478 kotd_02479
+			kotd_02480 kotd_02481 kotd_02482 kotd_02483 kotd_02484 kotd_02485 kotd_02486 kotd_02487
+			kotd_02488 kotd_02489 kotd_02490 kotd_02491 kotd_02492 kotd_02493 kotd_02494 kotd_02495
+			kotd_02496 kotd_02497 kotd_02498 kotd_02499 kotd_02500 kotd_02501 kotd_02502 kotd_02503
+			kotd_02504 kotd_02505 kotd_02506 kotd_02507 kotd_02508 kotd_02509 kotd_02510 kotd_02511
+			kotd_02513 kotd_02514 kotd_02516 kotd_02518 kotd_02519 kotd_02521 kotd_02523 kotd_02524
+			kotd_02526 kotd_02921 kotd_02925 kotd_02927 kotd_02928 kotd_02930 kotd_02931 kotd_02932
+			kotd_02933 kotd_02934 kotd_02935 kotd_02936 kotd_02937 kotd_02938 kotd_02939 kotd_02940
+			kotd_02941 kotd_02942 kotd_02943 kotd_02944 kotd_02945 kotd_02946 kotd_02947 kotd_02948
+			kotd_02949 kotd_02950 kotd_02951 kotd_02952 kotd_02953 kotd_02954 kotd_02955 kotd_02956
+			kotd_02957 kotd_02958 kotd_02959 kotd_02960 kotd_02961 kotd_02962 kotd_02963 kotd_02964
+			kotd_02965 kotd_02966 kotd_02967 kotd_02968 kotd_02969 kotd_02970 kotd_02971 kotd_02972
+			kotd_02973 kotd_02974 kotd_02975 kotd_02976 kotd_02977 kotd_02978 kotd_02979 kotd_02980
+			kotd_02981 kotd_02982 kotd_02983 kotd_02984 kotd_02985 kotd_02986 kotd_02987 kotd_02988
+			kotd_02989 kotd_02990 kotd_02991 kotd_02992 kotd_02993 kotd_02994 kotd_02995 kotd_02996
+			kotd_02997 kotd_02998 kotd_02999 kotd_03000 kotd_03001 kotd_03002 kotd_03003 kotd_03004
+			kotd_03005 kotd_03006 kotd_03007 kotd_03008 kotd_03009 kotd_03010 kotd_03011 kotd_03012
+			kotd_03013 kotd_03014 kotd_03015 kotd_03016 kotd_03017 kotd_03018 kotd_03019 kotd_03020
+			kotd_03021 kotd_03022 kotd_03023 kotd_03024 kotd_03025 kotd_03026 kotd_03027 kotd_03028
+			kotd_03029 kotd_03030 kotd_03031 kotd_03032 kotd_03033 kotd_03034 kotd_03036 kotd_03037
+			kotd_03039 kotd_03040 kotd_03044 kotd_03429 kotd_03431 kotd_03432 kotd_03433 kotd_03434
+			kotd_03435 kotd_03436 kotd_03437 kotd_03438 kotd_03439 kotd_03440 kotd_03441 kotd_03442
+			kotd_03443 kotd_03444 kotd_03445 kotd_03446 kotd_03447 kotd_03448 kotd_03449 kotd_03450
+			kotd_03451 kotd_03452 kotd_03453 kotd_03454 kotd_03455 kotd_03456 kotd_03457 kotd_03458
+			kotd_03459 kotd_03460 kotd_03461 kotd_03462 kotd_03463 kotd_03464 kotd_03465 kotd_03466
+			kotd_03467 kotd_03468 kotd_03469 kotd_03470 kotd_03471 kotd_03472 kotd_03473 kotd_03474
+			kotd_03475 kotd_03476 kotd_03477 kotd_03478 kotd_03479 kotd_03480 kotd_03481 kotd_03482
+			kotd_03483 kotd_03484 kotd_03485 kotd_03486 kotd_03487 kotd_03488 kotd_03489 kotd_03490
+			kotd_03491 kotd_03492 kotd_03493 kotd_03494 kotd_03495 kotd_03496 kotd_03497 kotd_03498
+			kotd_03499 kotd_03500 kotd_03501 kotd_03502 kotd_03503 kotd_03504 kotd_03505 kotd_03506
+			kotd_03507 kotd_03508 kotd_03509 kotd_03510 kotd_03511 kotd_03512 kotd_03513 kotd_03514
+			kotd_03515 kotd_03516 kotd_03517 kotd_03518 kotd_03519 kotd_03520 kotd_03521 kotd_03522
+			kotd_03523 kotd_03524 kotd_03525 kotd_03526 kotd_03527 kotd_03528 kotd_03529 kotd_03530
+			kotd_03531 kotd_03532 kotd_03533 kotd_03534 kotd_03535 kotd_03536 kotd_03537 kotd_03540
+			kotd_03812 kotd_03816 kotd_03817 kotd_03819 kotd_03820 kotd_03821 kotd_03822 kotd_03823
+			kotd_03824 kotd_03825 kotd_03826 kotd_03827 kotd_03828 kotd_03829 kotd_03830 kotd_03831
+			kotd_03832 kotd_03833 kotd_03834 kotd_03835 kotd_03836 kotd_03837 kotd_03838 kotd_03839
+			kotd_03840 kotd_03841 kotd_03842 kotd_03843 kotd_03844 kotd_03845 kotd_03846 kotd_03847
+			kotd_03848 kotd_03849 kotd_03850 kotd_03851 kotd_03852 kotd_03853 kotd_03854 kotd_03855
+			kotd_03856 kotd_03857 kotd_03858 kotd_03859 kotd_03860 kotd_03861 kotd_03862 kotd_03863
+			kotd_03864 kotd_03865 kotd_03866 kotd_03867 kotd_03868 kotd_03869 kotd_03870 kotd_03871
+			kotd_03872 kotd_03873 kotd_03874 kotd_03875 kotd_03876 kotd_03877 kotd_03878 kotd_03879
+			kotd_03880 kotd_03881 kotd_03882 kotd_03883 kotd_03884 kotd_03885 kotd_03886 kotd_03887
+			kotd_03888 kotd_03889 kotd_03890 kotd_03891 kotd_03892 kotd_03893 kotd_03894 kotd_03895
+			kotd_03896 kotd_03897 kotd_03898 kotd_03899 kotd_03900 kotd_03901 kotd_03902 kotd_03903
+			kotd_03904 kotd_03905 kotd_03906 kotd_03907 kotd_03908 kotd_03909 kotd_03910 kotd_03911
+			kotd_03912 kotd_03913 kotd_03914 kotd_03915 kotd_03916 kotd_03917 kotd_03918 kotd_03919
+			kotd_03920 kotd_03921 kotd_03922 kotd_03923 kotd_03924 kotd_03925 kotd_03926 kotd_03927
+			kotd_03928 kotd_03929 kotd_03930 kotd_03931 kotd_03932 kotd_03933 kotd_03934 kotd_03935
+			kotd_03936 kotd_03937 kotd_03938 kotd_03939 kotd_03940 kotd_03941 kotd_03942 kotd_03943
+			kotd_03944 kotd_03945 kotd_03947 kotd_03948 kotd_03949 kotd_04199 kotd_04200 kotd_04201
+			kotd_04202 kotd_04203 kotd_04204 kotd_04205 kotd_04206 kotd_04207 kotd_04208 kotd_04209
+			kotd_04210 kotd_04211 kotd_04212 kotd_04213 kotd_04214 kotd_04215 kotd_04216 kotd_04217
+			kotd_04218 kotd_04219 kotd_04220 kotd_04221 kotd_04222 kotd_04223 kotd_04224 kotd_04225
+			kotd_04226 kotd_04227 kotd_04228 kotd_04229 kotd_04230 kotd_04231 kotd_04232 kotd_04233
+			kotd_04234 kotd_04235 kotd_04236 kotd_04237 kotd_04238 kotd_04239 kotd_04240 kotd_04241
+			kotd_04242 kotd_04243 kotd_04244 kotd_04245 kotd_04246 kotd_04247 kotd_04248 kotd_04249
+			kotd_04250 kotd_04251 kotd_04252 kotd_04253 kotd_04254 kotd_04255 kotd_04256 kotd_04257
+			kotd_04258 kotd_04259 kotd_04260 kotd_04261 kotd_04262 kotd_04263 kotd_04264 kotd_04265
+			kotd_04266 kotd_04267 kotd_04268 kotd_04269 kotd_04270 kotd_04271 kotd_04272 kotd_04273
+			kotd_04274 kotd_04275 kotd_04276 kotd_04277 kotd_04278 kotd_04279 kotd_04280 kotd_04281
+			kotd_04282 kotd_04283 kotd_04284 kotd_04285 kotd_04286 kotd_04287 kotd_04288 kotd_04289
+			kotd_04290 kotd_04291 kotd_04292 kotd_04293 kotd_04294 kotd_04295 kotd_04296 kotd_04297
+			kotd_04298 kotd_04299 kotd_04300 kotd_04301 kotd_04302 kotd_04303 kotd_04304 kotd_04305
+			kotd_04306 kotd_04307 kotd_04308 kotd_04310 kotd_04311 kotd_04312 kotd_04314 kotd_04315
+			kotd_04317 kotd_04319 kotd_04321 kotd_04323 kotd_04324 kotd_04326 kotd_04327 kotd_04328
+			kotd_04329 kotd_04331 kotd_04332 kotd_04333 kotd_04334 kotd_04335 kotd_04336 kotd_04337
+			kotd_04338 kotd_04339 kotd_04341 kotd_04342 kotd_04344 kotd_04613 kotd_04615 kotd_04616
+			kotd_04617 kotd_04618 kotd_04619 kotd_04620 kotd_04621 kotd_04622 kotd_04623 kotd_04624
+			kotd_04625 kotd_04626 kotd_04627 kotd_04628 kotd_04629 kotd_04630 kotd_04631 kotd_04632
+			kotd_04633 kotd_04634 kotd_04635 kotd_04636 kotd_04637 kotd_04638 kotd_04639 kotd_04640
+			kotd_04641 kotd_04642 kotd_04643 kotd_04644 kotd_04645 kotd_04646 kotd_04647 kotd_04648
+			kotd_04649 kotd_04650 kotd_04651 kotd_04652 kotd_04653 kotd_04654 kotd_04655 kotd_04656
+			kotd_04657 kotd_04658 kotd_04659 kotd_04660 kotd_04661 kotd_04662 kotd_04663 kotd_04664
+			kotd_04665 kotd_04666 kotd_04667 kotd_04668 kotd_04669 kotd_04670 kotd_04671 kotd_04672
+			kotd_04673 kotd_04674 kotd_04675 kotd_04676 kotd_04677 kotd_04678 kotd_04679 kotd_04680
+			kotd_04681 kotd_04682 kotd_04683 kotd_04684 kotd_04685 kotd_04686 kotd_04687 kotd_04688
+			kotd_04689 kotd_04690 kotd_04691 kotd_04692 kotd_04693 kotd_04694 kotd_04695 kotd_04696
+			kotd_04697 kotd_04698 kotd_04699 kotd_04700 kotd_04701 kotd_04702 kotd_04703 kotd_04704
+			kotd_04705 kotd_04706 kotd_04707 kotd_04708 kotd_04709 kotd_04710 kotd_04711 kotd_04712
+			kotd_04713 kotd_04714 kotd_04715 kotd_04716 kotd_04717 kotd_04718 kotd_04719 kotd_04720
+			kotd_04721 kotd_04722 kotd_04723 kotd_04724 kotd_04725 kotd_04726 kotd_04727 kotd_04728
+			kotd_04729 kotd_04731 kotd_04732 kotd_04734 kotd_04736 kotd_05021 kotd_05024 kotd_05026
+			kotd_05027 kotd_05028 kotd_05030 kotd_05031 kotd_05032 kotd_05033 kotd_05034 kotd_05035
+			kotd_05036 kotd_05037 kotd_05038 kotd_05039 kotd_05040 kotd_05041 kotd_05042 kotd_05043
+			kotd_05044 kotd_05045 kotd_05046 kotd_05047 kotd_05048 kotd_05049 kotd_05050 kotd_05051
+			kotd_05052 kotd_05053 kotd_05054 kotd_05055 kotd_05056 kotd_05057 kotd_05058 kotd_05059
+			kotd_05060 kotd_05061 kotd_05062 kotd_05063 kotd_05064 kotd_05065 kotd_05066 kotd_05067
+			kotd_05068 kotd_05069 kotd_05070 kotd_05071 kotd_05072 kotd_05073 kotd_05074 kotd_05075
+			kotd_05076 kotd_05077 kotd_05078 kotd_05079 kotd_05080 kotd_05081 kotd_05082 kotd_05083
+			kotd_05084 kotd_05085 kotd_05086 kotd_05087 kotd_05088 kotd_05089 kotd_05090 kotd_05091
+			kotd_05092 kotd_05093 kotd_05094 kotd_05095 kotd_05096 kotd_05097 kotd_05098 kotd_05099
+			kotd_05100 kotd_05101 kotd_05102 kotd_05103 kotd_05104 kotd_05105 kotd_05106 kotd_05107
+			kotd_05108 kotd_05109 kotd_05110 kotd_05111 kotd_05112 kotd_05113 kotd_05114 kotd_05115
+			kotd_05116 kotd_05117 kotd_05118 kotd_05119 kotd_05120 kotd_05121 kotd_05122 kotd_05123
+			kotd_05124 kotd_05125 kotd_05126 kotd_05127 kotd_05128 kotd_05129 kotd_05130 kotd_05131
+			kotd_05134 kotd_05136 kotd_05138 kotd_05140 kotd_05444 kotd_05447 kotd_05448 kotd_05449
+			kotd_05450 kotd_05451 kotd_05452 kotd_05453 kotd_05454 kotd_05455 kotd_05456 kotd_05457
+			kotd_05458 kotd_05459 kotd_05460 kotd_05461 kotd_05462 kotd_05463 kotd_05464 kotd_05465
+			kotd_05466 kotd_05467 kotd_05468 kotd_05469 kotd_05470 kotd_05471 kotd_05472 kotd_05473
+			kotd_05474 kotd_05475 kotd_05476 kotd_05477 kotd_05478 kotd_05479 kotd_05480 kotd_05481
+			kotd_05482 kotd_05483 kotd_05484 kotd_05485 kotd_05486 kotd_05487 kotd_05488 kotd_05489
+			kotd_05490 kotd_05491 kotd_05492 kotd_05493 kotd_05494 kotd_05495 kotd_05496 kotd_05497
+			kotd_05498 kotd_05499 kotd_05500 kotd_05501 kotd_05502 kotd_05503 kotd_05504 kotd_05505
+			kotd_05506 kotd_05507 kotd_05508 kotd_05509 kotd_05510 kotd_05511 kotd_05512 kotd_05513
+			kotd_05514 kotd_05515 kotd_05516 kotd_05517 kotd_05518 kotd_05519 kotd_05520 kotd_05521
+			kotd_05522 kotd_05523 kotd_05524 kotd_05525 kotd_05526 kotd_05527 kotd_05528 kotd_05529
+			kotd_05530 kotd_05531 kotd_05532 kotd_05533 kotd_05534 kotd_05535 kotd_05536 kotd_05537
+			kotd_05538 kotd_05539 kotd_05540 kotd_05541 kotd_05542 kotd_05543 kotd_05544 kotd_05545
+			kotd_05546 kotd_05547 kotd_05548 kotd_05549 kotd_05550 kotd_05551 kotd_05552 kotd_05553
+			kotd_05818 kotd_05820 kotd_05821 kotd_05822 kotd_05823 kotd_05824 kotd_05825 kotd_05826
+			kotd_05827 kotd_05828 kotd_05829 kotd_05830 kotd_05831 kotd_05832 kotd_05833 kotd_05834
+			kotd_05835 kotd_05836 kotd_05837 kotd_05838 kotd_05839 kotd_05840 kotd_05841 kotd_05842
+			kotd_05843 kotd_05844 kotd_05845 kotd_05846 kotd_05847 kotd_05848 kotd_05849 kotd_05850
+			kotd_05851 kotd_05852 kotd_05853 kotd_05854 kotd_05855 kotd_05856 kotd_05857 kotd_05858
+			kotd_05859 kotd_05860 kotd_05861 kotd_05862 kotd_05863 kotd_05864 kotd_05865 kotd_05866
+			kotd_05867 kotd_05868 kotd_05869 kotd_05870 kotd_05871 kotd_05872 kotd_05873 kotd_05874
+			kotd_05875 kotd_05876 kotd_05877 kotd_05878 kotd_05879 kotd_05880 kotd_05881 kotd_05882
+			kotd_05883 kotd_05884 kotd_05885 kotd_05886 kotd_05887 kotd_05888 kotd_05889 kotd_05890
+			kotd_05891 kotd_05892 kotd_05893 kotd_05894 kotd_05895 kotd_05896 kotd_05897 kotd_05898
+			kotd_05899 kotd_05900 kotd_05901 kotd_05902 kotd_05903 kotd_05904 kotd_05905 kotd_05906
+			kotd_05907 kotd_05908 kotd_05909 kotd_05910 kotd_05911 kotd_05912 kotd_05913 kotd_05914
+			kotd_05915 kotd_05916 kotd_05917 kotd_05918 kotd_05919 kotd_05920 kotd_05921 kotd_05922
+			kotd_05923 kotd_05924 kotd_05925 kotd_05926 kotd_05927 kotd_05928 kotd_05929 kotd_05930
+			kotd_05931 kotd_05932 kotd_05933 kotd_05934 kotd_05935 kotd_05936 kotd_05937 kotd_06311
+			kotd_06312 kotd_06313 kotd_06314 kotd_06315 kotd_06316 kotd_06317 kotd_06318 kotd_06319
+			kotd_06320 kotd_06321 kotd_06322 kotd_06323 kotd_06324 kotd_06325 kotd_06326 kotd_06327
+			kotd_06328 kotd_06329 kotd_06330 kotd_06331 kotd_06332 kotd_06333 kotd_06334 kotd_06335
+			kotd_06336 kotd_06337 kotd_06338 kotd_06339 kotd_06340 kotd_06341 kotd_06342 kotd_06343
+			kotd_06344 kotd_06345 kotd_06346 kotd_06347 kotd_06348 kotd_06349 kotd_06350 kotd_06351
+			kotd_06352 kotd_06353 kotd_06354 kotd_06355 kotd_06356 kotd_06357 kotd_06358 kotd_06359
+			kotd_06360 kotd_06361 kotd_06362 kotd_06363 kotd_06364 kotd_06365 kotd_06366 kotd_06367
+			kotd_06368 kotd_06369 kotd_06370 kotd_06371 kotd_06372 kotd_06373 kotd_06374 kotd_06375
+			kotd_06376 kotd_06377 kotd_06378 kotd_06379 kotd_06380 kotd_06381 kotd_06382 kotd_06383
+			kotd_06384 kotd_06385 kotd_06386 kotd_06387 kotd_06388 kotd_06389 kotd_06390 kotd_06391
+			kotd_06392 kotd_06393 kotd_06394 kotd_06395 kotd_06396 kotd_06397 kotd_06398 kotd_06399
+			kotd_06400 kotd_06401 kotd_06402 kotd_06403 kotd_06404 kotd_06405 kotd_06406 kotd_06407
+			kotd_06408 kotd_06409 kotd_06410 kotd_06411 kotd_06412 kotd_06413 kotd_06414 kotd_06415
+			kotd_06416 kotd_06417 kotd_06418 kotd_06419 kotd_06420 kotd_06421 kotd_06422 kotd_06423
+			kotd_06424 kotd_06425 kotd_06426 kotd_06427 kotd_06428 kotd_06429 kotd_06430 kotd_06431
+			kotd_06432 kotd_06433 kotd_06435 kotd_06436 kotd_06438 kotd_06439 kotd_06441 kotd_06442
+			kotd_06444 kotd_06445 kotd_06446 kotd_06447 kotd_06450 kotd_06761 kotd_06765 kotd_06767
+			kotd_06768 kotd_06769 kotd_06770 kotd_06771 kotd_06772 kotd_06773 kotd_06774 kotd_06775
+			kotd_06776 kotd_06777 kotd_06778 kotd_06779 kotd_06780 kotd_06781 kotd_06782 kotd_06783
+			kotd_06784 kotd_06785 kotd_06786 kotd_06787 kotd_06788 kotd_06789 kotd_06790 kotd_06791
+			kotd_06792 kotd_06793 kotd_06794 kotd_06795 kotd_06796 kotd_06797 kotd_06798 kotd_06799
+			kotd_06800 kotd_06801 kotd_06802 kotd_06803 kotd_06804 kotd_06805 kotd_06806 kotd_06807
+			kotd_06808 kotd_06809 kotd_06810 kotd_06811 kotd_06812 kotd_06813 kotd_06814 kotd_06815
+			kotd_06816 kotd_06817 kotd_06818 kotd_06819 kotd_06820 kotd_06821 kotd_06822 kotd_06823
+			kotd_06824 kotd_06825 kotd_06826 kotd_06827 kotd_06828 kotd_06829 kotd_06830 kotd_06831
+			kotd_06832 kotd_06833 kotd_06834 kotd_06835 kotd_06836 kotd_06837 kotd_06838 kotd_06839
+			kotd_06840 kotd_06841 kotd_06842 kotd_06843 kotd_06844 kotd_06845 kotd_06846 kotd_06847
+			kotd_06848 kotd_06849 kotd_06850 kotd_06851 kotd_06852 kotd_06853 kotd_06854 kotd_06855
+			kotd_06856 kotd_06857 kotd_06858 kotd_06859 kotd_06860 kotd_06861 kotd_06862 kotd_06863
+			kotd_06864 kotd_06865 kotd_06866 kotd_06867 kotd_06868 kotd_06869 kotd_06870 kotd_06871
+			kotd_06872 kotd_06873 kotd_06874 kotd_06875 kotd_06876 kotd_06877 kotd_06878 kotd_06879
+			kotd_06880 kotd_06881 kotd_06882 kotd_06883 kotd_06884 kotd_06885 kotd_06886 kotd_06887
+			kotd_06888 kotd_06889 kotd_06890 kotd_06891 kotd_06892 kotd_06893 kotd_06894 kotd_06896
+			kotd_06897 kotd_06899 kotd_06900 kotd_06901 kotd_06902 kotd_06903 kotd_06904 kotd_06905
+			kotd_06906 kotd_06907 kotd_06908 kotd_06909 kotd_06910 kotd_06911 kotd_06912 kotd_06913
+			kotd_06914 kotd_06915 kotd_06916 kotd_06917 kotd_07171 kotd_07174 kotd_07176 kotd_07177
+			kotd_07178 kotd_07179 kotd_07181 kotd_07182 kotd_07183 kotd_07184 kotd_07185 kotd_07186
+			kotd_07187 kotd_07188 kotd_07189 kotd_07190 kotd_07191 kotd_07192 kotd_07193 kotd_07194
+			kotd_07195 kotd_07196 kotd_07197 kotd_07198 kotd_07199 kotd_07200 kotd_07201 kotd_07202
+			kotd_07203 kotd_07204 kotd_07205 kotd_07206 kotd_07207 kotd_07208 kotd_07209 kotd_07210
+			kotd_07211 kotd_07212 kotd_07213 kotd_07214 kotd_07215 kotd_07216 kotd_07217 kotd_07218
+			kotd_07219 kotd_07220 kotd_07221 kotd_07222 kotd_07223 kotd_07224 kotd_07225 kotd_07226
+			kotd_07227 kotd_07228 kotd_07229 kotd_07230 kotd_07231 kotd_07232 kotd_07233 kotd_07234
+			kotd_07235 kotd_07236 kotd_07237 kotd_07238 kotd_07239 kotd_07240 kotd_07241 kotd_07242
+			kotd_07243 kotd_07244 kotd_07245 kotd_07246 kotd_07247 kotd_07248 kotd_07249 kotd_07250
+			kotd_07251 kotd_07252 kotd_07253 kotd_07254 kotd_07255 kotd_07256 kotd_07257 kotd_07258
+			kotd_07259 kotd_07260 kotd_07261 kotd_07262 kotd_07263 kotd_07264 kotd_07265 kotd_07266
+			kotd_07268 kotd_07269 kotd_07270 kotd_07271 kotd_07272 kotd_07275 kotd_07278 kotd_07279
+			kotd_07522 kotd_07524 kotd_07525 kotd_07526 kotd_07527 kotd_07528 kotd_07529 kotd_07530
+			kotd_07531 kotd_07532 kotd_07533 kotd_07534 kotd_07535 kotd_07536 kotd_07537 kotd_07538
+			kotd_07539 kotd_07540 kotd_07541 kotd_07542 kotd_07543 kotd_07544 kotd_07545 kotd_07546
+			kotd_07547 kotd_07548 kotd_07549 kotd_07550 kotd_07551 kotd_07552 kotd_07553 kotd_07554
+			kotd_07555 kotd_07556 kotd_07557 kotd_07558 kotd_07559 kotd_07560 kotd_07561 kotd_07562
+			kotd_07563 kotd_07564 kotd_07565 kotd_07566 kotd_07567 kotd_07568 kotd_07569 kotd_07570
+			kotd_07571 kotd_07572 kotd_07573 kotd_07574 kotd_07575 kotd_07576 kotd_07577 kotd_07578
+			kotd_07579 kotd_07580 kotd_07581 kotd_07582 kotd_07583 kotd_07584 kotd_07585 kotd_07586
+			kotd_07587 kotd_07588 kotd_07589 kotd_07590 kotd_07591 kotd_07592 kotd_07593 kotd_07594
+			kotd_07595 kotd_07596 kotd_07597 kotd_07598 kotd_07599 kotd_07600 kotd_07601 kotd_07602
+			kotd_07604 kotd_07606 kotd_07854 kotd_07856 kotd_07857 kotd_07859 kotd_07860 kotd_07861
+			kotd_07862 kotd_07863 kotd_07864 kotd_07865 kotd_07866 kotd_07867 kotd_07868 kotd_07869
+			kotd_07870 kotd_07871 kotd_07872 kotd_07873 kotd_07874 kotd_07875 kotd_07876 kotd_07877
+			kotd_07878 kotd_07879 kotd_07880 kotd_07881 kotd_07882 kotd_07883 kotd_07884 kotd_07885
+			kotd_07886 kotd_07887 kotd_07888 kotd_07889 kotd_07890 kotd_07891 kotd_07892 kotd_07893
+			kotd_07894 kotd_07895 kotd_07896 kotd_07897 kotd_07898 kotd_07899 kotd_07900 kotd_07901
+			kotd_07902 kotd_07903 kotd_07904 kotd_07905 kotd_07906 kotd_07907 kotd_07908 kotd_07909
+			kotd_07910 kotd_07911 kotd_07912 kotd_07913 kotd_07914 kotd_07915 kotd_07916 kotd_07917
+			kotd_07918 kotd_07919 kotd_07920 kotd_07921 kotd_07923 kotd_08183 kotd_08184 kotd_08185
+			kotd_08186 kotd_08187 kotd_08188 kotd_08189 kotd_08190 kotd_08191 kotd_08192 kotd_08193
+			kotd_08194 kotd_08195 kotd_08196 kotd_08197 kotd_08198 kotd_08199 kotd_08200
+		}
+		country_rank = rank_kingdom
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_07578
+	}
+
+	POL = { # Polish Kingdom
+		own_control_core = {
+			kotd_01595 kotd_01596 kotd_01598 kotd_01599 kotd_01600 kotd_01602 kotd_01603 kotd_01604
+			kotd_01605 kotd_01606 kotd_01607 kotd_01608 kotd_01610 kotd_01611 kotd_01613 kotd_01614
+			kotd_01615 kotd_01616 kotd_01618 kotd_01619 kotd_01621 kotd_01622 kotd_01624 kotd_01626
+			kotd_01628 kotd_01629 kotd_01924 kotd_01925 kotd_01927 kotd_01928 kotd_01929 kotd_01930
+			kotd_01931 kotd_01932 kotd_01933 kotd_01934 kotd_01935 kotd_01936 kotd_01937 kotd_01938
+			kotd_01939 kotd_01940 kotd_01941 kotd_01942 kotd_01943 kotd_01944 kotd_01945 kotd_01946
+			kotd_01947 kotd_01948 kotd_01949 kotd_01950 kotd_01951 kotd_01952 kotd_01953 kotd_01954
+			kotd_01955 kotd_01956 kotd_01957 kotd_01958 kotd_01959 kotd_01960 kotd_01961 kotd_01962
+			kotd_01963 kotd_01964 kotd_01965 kotd_01966 kotd_01967 kotd_01968 kotd_01969 kotd_01970
+			kotd_01971 kotd_01972 kotd_01973 kotd_01974 kotd_01975 kotd_01976 kotd_01977 kotd_01978
+			kotd_01979 kotd_01980 kotd_01981 kotd_01982 kotd_01983 kotd_01984 kotd_01985 kotd_01986
+			kotd_02363 kotd_02364 kotd_02365 kotd_02366 kotd_02367 kotd_02368 kotd_02369 kotd_02370
+			kotd_02371 kotd_02372 kotd_02373 kotd_02374 kotd_02375 kotd_02376 kotd_02377 kotd_02378
+			kotd_02379 kotd_02380 kotd_02381 kotd_02382 kotd_02383 kotd_02384 kotd_02385 kotd_02386
+			kotd_02387 kotd_02388 kotd_02389 kotd_02390 kotd_02391 kotd_02392 kotd_02393 kotd_02394
+			kotd_02395 kotd_02396 kotd_02397 kotd_02398 kotd_02399 kotd_02400 kotd_02401 kotd_02402
+			kotd_02403 kotd_02404 kotd_02405 kotd_02406 kotd_02407 kotd_02408 kotd_02409 kotd_02410
+			kotd_02411 kotd_02412 kotd_02413 kotd_02414 kotd_02415 kotd_02416 kotd_02876 kotd_02878
+			kotd_02879 kotd_02880 kotd_02881 kotd_02882 kotd_02883 kotd_02884 kotd_02885 kotd_02886
+			kotd_02887 kotd_02888 kotd_02889 kotd_02890 kotd_02891 kotd_02892 kotd_02893 kotd_02894
+			kotd_02895 kotd_02896 kotd_02897 kotd_02898 kotd_02899 kotd_02900 kotd_02901 kotd_02902
+			kotd_02903 kotd_02904 kotd_02905 kotd_02906 kotd_02907 kotd_02908 kotd_02909 kotd_02910
+			kotd_02911 kotd_02912 kotd_02913 kotd_02914 kotd_02915 kotd_02916 kotd_02917 kotd_02918
+			kotd_02919 kotd_02920 kotd_02922 kotd_02923 kotd_02924 kotd_02926 kotd_02929 kotd_03389
+			kotd_03390 kotd_03391 kotd_03392 kotd_03393 kotd_03394 kotd_03395 kotd_03396 kotd_03397
+			kotd_03398 kotd_03399 kotd_03400 kotd_03401 kotd_03402 kotd_03403 kotd_03404 kotd_03405
+			kotd_03406 kotd_03407 kotd_03408 kotd_03409 kotd_03410 kotd_03411 kotd_03412 kotd_03413
+			kotd_03414 kotd_03415 kotd_03416 kotd_03417 kotd_03418 kotd_03419 kotd_03420 kotd_03421
+			kotd_03422 kotd_03423 kotd_03424 kotd_03425 kotd_03426 kotd_03427 kotd_03428 kotd_03430
+			kotd_03790 kotd_03793 kotd_03795 kotd_03797 kotd_03798 kotd_03799 kotd_03800 kotd_03801
+			kotd_03802 kotd_03803 kotd_03804 kotd_03805 kotd_03806 kotd_03807 kotd_03808 kotd_03809
+			kotd_03810 kotd_03811 kotd_03813 kotd_03814 kotd_03815 kotd_03818 kotd_04198
+		}
+		country_rank = rank_kingdom
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_02385
+	}
+
+	ZAF = { # Mehravan
+		own_control_core = {
+			kotd_08479 kotd_08480 kotd_08481 kotd_08482 kotd_08483 kotd_08484 kotd_08485 kotd_08486
+			kotd_08487 kotd_08488 kotd_08489 kotd_08490 kotd_08491 kotd_08492 kotd_08493 kotd_08494
+			kotd_08495 kotd_08496 kotd_08497 kotd_08498 kotd_08499 kotd_08500 kotd_08502 kotd_08505
+			kotd_08801 kotd_08802 kotd_08803 kotd_08804 kotd_08805 kotd_08806 kotd_08807 kotd_08808
+			kotd_08809 kotd_08810 kotd_08811 kotd_08812 kotd_08813 kotd_08814 kotd_08815 kotd_08816
+			kotd_08817 kotd_08818 kotd_08819 kotd_08820 kotd_08821 kotd_08822 kotd_08823 kotd_08824
+			kotd_08825 kotd_08826 kotd_08827 kotd_08828 kotd_08829 kotd_08830 kotd_08831 kotd_08832
+			kotd_08833 kotd_08834 kotd_08836 kotd_09150 kotd_09151 kotd_09152 kotd_09153 kotd_09154
+			kotd_09155 kotd_09156 kotd_09157 kotd_09158 kotd_09159 kotd_09160 kotd_09161 kotd_09162
+			kotd_09163 kotd_09164 kotd_09165 kotd_09166 kotd_09167 kotd_09168 kotd_09169 kotd_09170
+			kotd_09171 kotd_09172 kotd_09173 kotd_09174 kotd_09175 kotd_09451 kotd_09452 kotd_09453
+			kotd_09454 kotd_09455 kotd_09456 kotd_09457 kotd_09458 kotd_09459 kotd_09460 kotd_09461
+			kotd_09462 kotd_09463 kotd_09464 kotd_09465 kotd_09466 kotd_09467 kotd_09468 kotd_09469
+			kotd_09470 kotd_09471 kotd_09472 kotd_09671 kotd_09672 kotd_09673 kotd_09674 kotd_09675
+			kotd_09676 kotd_09677 kotd_09678 kotd_09679 kotd_09680 kotd_09681 kotd_09682 kotd_09683
+			kotd_09684 kotd_09685 kotd_09686 kotd_09687 kotd_09688 kotd_09689 kotd_09690 kotd_09691
+			kotd_09692 kotd_09693 kotd_09694 kotd_09695 kotd_09696 kotd_09697 kotd_09698 kotd_09699
+			kotd_09700 kotd_09701 kotd_09702 kotd_09703 kotd_09704 kotd_09705 kotd_09706 kotd_09707
+			kotd_09708 kotd_09709 kotd_09710 kotd_09711 kotd_09712 kotd_09713 kotd_09714 kotd_09715
+			kotd_09716 kotd_09717 kotd_09718 kotd_09719 kotd_09803 kotd_09804 kotd_09805 kotd_09806
+			kotd_09807 kotd_09808 kotd_09809 kotd_09810 kotd_09811 kotd_09812 kotd_09813 kotd_09814
+			kotd_09815 kotd_09816 kotd_09817 kotd_09818 kotd_09819 kotd_09820 kotd_09821 kotd_09822
+			kotd_09823 kotd_09824 kotd_09825 kotd_09826 kotd_09827 kotd_09828 kotd_09829 kotd_09830
+			kotd_09831 kotd_09832 kotd_09833 kotd_09834 kotd_09835 kotd_09836 kotd_09837 kotd_09838
+			kotd_09839 kotd_09840 kotd_09841 kotd_09842 kotd_09843 kotd_09844 kotd_09845 kotd_09846
+			kotd_09847 kotd_09848 kotd_09849 kotd_09920 kotd_09921 kotd_09922 kotd_09923 kotd_09924
+			kotd_09925 kotd_09926 kotd_09927 kotd_09928 kotd_09929 kotd_09930 kotd_09931 kotd_09932
+			kotd_09933 kotd_09934 kotd_09935 kotd_09936 kotd_09937 kotd_09938 kotd_09939 kotd_09940
+			kotd_09941 kotd_09942 kotd_09943 kotd_09944 kotd_09945 kotd_09946 kotd_09947 kotd_09948
+			kotd_09949 kotd_09950 kotd_09951 kotd_09952 kotd_09953 kotd_09954 kotd_09955 kotd_09956
+			kotd_09957 kotd_09958 kotd_09959 kotd_09960 kotd_09961 kotd_09962 kotd_09963 kotd_09964
+			kotd_09965 kotd_09966 kotd_09967 kotd_09968 kotd_09969 kotd_09970 kotd_09971 kotd_09972
+			kotd_09973 kotd_09974 kotd_09975 kotd_09976 kotd_10064 kotd_10065 kotd_10066 kotd_10067
+			kotd_10068 kotd_10069 kotd_10070 kotd_10071 kotd_10072 kotd_10073 kotd_10074 kotd_10075
+			kotd_10076 kotd_10077 kotd_10078 kotd_10079 kotd_10080 kotd_10081 kotd_10082 kotd_10083
+			kotd_10084 kotd_10085 kotd_10086 kotd_10087 kotd_10088 kotd_10089 kotd_10090 kotd_10091
+			kotd_10092 kotd_10093 kotd_10094 kotd_10095 kotd_10096 kotd_10097 kotd_10098 kotd_10099
+			kotd_10100 kotd_10101 kotd_10102 kotd_10103 kotd_10104 kotd_10105 kotd_10106 kotd_10107
+			kotd_10108 kotd_10109 kotd_10110 kotd_10111 kotd_10112 kotd_10113 kotd_10114 kotd_10115
+			kotd_10116 kotd_10117 kotd_10118 kotd_10119 kotd_10120 kotd_10121 kotd_10122 kotd_10123
+			kotd_10124 kotd_10125 kotd_10126 kotd_10127 kotd_10128 kotd_10129 kotd_10130 kotd_10131
+			kotd_10132 kotd_10133 kotd_10134 kotd_10135 kotd_10136 kotd_10242 kotd_10243 kotd_10244
+			kotd_10245 kotd_10246 kotd_10247 kotd_10248 kotd_10249 kotd_10250 kotd_10251 kotd_10252
+			kotd_10253 kotd_10254 kotd_10255 kotd_10256 kotd_10257 kotd_10258 kotd_10259 kotd_10260
+			kotd_10261 kotd_10262 kotd_10263 kotd_10264 kotd_10265 kotd_10266 kotd_10267 kotd_10268
+			kotd_10269 kotd_10270 kotd_10271 kotd_10272 kotd_10273 kotd_10274 kotd_10275 kotd_10276
+			kotd_10277 kotd_10278 kotd_10279 kotd_10280 kotd_10281 kotd_10282 kotd_10283 kotd_10284
+			kotd_10285 kotd_10286 kotd_10287 kotd_10288 kotd_10289 kotd_10290 kotd_10291 kotd_10292
+			kotd_10293 kotd_10294 kotd_10295 kotd_10296 kotd_10297 kotd_10298 kotd_10299 kotd_10300
+			kotd_10301 kotd_10302 kotd_10303 kotd_10304 kotd_10305 kotd_10306 kotd_10307 kotd_10308
+			kotd_10309 kotd_10310 kotd_10311 kotd_10312 kotd_10313 kotd_10314 kotd_10315 kotd_10316
+			kotd_10317 kotd_10318 kotd_10319 kotd_10320 kotd_10321 kotd_10322 kotd_10323 kotd_10324
+			kotd_10325 kotd_10326 kotd_10327 kotd_10328 kotd_10329 kotd_10330 kotd_10331 kotd_10332
+			kotd_10333 kotd_10334 kotd_10335 kotd_10439 kotd_10440 kotd_10441 kotd_10442 kotd_10443
+			kotd_10444 kotd_10445 kotd_10446 kotd_10447 kotd_10448 kotd_10449 kotd_10450 kotd_10451
+			kotd_10452 kotd_10453 kotd_10454 kotd_10455 kotd_10456 kotd_10457 kotd_10458 kotd_10459
+			kotd_10460 kotd_10461 kotd_10462 kotd_10463 kotd_10464 kotd_10465 kotd_10466 kotd_10467
+			kotd_10468 kotd_10469 kotd_10470 kotd_10471 kotd_10472 kotd_10473 kotd_10474 kotd_10475
+			kotd_10476 kotd_10477 kotd_10478 kotd_10479 kotd_10480 kotd_10481 kotd_10482 kotd_10483
+			kotd_10484 kotd_10485 kotd_10486 kotd_10487 kotd_10488 kotd_10489 kotd_10490 kotd_10491
+			kotd_10492 kotd_10493 kotd_10494 kotd_10495 kotd_10496 kotd_10497 kotd_10498 kotd_10499
+			kotd_10500 kotd_10501 kotd_10502 kotd_10503 kotd_10504 kotd_10505 kotd_10506 kotd_10507
+			kotd_10508 kotd_10509 kotd_10510 kotd_10511 kotd_10512 kotd_10513 kotd_10514 kotd_10515
+			kotd_10516 kotd_10517 kotd_10518 kotd_10519 kotd_10520 kotd_10521 kotd_10522 kotd_10666
+			kotd_10667 kotd_10668 kotd_10669 kotd_10670 kotd_10671 kotd_10672 kotd_10673 kotd_10674
+			kotd_10675 kotd_10676 kotd_10677 kotd_10678 kotd_10679 kotd_10680 kotd_10681 kotd_10682
+			kotd_10683 kotd_10684 kotd_10685 kotd_10686 kotd_10687 kotd_10688 kotd_10689 kotd_10690
+			kotd_10691 kotd_10692 kotd_10693 kotd_10694 kotd_10695 kotd_10696 kotd_10697 kotd_10698
+			kotd_10699 kotd_10700 kotd_10701 kotd_10702 kotd_10703 kotd_10704 kotd_10705 kotd_10706
+			kotd_10707 kotd_10708 kotd_10709 kotd_10710 kotd_10711 kotd_10712 kotd_10713 kotd_10714
+			kotd_10715 kotd_10716 kotd_10717 kotd_10718 kotd_10719 kotd_10720 kotd_10721 kotd_10722
+			kotd_10723 kotd_10724 kotd_10725 kotd_10726 kotd_10727 kotd_10728 kotd_10729 kotd_10730
+			kotd_10731 kotd_10732 kotd_10733 kotd_10734 kotd_10735 kotd_10736 kotd_10737 kotd_10738
+			kotd_10739 kotd_10740 kotd_10741 kotd_10742 kotd_10743 kotd_10744 kotd_10745 kotd_10907
+			kotd_10908 kotd_10909 kotd_10910 kotd_10911 kotd_10912 kotd_10913 kotd_10914 kotd_10915
+			kotd_10916 kotd_10917 kotd_10918 kotd_10919 kotd_10920 kotd_10921 kotd_10922 kotd_10923
+			kotd_10924 kotd_10925 kotd_10926 kotd_10927 kotd_10928 kotd_10929 kotd_10930 kotd_10931
+			kotd_10932 kotd_10933 kotd_10934 kotd_10935 kotd_10936 kotd_10937 kotd_10938 kotd_10939
+			kotd_10940 kotd_10941 kotd_10942 kotd_10943 kotd_10944 kotd_10945 kotd_10946 kotd_10947
+			kotd_10948 kotd_10949 kotd_10950 kotd_10951 kotd_10952 kotd_10953 kotd_10954 kotd_10955
+			kotd_10956 kotd_10957 kotd_10958 kotd_10959 kotd_10960 kotd_10961 kotd_10962 kotd_10963
+			kotd_10964 kotd_10965 kotd_10966 kotd_10967 kotd_10968 kotd_10969 kotd_10970 kotd_10971
+			kotd_10972 kotd_10973 kotd_10974 kotd_10975 kotd_10976 kotd_11126 kotd_11127 kotd_11128
+			kotd_11129 kotd_11130 kotd_11131 kotd_11132 kotd_11133 kotd_11134 kotd_11135 kotd_11136
+			kotd_11137 kotd_11138 kotd_11139 kotd_11140 kotd_11141 kotd_11142 kotd_11143 kotd_11144
+			kotd_11145 kotd_11146 kotd_11147 kotd_11148 kotd_11149 kotd_11150 kotd_11151 kotd_11152
+			kotd_11153 kotd_11154 kotd_11155 kotd_11156 kotd_11157 kotd_11158 kotd_11159 kotd_11160
+			kotd_11161 kotd_11162 kotd_11163 kotd_11164 kotd_11165 kotd_11166 kotd_11167 kotd_11168
+			kotd_11169 kotd_11170 kotd_11171 kotd_11172 kotd_11173 kotd_11174 kotd_11175 kotd_11176
+			kotd_11177 kotd_11178 kotd_11179 kotd_11180 kotd_11181 kotd_11182 kotd_11183 kotd_11184
+			kotd_11185 kotd_11186 kotd_11187 kotd_11188 kotd_11189 kotd_11343 kotd_11344 kotd_11345
+			kotd_11346 kotd_11347 kotd_11348 kotd_11349 kotd_11350 kotd_11351 kotd_11352 kotd_11353
+			kotd_11354 kotd_11355 kotd_11356 kotd_11357 kotd_11358 kotd_11359 kotd_11360 kotd_11361
+			kotd_11362 kotd_11363 kotd_11364 kotd_11365 kotd_11366 kotd_11367 kotd_11368 kotd_11369
+			kotd_11370 kotd_11371 kotd_11372 kotd_11373 kotd_11374 kotd_11375 kotd_11376 kotd_11377
+			kotd_11378 kotd_11495 kotd_11496 kotd_11497 kotd_11498 kotd_11499 kotd_11500 kotd_11501
+			kotd_11502 kotd_11503 kotd_11504 kotd_11505 kotd_11506 kotd_11507 kotd_11508 kotd_11509
+			kotd_11510 kotd_11511 kotd_11512 kotd_11514 kotd_11515 kotd_11517 kotd_11519 kotd_11520
+			kotd_11522 kotd_11644 kotd_11646 kotd_11647 kotd_11648 kotd_11649 kotd_11650 kotd_11651
+			kotd_11653 kotd_11654
+		}
+		country_rank = rank_kingdom
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_10492
+	}
+
+	DAR = { # Outlands
+		own_control_core = {
+			kotd_06895 kotd_06898 kotd_07267 kotd_07273 kotd_07274 kotd_07276 kotd_07277 kotd_07280
+			kotd_07281 kotd_07282 kotd_07283 kotd_07284 kotd_07285 kotd_07286 kotd_07287 kotd_07288
+			kotd_07289 kotd_07290 kotd_07291 kotd_07292 kotd_07293 kotd_07294 kotd_07295 kotd_07296
+			kotd_07297 kotd_07298 kotd_07299 kotd_07603 kotd_07605 kotd_07607 kotd_07608 kotd_07609
+			kotd_07610 kotd_07611 kotd_07612 kotd_07613 kotd_07614 kotd_07615 kotd_07616 kotd_07617
+			kotd_07618 kotd_07619 kotd_07620 kotd_07621 kotd_07622 kotd_07623 kotd_07624 kotd_07625
+			kotd_07626 kotd_07627 kotd_07628 kotd_07629 kotd_07630 kotd_07631 kotd_07632 kotd_07633
+			kotd_07922 kotd_07924 kotd_07925 kotd_07926 kotd_07927 kotd_07928 kotd_07929 kotd_07930
+			kotd_07931 kotd_07932 kotd_07933 kotd_07934 kotd_07935 kotd_07936 kotd_07937 kotd_07938
+			kotd_07939 kotd_07940 kotd_07941 kotd_07942 kotd_07943 kotd_07944 kotd_07945 kotd_07946
+			kotd_07947 kotd_07948 kotd_07949 kotd_07950 kotd_07951 kotd_07952 kotd_07954 kotd_08201
+			kotd_08202 kotd_08203 kotd_08204 kotd_08205 kotd_08206 kotd_08207 kotd_08208 kotd_08209
+			kotd_08210 kotd_08211 kotd_08212 kotd_08213 kotd_08214 kotd_08215 kotd_08216 kotd_08217
+			kotd_08218 kotd_08219 kotd_08220 kotd_08221 kotd_08222 kotd_08223 kotd_08224 kotd_08225
+			kotd_08226 kotd_08227 kotd_08228 kotd_08229 kotd_08230 kotd_08231 kotd_08232 kotd_08233
+			kotd_08234 kotd_08235 kotd_08236 kotd_08237 kotd_08238 kotd_08239 kotd_08240 kotd_08241
+			kotd_08242 kotd_08243 kotd_08244 kotd_08245 kotd_08246 kotd_08501 kotd_08503 kotd_08504
+			kotd_08506 kotd_08507 kotd_08508 kotd_08509 kotd_08510 kotd_08511 kotd_08512 kotd_08513
+			kotd_08514 kotd_08515 kotd_08516 kotd_08517 kotd_08518 kotd_08519 kotd_08520 kotd_08521
+			kotd_08522 kotd_08523 kotd_08524 kotd_08525 kotd_08526 kotd_08527 kotd_08528 kotd_08529
+			kotd_08530 kotd_08531 kotd_08532 kotd_08533 kotd_08534 kotd_08535 kotd_08536 kotd_08537
+			kotd_08538 kotd_08539 kotd_08540 kotd_08541 kotd_08835 kotd_08837 kotd_08838 kotd_08839
+			kotd_08840 kotd_08841 kotd_08842 kotd_08843 kotd_08844 kotd_08845 kotd_08846 kotd_08847
+			kotd_08848 kotd_08849 kotd_08850 kotd_08851 kotd_08852 kotd_08853 kotd_08854 kotd_08855
+			kotd_08856 kotd_08857 kotd_08858 kotd_08859 kotd_08860 kotd_08861 kotd_08862 kotd_08863
+			kotd_08864 kotd_08865 kotd_08866 kotd_08867 kotd_08868 kotd_08869 kotd_08870 kotd_08871
+			kotd_08872 kotd_08873 kotd_09176 kotd_09177 kotd_09178 kotd_09179 kotd_09180 kotd_09181
+			kotd_09182 kotd_09183 kotd_09184 kotd_09185 kotd_09186 kotd_09187 kotd_09188 kotd_09189
+			kotd_09190 kotd_09191 kotd_09192 kotd_09193 kotd_09194 kotd_09195 kotd_09196 kotd_09197
+			kotd_09198 kotd_09199 kotd_09200 kotd_09201 kotd_09202 kotd_09203 kotd_09204 kotd_09206
+			kotd_09473 kotd_09474 kotd_09475 kotd_09476 kotd_09477 kotd_09478 kotd_09479 kotd_09480
+			kotd_09481 kotd_09482 kotd_09483 kotd_09484 kotd_09485 kotd_09486 kotd_09487 kotd_09488
+			kotd_09489 kotd_09490 kotd_09491 kotd_09492 kotd_09493 kotd_09494 kotd_09495 kotd_09496
+			kotd_09497 kotd_09498 kotd_09499 kotd_09502 kotd_09504 kotd_09720 kotd_09721 kotd_09722
+			kotd_09724 kotd_09725 kotd_09726 kotd_09728 kotd_09730 kotd_09736 kotd_09738
+		}
+		country_rank = rank_kingdom
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_07943
+	}
+
+	OLY = { # Olystria
+		own_control_core = {
+			kotd_01075 kotd_01076 kotd_01077 kotd_01261 kotd_01262 kotd_01263 kotd_01264 kotd_01265
+			kotd_01499 kotd_01500 kotd_01501 kotd_01502 kotd_01503 kotd_01504 kotd_01505 kotd_01506
+			kotd_01507 kotd_01824 kotd_01825 kotd_01826 kotd_01827 kotd_01828 kotd_01829 kotd_01830
+			kotd_01831 kotd_01832 kotd_01833 kotd_01834 kotd_01835 kotd_01836 kotd_01837 kotd_01838
+			kotd_01839 kotd_01840 kotd_01841 kotd_01842 kotd_01843 kotd_01844 kotd_01845 kotd_01846
+			kotd_01847 kotd_01848 kotd_01849 kotd_01850 kotd_02215 kotd_02216 kotd_02217 kotd_02218
+			kotd_02219 kotd_02220 kotd_02221 kotd_02222 kotd_02223 kotd_02224 kotd_02225 kotd_02226
+			kotd_02227 kotd_02228 kotd_02229 kotd_02230 kotd_02231 kotd_02232 kotd_02233 kotd_02234
+			kotd_02235 kotd_02236 kotd_02237 kotd_02238 kotd_02239 kotd_02240 kotd_02241 kotd_02242
+			kotd_02243 kotd_02244 kotd_02245 kotd_02246 kotd_02247 kotd_02248 kotd_02249 kotd_02250
+			kotd_02251 kotd_02252 kotd_02253 kotd_02254 kotd_02255 kotd_02256 kotd_02257 kotd_02258
+			kotd_02259 kotd_02260 kotd_02261 kotd_02262 kotd_02263 kotd_02710 kotd_02711 kotd_02712
+			kotd_02713 kotd_02714 kotd_02715 kotd_02716 kotd_02717 kotd_02718 kotd_02719 kotd_02720
+			kotd_02721 kotd_02722 kotd_02723 kotd_02724 kotd_02725 kotd_02726 kotd_02727 kotd_02728
+			kotd_02729 kotd_02730 kotd_02731 kotd_02732 kotd_02733 kotd_02734 kotd_02735 kotd_02736
+			kotd_02737 kotd_02738 kotd_02739 kotd_02740 kotd_02741 kotd_02742 kotd_02743 kotd_02744
+			kotd_02745 kotd_02746 kotd_02747 kotd_02748 kotd_02749 kotd_02750 kotd_02751 kotd_02752
+			kotd_02753 kotd_02754 kotd_02755 kotd_02756 kotd_02757 kotd_02758 kotd_02759 kotd_03186
+			kotd_03187 kotd_03188 kotd_03189 kotd_03190 kotd_03191 kotd_03192 kotd_03193 kotd_03194
+			kotd_03195 kotd_03196 kotd_03197 kotd_03198 kotd_03199 kotd_03200 kotd_03201 kotd_03202
+			kotd_03203 kotd_03204 kotd_03205 kotd_03206 kotd_03207 kotd_03208 kotd_03209 kotd_03210
+			kotd_03211 kotd_03212 kotd_03213 kotd_03214 kotd_03215 kotd_03216 kotd_03217 kotd_03218
+			kotd_03219 kotd_03220 kotd_03221 kotd_03222 kotd_03223 kotd_03224 kotd_03225 kotd_03226
+			kotd_03227 kotd_03228 kotd_03229 kotd_03230 kotd_03231 kotd_03232 kotd_03233 kotd_03234
+			kotd_03235 kotd_03236 kotd_03237 kotd_03238 kotd_03239 kotd_03240 kotd_03241 kotd_03242
+			kotd_03243 kotd_03244 kotd_03245 kotd_03246 kotd_03247 kotd_03248 kotd_03249 kotd_03250
+			kotd_03609 kotd_03610 kotd_03611 kotd_03612 kotd_03613 kotd_03614 kotd_03615 kotd_03616
+			kotd_03617 kotd_03618 kotd_03619 kotd_03620 kotd_03621 kotd_03622 kotd_03623 kotd_03624
+			kotd_03625 kotd_03626 kotd_03627 kotd_03628 kotd_03629 kotd_03630 kotd_03631 kotd_03632
+			kotd_03633 kotd_03634 kotd_03635 kotd_03636 kotd_03637 kotd_03638 kotd_03639 kotd_03640
+			kotd_03641 kotd_03642 kotd_03643 kotd_03644 kotd_03645 kotd_03646 kotd_03647 kotd_03648
+			kotd_03649 kotd_03650 kotd_03651 kotd_03652 kotd_03653 kotd_03654 kotd_03655 kotd_03656
+			kotd_03657 kotd_03658 kotd_03659 kotd_03660 kotd_03661 kotd_03662 kotd_03663 kotd_03664
+			kotd_03665 kotd_03666 kotd_03668 kotd_03672 kotd_04021 kotd_04022 kotd_04023 kotd_04024
+			kotd_04025 kotd_04026 kotd_04027 kotd_04028 kotd_04029 kotd_04030 kotd_04031 kotd_04032
+			kotd_04033 kotd_04034 kotd_04035 kotd_04036 kotd_04037 kotd_04038 kotd_04039 kotd_04040
+			kotd_04041 kotd_04042 kotd_04043 kotd_04044 kotd_04045 kotd_04046 kotd_04047 kotd_04048
+			kotd_04049 kotd_04050 kotd_04051 kotd_04052 kotd_04053 kotd_04054 kotd_04055 kotd_04056
+			kotd_04057 kotd_04058 kotd_04059 kotd_04060 kotd_04061 kotd_04062 kotd_04063 kotd_04064
+			kotd_04065 kotd_04066 kotd_04067 kotd_04068 kotd_04069 kotd_04070 kotd_04427 kotd_04428
+			kotd_04429 kotd_04432 kotd_04435 kotd_04438 kotd_04443 kotd_04452 kotd_04453 kotd_04455
+			kotd_04457 kotd_04458 kotd_04461 kotd_04464 kotd_04466 kotd_04467 kotd_04469 kotd_04471
+			kotd_04473 kotd_04474 kotd_04476 kotd_04477
+		}
+		country_rank = rank_kingdom
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_03641
+	}
+
+	FOR = { # Forest People
+		own_control_core = {
+			kotd_05311 kotd_05331 kotd_05344 kotd_05705 kotd_05706 kotd_05707 kotd_05708 kotd_05709
+			kotd_05710 kotd_05711 kotd_05712 kotd_05713 kotd_05714 kotd_05715 kotd_05716 kotd_05717
+			kotd_05718 kotd_05719 kotd_05720 kotd_05721 kotd_05722 kotd_05723 kotd_05724 kotd_05725
+			kotd_05726 kotd_05727 kotd_05728 kotd_05729 kotd_05730 kotd_05731 kotd_05732 kotd_05733
+			kotd_05734 kotd_05735 kotd_05736 kotd_05737 kotd_05738 kotd_05739 kotd_05740 kotd_05741
+			kotd_05742 kotd_05743 kotd_05744 kotd_05745 kotd_05746 kotd_05747 kotd_05748 kotd_05749
+			kotd_05750 kotd_05751 kotd_05752 kotd_05753 kotd_05754 kotd_05755 kotd_05757 kotd_05759
+			kotd_05760 kotd_05763 kotd_05766 kotd_05787 kotd_06190 kotd_06191 kotd_06192 kotd_06193
+			kotd_06194 kotd_06195 kotd_06196 kotd_06197 kotd_06198 kotd_06199 kotd_06200 kotd_06201
+			kotd_06202 kotd_06203 kotd_06204 kotd_06205 kotd_06206 kotd_06207 kotd_06208 kotd_06209
+			kotd_06210 kotd_06211 kotd_06212 kotd_06213 kotd_06214 kotd_06215 kotd_06216 kotd_06217
+			kotd_06218 kotd_06219 kotd_06220 kotd_06221 kotd_06222 kotd_06223 kotd_06224 kotd_06225
+			kotd_06226 kotd_06227 kotd_06228 kotd_06229 kotd_06230 kotd_06231 kotd_06232 kotd_06233
+			kotd_06234 kotd_06235 kotd_06236 kotd_06237 kotd_06238 kotd_06239 kotd_06240 kotd_06241
+			kotd_06242 kotd_06243 kotd_06244 kotd_06245 kotd_06246 kotd_06247 kotd_06248 kotd_06249
+			kotd_06250 kotd_06251 kotd_06252 kotd_06253 kotd_06254 kotd_06255 kotd_06257 kotd_06258
+			kotd_06259 kotd_06260 kotd_06261 kotd_06262 kotd_06263 kotd_06264 kotd_06265 kotd_06266
+			kotd_06267 kotd_06268 kotd_06269 kotd_06270 kotd_06271 kotd_06272 kotd_06273 kotd_06274
+			kotd_06275 kotd_06276 kotd_06277 kotd_06278 kotd_06279 kotd_06280 kotd_06281 kotd_06282
+			kotd_06283 kotd_06284 kotd_06285 kotd_06286 kotd_06287 kotd_06288 kotd_06289 kotd_06290
+			kotd_06291 kotd_06292 kotd_06293 kotd_06294 kotd_06295 kotd_06296 kotd_06297 kotd_06298
+			kotd_06299 kotd_06300 kotd_06301 kotd_06302 kotd_06303 kotd_06304 kotd_06305 kotd_06306
+			kotd_06307 kotd_06309 kotd_06649 kotd_06650 kotd_06651 kotd_06652 kotd_06653 kotd_06654
+			kotd_06655 kotd_06656 kotd_06657 kotd_06658 kotd_06659 kotd_06660 kotd_06661 kotd_06662
+			kotd_06663 kotd_06664 kotd_06665 kotd_06666 kotd_06667 kotd_06668 kotd_06669 kotd_06670
+			kotd_06671 kotd_06672 kotd_06673 kotd_06674 kotd_06675 kotd_06676 kotd_06677 kotd_06678
+			kotd_06679 kotd_06680 kotd_06681 kotd_06682 kotd_06683 kotd_06684 kotd_06685 kotd_06686
+			kotd_06687 kotd_06688 kotd_06689 kotd_06690 kotd_06691 kotd_06692 kotd_06693 kotd_06694
+			kotd_06695 kotd_06696 kotd_06697 kotd_06698 kotd_06699 kotd_06700 kotd_06701 kotd_06702
+			kotd_06703 kotd_06704 kotd_06705 kotd_06706 kotd_06707 kotd_06708 kotd_06709 kotd_06710
+			kotd_06711 kotd_06712 kotd_06713 kotd_06714 kotd_06715 kotd_06716 kotd_06717 kotd_06718
+			kotd_06719 kotd_06720 kotd_06721 kotd_06722 kotd_06723 kotd_06724 kotd_06725 kotd_06726
+			kotd_06727 kotd_06728 kotd_06729 kotd_06730 kotd_06731 kotd_06732 kotd_06733 kotd_06734
+			kotd_06735 kotd_06736 kotd_06737 kotd_06738 kotd_06739 kotd_06740 kotd_06741 kotd_06742
+			kotd_06743 kotd_06744 kotd_06745 kotd_06746 kotd_06747 kotd_06748 kotd_06749 kotd_06750
+			kotd_06751 kotd_06752 kotd_06753 kotd_06754 kotd_06755 kotd_06756 kotd_06757 kotd_06758
+			kotd_06759 kotd_06760 kotd_06762 kotd_06763 kotd_06764 kotd_06766 kotd_07038 kotd_07041
+			kotd_07051 kotd_07056 kotd_07057 kotd_07058 kotd_07059 kotd_07060 kotd_07061 kotd_07062
+			kotd_07063 kotd_07064 kotd_07065 kotd_07066 kotd_07067 kotd_07068 kotd_07069 kotd_07070
+			kotd_07071 kotd_07072 kotd_07073 kotd_07074 kotd_07075 kotd_07076 kotd_07077 kotd_07078
+			kotd_07079 kotd_07080 kotd_07081 kotd_07082 kotd_07083 kotd_07084 kotd_07085 kotd_07086
+			kotd_07087 kotd_07088 kotd_07089 kotd_07090 kotd_07091 kotd_07092 kotd_07093 kotd_07094
+			kotd_07095 kotd_07096 kotd_07097 kotd_07098 kotd_07099 kotd_07100 kotd_07101 kotd_07102
+			kotd_07103 kotd_07104 kotd_07105 kotd_07106 kotd_07107 kotd_07108 kotd_07109 kotd_07110
+			kotd_07111 kotd_07112 kotd_07113 kotd_07114 kotd_07115 kotd_07116 kotd_07117 kotd_07118
+			kotd_07119 kotd_07120 kotd_07121 kotd_07122 kotd_07123 kotd_07124 kotd_07125 kotd_07126
+			kotd_07127 kotd_07128 kotd_07129 kotd_07130 kotd_07131 kotd_07132 kotd_07133 kotd_07134
+			kotd_07135 kotd_07136 kotd_07137 kotd_07138 kotd_07139 kotd_07140 kotd_07141 kotd_07142
+			kotd_07143 kotd_07144 kotd_07145 kotd_07146 kotd_07147 kotd_07148 kotd_07149 kotd_07150
+			kotd_07151 kotd_07152 kotd_07153 kotd_07154 kotd_07155 kotd_07156 kotd_07157 kotd_07158
+			kotd_07160 kotd_07161 kotd_07163 kotd_07164 kotd_07386 kotd_07388 kotd_07389 kotd_07391
+			kotd_07392 kotd_07393 kotd_07394 kotd_07395 kotd_07396 kotd_07397 kotd_07398 kotd_07399
+			kotd_07400 kotd_07401 kotd_07402 kotd_07403 kotd_07404 kotd_07405 kotd_07406 kotd_07407
+			kotd_07408 kotd_07409 kotd_07410 kotd_07411 kotd_07412 kotd_07413 kotd_07414 kotd_07415
+			kotd_07416 kotd_07417 kotd_07418 kotd_07419 kotd_07420 kotd_07421 kotd_07422 kotd_07423
+			kotd_07424 kotd_07425 kotd_07426 kotd_07427 kotd_07428 kotd_07429 kotd_07430 kotd_07431
+			kotd_07432 kotd_07433 kotd_07434 kotd_07435 kotd_07436 kotd_07437 kotd_07438 kotd_07439
+			kotd_07440 kotd_07441 kotd_07442 kotd_07443 kotd_07444 kotd_07445 kotd_07446 kotd_07447
+			kotd_07448 kotd_07449 kotd_07450 kotd_07451 kotd_07452 kotd_07453 kotd_07454 kotd_07455
+			kotd_07456 kotd_07457 kotd_07458 kotd_07459 kotd_07460 kotd_07461 kotd_07462 kotd_07463
+			kotd_07464 kotd_07465 kotd_07466 kotd_07467 kotd_07468 kotd_07469 kotd_07470 kotd_07471
+			kotd_07472 kotd_07473 kotd_07474 kotd_07475 kotd_07476 kotd_07477 kotd_07478 kotd_07479
+			kotd_07480 kotd_07481 kotd_07482 kotd_07483 kotd_07484 kotd_07485 kotd_07486 kotd_07487
+			kotd_07488 kotd_07489 kotd_07490 kotd_07491 kotd_07492 kotd_07493 kotd_07494 kotd_07726
+			kotd_07727 kotd_07729 kotd_07730 kotd_07731 kotd_07732 kotd_07733 kotd_07734 kotd_07735
+			kotd_07736 kotd_07737 kotd_07738 kotd_07739 kotd_07740 kotd_07741 kotd_07742 kotd_07743
+			kotd_07744 kotd_07745 kotd_07746 kotd_07747 kotd_07748 kotd_07749 kotd_07750 kotd_07751
+			kotd_07752 kotd_07753 kotd_07754 kotd_07755 kotd_07756 kotd_07757 kotd_07758 kotd_07759
+			kotd_07760 kotd_07761 kotd_07762 kotd_07763 kotd_07764 kotd_07765 kotd_07766 kotd_07767
+			kotd_07768 kotd_07769 kotd_07770 kotd_07771 kotd_07772 kotd_07773 kotd_07774 kotd_07775
+			kotd_07776 kotd_07777 kotd_07778 kotd_07779 kotd_07780 kotd_07781 kotd_07782 kotd_07783
+			kotd_07784 kotd_07785 kotd_07786 kotd_07787 kotd_07788 kotd_07789 kotd_07790 kotd_07791
+			kotd_07792 kotd_07793 kotd_07794 kotd_07795 kotd_07796 kotd_07797 kotd_07798 kotd_07799
+			kotd_07800 kotd_07801 kotd_07802 kotd_07803 kotd_07804 kotd_07805 kotd_07806 kotd_07807
+			kotd_07808 kotd_07809 kotd_07810 kotd_07811 kotd_07812 kotd_07813 kotd_08050 kotd_08052
+			kotd_08054 kotd_08055 kotd_08057 kotd_08058 kotd_08060 kotd_08061 kotd_08063 kotd_08064
+			kotd_08065 kotd_08066 kotd_08067 kotd_08068 kotd_08069 kotd_08070 kotd_08071 kotd_08072
+			kotd_08073 kotd_08074 kotd_08075 kotd_08076 kotd_08077 kotd_08078 kotd_08079 kotd_08080
+			kotd_08081 kotd_08082 kotd_08083 kotd_08084 kotd_08085 kotd_08086 kotd_08087 kotd_08088
+			kotd_08089 kotd_08090 kotd_08091 kotd_08092 kotd_08093 kotd_08094 kotd_08095 kotd_08096
+			kotd_08097 kotd_08098 kotd_08099 kotd_08100 kotd_08101 kotd_08102 kotd_08103 kotd_08104
+			kotd_08105 kotd_08106 kotd_08107 kotd_08108 kotd_08109 kotd_08110 kotd_08111 kotd_08112
+			kotd_08113 kotd_08114 kotd_08115 kotd_08116 kotd_08117 kotd_08118 kotd_08119 kotd_08120
+			kotd_08121 kotd_08122 kotd_08123 kotd_08364 kotd_08365 kotd_08366 kotd_08367 kotd_08368
+			kotd_08369 kotd_08370 kotd_08371 kotd_08372 kotd_08373 kotd_08374 kotd_08375 kotd_08376
+			kotd_08377 kotd_08378 kotd_08379 kotd_08380 kotd_08381 kotd_08382 kotd_08383 kotd_08384
+			kotd_08385 kotd_08386 kotd_08387 kotd_08388 kotd_08389 kotd_08390 kotd_08391 kotd_08392
+			kotd_08393 kotd_08394 kotd_08395 kotd_08396 kotd_08397 kotd_08398 kotd_08399 kotd_08400
+			kotd_08401 kotd_08402 kotd_08403 kotd_08406 kotd_08407 kotd_08408 kotd_08410 kotd_08644
+			kotd_08645 kotd_08646 kotd_08647 kotd_08648 kotd_08649 kotd_08650 kotd_08651 kotd_08652
+			kotd_08653 kotd_08654 kotd_08655 kotd_08656 kotd_08657 kotd_08658 kotd_08659 kotd_08660
+			kotd_08661 kotd_08662 kotd_08663 kotd_08664 kotd_08665 kotd_08666 kotd_08667 kotd_08668
+			kotd_08669 kotd_08670 kotd_08671 kotd_08672 kotd_08673 kotd_08674 kotd_08676 kotd_08677
+			kotd_08680 kotd_08985 kotd_08986 kotd_08987 kotd_08988 kotd_08989 kotd_08990 kotd_08991
+			kotd_08992 kotd_08993 kotd_08994 kotd_08995 kotd_08996 kotd_08997 kotd_08998 kotd_08999
+			kotd_09000 kotd_09001 kotd_09002 kotd_09003 kotd_09004 kotd_09005 kotd_09006 kotd_09007
+			kotd_09008 kotd_09011 kotd_09298 kotd_09299 kotd_09301 kotd_09302 kotd_09303 kotd_09304
+			kotd_09305 kotd_09306 kotd_09308 kotd_09309 kotd_09311 kotd_09312 kotd_09313 kotd_09314
+			kotd_09315 kotd_09316
+		}
+		country_rank = rank_kingdom
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_05744
+	}
+
+	BLK = { # Dark Fortress
+		own_control_core = {
+			kotd_01697 kotd_01699 kotd_01700 kotd_01702 kotd_01703 kotd_01705 kotd_01706 kotd_01708
+			kotd_01709 kotd_01710 kotd_01711 kotd_01713 kotd_01714 kotd_01715 kotd_01716 kotd_01717
+			kotd_01718 kotd_01719 kotd_01720 kotd_01721 kotd_01722 kotd_01724 kotd_02066 kotd_02067
+			kotd_02068 kotd_02069 kotd_02070 kotd_02071 kotd_02072 kotd_02073 kotd_02074 kotd_02075
+			kotd_02076 kotd_02077 kotd_02078 kotd_02079 kotd_02080 kotd_02081 kotd_02082 kotd_02083
+			kotd_02084 kotd_02085 kotd_02086 kotd_02087 kotd_02088 kotd_02089 kotd_02090 kotd_02091
+			kotd_02092 kotd_02093 kotd_02094 kotd_02095 kotd_02096 kotd_02097 kotd_02098 kotd_02099
+			kotd_02100 kotd_02101 kotd_02102 kotd_02103 kotd_02104 kotd_02106 kotd_02108 kotd_02538
+			kotd_02539 kotd_02540 kotd_02541 kotd_02542 kotd_02543 kotd_02544 kotd_02545 kotd_02546
+			kotd_02547 kotd_02548 kotd_02549 kotd_02550 kotd_02551 kotd_02552 kotd_02553 kotd_02554
+			kotd_02555 kotd_02556 kotd_02557 kotd_02558 kotd_02559 kotd_02560 kotd_02561 kotd_02562
+			kotd_02563 kotd_02564 kotd_02565 kotd_02566 kotd_02567 kotd_02568 kotd_02569 kotd_02570
+			kotd_02571 kotd_02572 kotd_02573 kotd_02574 kotd_02575 kotd_02576 kotd_02577 kotd_02578
+			kotd_02579 kotd_02580 kotd_02581 kotd_02582 kotd_02583 kotd_02584 kotd_02585 kotd_02586
+			kotd_02587 kotd_02588 kotd_02589 kotd_02590 kotd_02591 kotd_02592 kotd_02593 kotd_02594
+			kotd_02595 kotd_02597 kotd_03051 kotd_03052 kotd_03053 kotd_03054 kotd_03055 kotd_03056
+			kotd_03057 kotd_03058 kotd_03059 kotd_03060 kotd_03061 kotd_03062 kotd_03063 kotd_03064
+			kotd_03065 kotd_03066 kotd_03067 kotd_03068 kotd_03069 kotd_03070 kotd_03071 kotd_03072
+			kotd_03073 kotd_03074 kotd_03075 kotd_03076 kotd_03077 kotd_03078 kotd_03079 kotd_03080
+			kotd_03081 kotd_03082 kotd_03083 kotd_03084 kotd_03085 kotd_03086 kotd_03087 kotd_03088
+			kotd_03089 kotd_03090 kotd_03091 kotd_03092 kotd_03093 kotd_03094 kotd_03095 kotd_03096
+			kotd_03097 kotd_03098 kotd_03099 kotd_03100 kotd_03101 kotd_03102 kotd_03103 kotd_03104
+			kotd_03105 kotd_03106 kotd_03543 kotd_03544 kotd_03545 kotd_03546 kotd_03547 kotd_03548
+			kotd_03549 kotd_03550
+		}
+		country_rank = rank_kingdom
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_02086
+	}
+
+	SIN = { # City of Sin
+		own_control_core = {
+			kotd_01227 kotd_01229 kotd_01231 kotd_01233 kotd_01450 kotd_01451 kotd_01452 kotd_01453
+			kotd_01454 kotd_01455 kotd_01456 kotd_01457 kotd_01458 kotd_01459 kotd_01460 kotd_01461
+			kotd_01462 kotd_01463 kotd_01464 kotd_01465 kotd_01466 kotd_01467 kotd_01468 kotd_01469
+			kotd_01470 kotd_01471 kotd_01472 kotd_01473 kotd_01474 kotd_01476 kotd_01477 kotd_01479
+			kotd_01480 kotd_01761 kotd_01762 kotd_01763 kotd_01764 kotd_01765 kotd_01766 kotd_01767
+			kotd_01768 kotd_01769 kotd_01770 kotd_01771 kotd_01772 kotd_01773 kotd_01774 kotd_01775
+			kotd_01776 kotd_01777 kotd_01778 kotd_01779 kotd_01780 kotd_01781 kotd_01782 kotd_01783
+			kotd_01784 kotd_01785 kotd_01786 kotd_01787 kotd_01788 kotd_01789 kotd_01790 kotd_01791
+			kotd_01792 kotd_01793 kotd_01794 kotd_01795 kotd_01796 kotd_01797 kotd_01798 kotd_01799
+			kotd_01800 kotd_01801 kotd_01802 kotd_01803 kotd_01804 kotd_01805 kotd_01806 kotd_01807
+			kotd_02156 kotd_02157 kotd_02158 kotd_02159 kotd_02160 kotd_02161 kotd_02162 kotd_02163
+			kotd_02164 kotd_02165 kotd_02166 kotd_02167 kotd_02168 kotd_02169 kotd_02170 kotd_02171
+			kotd_02172 kotd_02173 kotd_02174 kotd_02175 kotd_02176 kotd_02177 kotd_02178 kotd_02179
+			kotd_02180 kotd_02181 kotd_02182 kotd_02183 kotd_02184 kotd_02185 kotd_02186 kotd_02187
+			kotd_02188 kotd_02662 kotd_02663 kotd_02664 kotd_02665 kotd_02666 kotd_02667
+		}
+		country_rank = rank_duchy
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = random
+		}
+		discovered_regions = {
+			kotd_001_region kotd_002_region kotd_003_region kotd_004_region kotd_005_region kotd_006_region kotd_007_region kotd_008_region kotd_009_region kotd_010_region
+			kotd_011_region kotd_012_region kotd_013_region kotd_014_region kotd_015_region kotd_016_region kotd_017_region kotd_018_region kotd_019_region kotd_020_region
+			kotd_021_region kotd_022_region kotd_023_region kotd_024_region kotd_025_region kotd_026_region kotd_027_region kotd_028_region kotd_029_region kotd_030_region
+			kotd_031_region kotd_032_region kotd_033_region kotd_034_region kotd_035_region kotd_036_region kotd_037_region kotd_038_region kotd_039_region kotd_040_region
+			kotd_041_region kotd_042_region kotd_043_region kotd_044_region kotd_045_region kotd_046_region kotd_047_region kotd_048_region kotd_049_region kotd_050_region
+			kotd_051_region kotd_052_region kotd_053_region kotd_054_region kotd_055_region kotd_056_region kotd_057_region kotd_058_region kotd_059_region kotd_060_region
+			kotd_061_region kotd_062_region kotd_063_region kotd_064_region kotd_065_region kotd_066_region kotd_067_region kotd_068_region kotd_069_region kotd_070_region
+			kotd_071_region kotd_072_region kotd_073_region kotd_074_region kotd_075_region kotd_076_region kotd_077_region kotd_078_region kotd_079_region kotd_080_region
+			kotd_081_region kotd_082_region kotd_083_region kotd_084_region kotd_085_region kotd_086_region kotd_087_region kotd_088_region
+		}
+		capital = kotd_01465
 	}
 	}
 }
